@@ -2,6 +2,305 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-11-29-w0",
+  "kind": "summary",
+  "time": "2026-11-29T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "一周回顾:美股反弹创多年最佳周涨幅,港股受惠北京撑市,下周看12月议息与OPEC+",
+   "en": "Week in review: US stocks post their best week in years, Hong Kong rides Beijing's market-support pledge, and December Fed and OPEC+ come next"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,297.49",
+    "change": "+1.60%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "恒生指数",
+     "en": "Hang Seng"
+    },
+    "value": "22,694",
+    "change": "+2.11%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "台湾加权指数",
+     "en": "Taiex"
+    },
+    "value": "39,308.08",
+    "change": "+0.40%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "布伦特原油",
+     "en": "Brent crude"
+    },
+    "value": "$95.44",
+    "change": "-1.2%",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "标普500一周涨5.6%,道指周涨5.46%,为2022年10月以来最佳一周,但11月整体仍下跌,周一决定月度成绩。",
+    "en": "The S&P 500 gained 5.6% on the week and the Dow 5.46%, its best week since October 2022, yet November is still negative and Monday decides the month."
+   },
+   {
+    "zh": "北京承诺加强资本市场支持,港股周五涨2.11%,中芯国际涨16.4%。",
+    "en": "Beijing pledged stronger capital-market support; Hong Kong rose 2.11% on Friday with SMIC up 16.4%."
+   },
+   {
+    "zh": "OPEC+周日开会,消息人士称预计维持2027年第一季产量目标不变;期货定价12月加息概率约96%。",
+    "en": "OPEC+ meets Sunday and is expected to keep Q1 2027 output targets unchanged, sources say; futures price about a 96% chance of a December hike."
+   }
+  ],
+  "takeaway": {
+   "zh": "上周的反弹很亮眼,但假日薄量交易的信号没有那么强。对客户来说,重点不是预测下一周,而是确认定期投资的纪律和组合的集中度。信托基金顾问可以陪您一起检查。",
+   "en": "Last week's rebound was striking, but gains on thin holiday volume are a weaker signal. For clients the point is not to predict next week but to confirm the discipline of regular investing and portfolio concentration. A unit trust consultant can review that with you."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-just-had-best-120232231.html"
+   },
+   {
+    "name": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/349844/Hang-Seng-Index-jumps-over-450-points-SMIC-up-16pc"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202611270014"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-w1",
+  "time": "2026-11-29T09:00:00+08:00",
+  "tags": [
+   "us"
+  ],
+  "title": {
+   "zh": "道指录得2022年10月以来最佳一周,但周一决定11月成绩",
+   "en": "The Dow posts its best week since October 2022, but Monday decides November"
+  },
+  "analysis": {
+   "zh": "道琼斯指数周五半日交易收于50,774.94点,涨591.99点,一周累计涨2,627.61点或5.46%。纳斯达克一周涨6.7%至24,129.50,罗素2000涨6.5%,恐慌指数VIX由35.89降至23.81。不过11月至今道指仍跌1.92%,标普500跌3.73%,雅虎财经提醒周五的涨幅出现在假日薄量交易中。好比雨后初晴,天气转好,但还没到可以收伞的时候。",
+   "en": "The Dow closed Friday's half-day session at 50,774.94, up 591.99 points, and gained 2,627.61 points or 5.46% on the week. The Nasdaq rose 6.7% to 24,129.50, the Russell 2000 gained 6.5%, and the VIX fell from 35.89 to 23.81. Still, for November the Dow is down 1.92% and the S&P 500 down 3.73%, and Yahoo Finance notes Friday's gains came on thin holiday volume. It is like sunshine after rain: better weather, but not yet time to put the umbrella away."
+  },
+  "dda": {
+   "zh": "一周内从大跌到大涨,正是定期定额(DDA)的价值所在:不用猜哪天是低点,每月固定投入,价格低时自然买到较多单位。",
+   "en": "A week that swings from a deep fall to a sharp rise shows why regular (DDA) investing helps: you do not need to guess the low, and a fixed monthly amount naturally buys more units when prices are lower."
+  },
+  "prs": {
+   "zh": "退休规划看的是十几二十年。一周的涨跌不必改变计划,但可以顺便检查PRS基金是否仍符合退休年龄,并留意每年最高RM3,000的税务减免。",
+   "en": "Retirement planning looks over decades, so one week's swing need not change the plan. It is a good moment to check that your PRS fund still suits your retirement age, and to keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "反弹后一次性投入,可能要面对价格再次回落的时机风险。可以考虑分批进场来分散时机,并检查是否过度集中在科技主题,金额应与目标和风险承受度相符。",
+   "en": "Investing a lump sum right after a rebound can carry the risk of another pullback. Phasing in may help spread timing risk; also check concentration in the tech theme and that the amount matches your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国10年期国债收益率从5.12%降到4.85%,收益率回落通常对债券价格有利。马来西亚债券基金受国家银行OPR与令吉走势影响更直接,但全球利率方向也可能带来间接影响。",
+   "en": "The US 10-year yield eased from 5.12% to 4.85%, and falling yields generally help bond prices. Malaysian bond funds are more directly tied to Bank Negara's OPR and the ringgit, though the global rate direction may still have an indirect effect."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-just-had-best-120232231.html"
+  }
+ },
+ {
+  "id": "2026-11-29-w2",
+  "time": "2026-11-29T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "北京承诺加强资本市场支持,恒指涨2.11%,中芯国际飙升16.4%",
+   "en": "Beijing pledges stronger capital-market support: Hang Seng up 2.11%, SMIC soars 16.4%"
+  },
+  "analysis": {
+   "zh": "据英文虎报,周五恒生指数涨467点或2.11%,收22,694点,成交HK$2,571亿。恒生科技指数涨6.45%至3,637。中芯国际涨16.4%,华虹半导体涨20.7%,阿里巴巴涨7%,腾讯涨3.2%。内地方面,上证综指涨3.73%至3,606点,深证成指涨7.24%至10,814点。政策信号能迅速带动情绪,但持续性要看后续落实。",
+   "en": "The Standard reports the Hang Seng gained 467 points, or 2.11%, to 22,694 on Friday with turnover of HK$257.1 billion. The Hang Seng Tech Index rose 6.45% to 3,637. SMIC climbed 16.4%, Hua Hong Semiconductor 20.7%, Alibaba 7% and Tencent 3.2%. On the mainland the Shanghai Composite rose 3.73% to 3,606 and the Shenzhen Component 7.24% to 10,814. Policy signals can lift sentiment quickly, but how long it lasts depends on follow-through."
+  },
+  "dda": {
+   "zh": "单日大涨容易让人想追高。定期定额(DDA)的好处是不需要判断某一天是高是低,持续投入有助于平均成本。",
+   "en": "A big one-day jump can tempt people to chase. The benefit of regular (DDA) investing is that you need not judge whether today is high or low; steady contributions may help average the cost."
+  },
+  "prs": {
+   "zh": "若您的PRS或基金含有中国或亚洲股票,这类消息提醒我们新兴市场波动较大。退休资金通常更适合看长期、分散的配置,并可善用每年最高RM3,000的PRS税务减免。",
+   "en": "If your PRS or funds include China or Asian equities, news like this is a reminder that emerging markets can be volatile. Retirement money generally suits a long-term, diversified approach, and the PRS tax relief of up to RM3,000 a year can be used."
+  },
+  "lump": {
+   "zh": "政策驱动的急涨,单笔投入的时机风险较大。可以考虑分批进场,检查是否过度集中在单一市场或芯片主题,并确认与目标和风险承受度相符。",
+   "en": "After a policy-driven spike, lump-sum timing risk can be larger. Phasing in may help; check concentration in a single market or the chip theme, and that it fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "中国与香港股市的消息对马来西亚债券基金的直接影响有限,但区域风险情绪会影响外资流向与令吉。债券基金在股市大起大落时通常能发挥组合平衡作用。",
+   "en": "Hong Kong and China equity news has limited direct effect on Malaysian bond funds, but regional risk appetite can influence foreign flows and the ringgit. Bond funds generally act as a portfolio balancer when equities swing."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/349844/Hang-Seng-Index-jumps-over-450-points-SMIC-up-16pc"
+  }
+ },
+ {
+  "id": "2026-11-29-w3",
+  "time": "2026-11-29T09:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "台股进入整理阶段:加权指数收39,308.08点,外资净卖超新台币296亿",
+   "en": "Taiwan shares enter consolidation: Taiex ends at 39,308.08 as foreigners sell NT$29.63 billion"
+  },
+  "analysis": {
+   "zh": "据中央社,台湾加权指数周五涨156.27点或0.40%,收39,308.08点,台积电涨1.63%至NT$2,180,为指数贡献约280点。成交额NT$6,660.7亿,低于前一日的NT$8,453.4亿;外资主板净卖超NT$296.3亿。康和证券分析师黄志豪(Kerry Huang)表示加权指数已进入整理阶段,20日均线40,861点可能是压力位。",
+   "en": "Focus Taiwan reports the Taiex rose 156.27 points, or 0.40%, to 39,308.08 on Friday, with TSMC up 1.63% to NT$2,180, adding about 280 points. Turnover was NT$666.07 billion, down from NT$845.34 billion the day before, and foreign investors were net sellers of NT$29.63 billion. Concord Securities analyst Kerry Huang said the Taiex has entered a consolidation phase, with the 20-day moving average at 40,861 a likely resistance level."
+  },
+  "dda": {
+   "zh": "科技股波动剧烈时,更能看出定期定额(DDA)的意义:不必选择入场日,持续投入能在起伏中累积单位。",
+   "en": "When tech swings sharply, the point of regular (DDA) investing becomes clearer: you do not have to pick an entry day, and steady contributions keep accumulating units through the ups and downs."
+  },
+  "prs": {
+   "zh": "退休基金的核心是时间。科技主题的短期起伏通常不改变长期目标,但可以检查PRS中科技股的占比是否仍合适,并别忘了每年最高RM3,000的税务减免。",
+   "en": "Time is the core of retirement funds. Short-term tech swings generally do not change the long-term goal, but you can check whether the tech share in your PRS is still appropriate, and keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "成交缩量、外资卖超时,单笔投入科技主题的风险较高。可以考虑分批进场,留意集中度,并确认金额与目标和风险承受度相符。",
+   "en": "With lower turnover and foreign selling, putting a lump sum into the tech theme carries more risk. Phasing in may help; watch concentration and make sure the amount fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台股与芯片股对马来西亚债券基金的直接影响很小。若区域资金风险偏好转弱,令吉和外资债券流向可能受影响,这也是债券基金作为组合平衡者的原因。",
+   "en": "Taiwan and chip stocks have little direct effect on Malaysian bond funds. If regional risk appetite weakens, the ringgit and foreign bond flows may be affected, which is why bond funds are used as a portfolio balancer."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202611270014"
+  }
+ },
+ {
+  "id": "2026-11-29-w4",
+  "time": "2026-11-29T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "布伦特原油一周涨约3%,OPEC+周日开会预计维持产量目标",
+   "en": "Brent gains about 3% on the week as OPEC+ meets Sunday, expected to hold output targets"
+  },
+  "analysis": {
+   "zh": "据CNBC,布伦特原油周五跌1.13美元或1.2%至95.44美元,但一周仍涨约3%,结束连续三周的跌势;WTI收83.08美元,周跌0.9%。霍尔木兹海峡油轮及沙特能源设施遭袭令供应忧虑重现。OPEC+周日开会,三位知情人士称预计维持2027年第一季产量目标不变,伊拉克也在与OPEC协商提高产量上限。油价像一杯会晃动的水,地缘消息一碰就起波纹。",
+   "en": "CNBC reports Brent fell $1.13, or 1.2%, to $95.44 on Friday but still gained about 3% on the week, ending a three-week losing streak; WTI settled at $83.08, down 0.9% on the week. Attacks on tankers in the Strait of Hormuz and on Saudi energy facilities brought supply worries back. OPEC+ meets Sunday and, three people with knowledge of the talks say, is expected to keep first-quarter 2027 output targets unchanged; Iraq is also negotiating with OPEC to raise its ceiling. Oil is like a glass of water: any geopolitical bump sends ripples."
+  },
+  "dda": {
+   "zh": "油价上升可能推高通胀预期并影响企业成本。定期定额(DDA)不依赖判断油价方向,持续投入有助于在不同环境中分散时机。",
+   "en": "Higher oil can lift inflation expectations and company costs. Regular (DDA) investing does not rely on calling oil's direction; steady contributions may help spread timing across different conditions."
+  },
+  "prs": {
+   "zh": "通胀对退休金的购买力影响是长期问题。检查PRS是否有足够的成长型资产来应对通胀,并善用每年最高RM3,000的税务减免。",
+   "en": "Inflation's effect on retirement purchasing power is a long-term issue. Check whether your PRS has enough growth assets to cope with inflation, and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "能源价格波动大时,单笔投入能源相关主题要留意集中风险。可以考虑分批进场,并确认与目标和风险承受度相符。",
+   "en": "When energy prices are volatile, a lump sum into energy-related themes needs attention to concentration risk. Phasing in may help, and the amount should match your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "油价上涨可能推高通胀预期,而通胀与利率预期会影响马来西亚政府债券(MGS)收益率和国家银行的政策考量。马来西亚是石油出口国,令吉也可能受油价影响,所以债券基金的受影响程度要看利率与信贷两方面。",
+   "en": "Higher oil may lift inflation expectations, which can influence MGS yields and Bank Negara's policy thinking. Malaysia is an oil exporter, so the ringgit may also react to oil, and the effect on bond funds depends on both interest rates and credit."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html"
+  }
+ },
+ {
+  "id": "2026-11-29-w5",
+  "time": "2026-11-29T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "commodities"
+  ],
+  "title": {
+   "zh": "核心PCE升至3.3%,12月加息概率约96%,黄金自14个月低位反弹",
+   "en": "Core PCE at 3.3%, December hike odds near 96%, gold rebounds from a 14-month low"
+  },
+  "analysis": {
+   "zh": "据Investing.com,美国10月核心PCE同比升3.3%,为2023年以来最高。期货定价12月9日加息25个基点的概率为96.2%,2年期美债收益率4.681%,10年期4.906%。黄金期货曾触及14个月低位3,505.18美元,上一周暴跌9.4%,本周反弹,期货报约3,634.50美元。利率越高,持有不生息的黄金机会成本越高,这是黄金的逆风。",
+   "en": "Investing.com reports US core PCE rose 3.3% year on year in October, the highest since 2023. Futures priced a 96.2% chance of a 25bp Fed hike on December 9, with the 2-year yield at 4.681% and the 10-year at 4.906%. Gold futures tested a 14-month low of $3,505.18 after a 9.4% plunge the week before and rebounded this week to about $3,634.50. Higher rates raise the opportunity cost of holding non-yielding gold, a headwind for the metal."
+  },
+  "dda": {
+   "zh": "加息周期中市场情绪容易反复。定期定额(DDA)让您不必预测议息结果,持续投入有助于平均成本。",
+   "en": "Markets can be choppy in a hiking cycle. Regular (DDA) investing means you need not forecast the meeting outcome, and steady contributions may help average the cost."
+  },
+  "prs": {
+   "zh": "较高的利率环境对退休规划是两面的:存款与债券收益较好,但股票估值可能承压。PRS选择应符合退休年龄,并可善用每年最高RM3,000的税务减免。",
+   "en": "A higher-rate environment cuts both ways for retirement planning: deposits and bonds yield more, but equity valuations may be pressured. Choose PRS funds that suit your retirement age and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "议息前后波动可能加大。单笔投入可以考虑分批进场来分散时机风险,检查是否过度集中于单一资产,并与目标和风险承受度相符。",
+   "en": "Volatility may rise around the meeting. A lump sum can be phased in to spread timing risk; check concentration in any one asset and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国加息预期升温可能推高全球收益率,并对令吉和马来西亚政府债券造成压力。已持有债券基金的投资者应了解利率上升时基金净值可能短期波动,但较高的收益率也可能提高未来的票息收入。",
+   "en": "Rising US hike expectations may push global yields higher and pressure the ringgit and Malaysian government bonds. Investors holding bond funds should know NAVs may move in the short term when rates rise, though higher yields may also lift future coupon income."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/analysis/gold-rebounds-for-the-week-but-fed-rate-hike-fears-keep-bears-in-control-200692447"
+  }
+ },
+ {
+  "id": "2026-11-29-w6",
+  "time": "2026-11-29T09:00:00+08:00",
+  "tags": [
+   "my",
+   "tech"
+  ],
+  "title": {
+   "zh": "大马数据中心面临美国政策风险:新规可能把许可要求扩大到更多芯片",
+   "en": "Malaysia's data-centre sector faces US policy risk as licensing rules may widen"
+  },
+  "analysis": {
+   "zh": "据The Edge Malaysia周刊,截至11月13日当周,YTL Power下跌13.2%,NationGate下跌9.3%。马来西亚出口美国高性能AI芯片需要《2010年战略贸易法》许可,进口则不需要。美国商务部据报正敲定新规,把许可要求扩大到英伟达Blackwell及更先进芯片的出口,涵盖包括马来西亚在内的另外七个国家。部长Johari Abdul Ghani表示将立法要求数据中心披露位置、运营商、客户、GPU进口量和用电量。摩根大通估计约3.8GW的大马数据中心容量与中国运营商有关。",
+   "en": "The Edge Malaysia Weekly reports YTL Power fell 13.2% and NationGate 9.3% in the week to November 13. Malaysia requires a Strategic Trade Act 2010 permit to export or re-export high-performance US-origin AI chips, but importing them needs no permit. The US Commerce Department is reportedly finalising a rule extending licensing to shipments of Nvidia Blackwell and more advanced chips to seven more countries, including Malaysia. Minister Johari Abdul Ghani said Malaysia plans to legislate for data-centre disclosure of locations, operators, customers, GPU imports and power use. JPMorgan estimates about 3.8GW of Malaysian data-centre capacity is associated with Chinese operators."
+  },
+  "dda": {
+   "zh": "单一主题的政策消息会让个股大幅波动。定期定额(DDA)投资分散的信托基金,有助于降低对单一公司或主题的依赖。",
+   "en": "Policy news on a single theme can move individual stocks sharply. Regular (DDA) investing in diversified unit trusts may help reduce reliance on any single company or theme."
+  },
+  "prs": {
+   "zh": "退休资金不宜押注单一主题。可以检查PRS基金的持仓是否分散,并善用每年最高RM3,000的税务减免。",
+   "en": "Retirement money is generally not suited to a single-theme bet. Check whether your PRS fund's holdings are diversified, and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "若考虑单笔投入大马科技或数据中心相关主题,要特别留意集中度。可以考虑分批进场分散时机风险,并确认与目标和风险承受度相符。",
+   "en": "If considering a lump sum in Malaysian tech or data-centre themes, pay special attention to concentration. Phasing in may help spread timing risk, and the amount should match your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "这类消息对马来西亚债券基金的直接影响有限,但若外资情绪转弱,令吉和政府债券的资金流向可能受牵动。企业债券与永续债的信贷质量也值得留意,债券基金通常扮演组合平衡者。",
+   "en": "This news has limited direct effect on Malaysian bond funds, but weaker foreign sentiment may affect ringgit and government bond flows. The credit quality of corporate bonds and sukuk is also worth watching; bond funds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "The Edge Malaysia",
+   "url": "https://theedgemalaysia.com/node/826153"
+  }
+ }
+],
+[
+ {
   "id": "2026-11-28-w0",
   "kind": "summary",
   "time": "2026-11-28T09:00:00+08:00",
