@@ -1,0 +1,179 @@
+[
+ {
+  "id": "2026-11-30-a1",
+  "time": "2026-11-30T17:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "吉隆坡综指午盘重返1,600点,银行股领涨",
+   "en": "KLCI back above 1,600 at midday as banks lead"
+  },
+  "analysis": {
+   "zh": "The Star午盘报道,富时马来西亚综指上涨13.46点至1,602.7点,为三周新高。涨跌比为615比389,成交19.5亿股、价值RM11.4亿。投资者在11月急跌后回头买入超卖股,本地银行股如Hong Leong Bank、CIMB领涨;建筑板块涨逾3%。(午盘数据,非收盘价。)",
+   "en": "The Star's midday report says the FBM KLCI rose 13.46 points to 1,602.7, a three-week high. Gainers beat losers 615 to 389 on 1.95 billion shares worth RM1.14 billion. Investors returned to oversold shares after November's sell-off, with banks such as Hong Leong Bank and CIMB leading and construction up over 3%. (Midday figures, not the close.)"
+  },
+  "dda": {
+   "zh": "指数反弹时不必追高,也不必因11月的急跌而停下。定期定额让你在涨跌中持续投入,长期成本较为平均。",
+   "en": "There's no need to chase a rebound, nor to stop after November's drop. DDA keeps you investing through ups and downs, which may smooth your average cost over time."
+  },
+  "prs": {
+   "zh": "一个月的涨跌对退休这样的长跑影响有限。可趁市场回稳时检视PRS基金是否仍符合退休年龄,并考虑每年最高RM3,000的税务减免。",
+   "en": "One month's swings matter little to a retirement marathon. A calmer market is a good time to check that your PRS fund still suits your timeline, and to consider the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "急跌后反弹,单笔资金可考虑分批投入以分散时间风险,同时留意是否过度集中在银行等单一板块,并对照目标与风险承受度。",
+   "en": "After a sharp drop and rebound, a lump sum may be phased in to spread timing risk. Check for concentration in one sector such as banks, and match the pace to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "本地股市反弹对马来西亚债券基金影响较间接。国家银行的OPR、通胀与外资流向才是MGS与企业债/伊斯兰债券的主要参考;债券一般在股市震荡时扮演平衡角色。",
+   "en": "A local equity rebound affects Malaysian bond funds only indirectly. Bank Negara's OPR, inflation and foreign flows are the main references for MGS and corporate bonds/sukuk, and bonds generally play a balancing role when equities swing."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-maintains-1600-level-as-rebound-continues"
+  }
+ },
+ {
+  "id": "2026-11-30-a2",
+  "time": "2026-11-30T17:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台股大涨4.61%收41,119点,成交NT$9,956亿",
+   "en": "Taiwan shares surge 4.61% to 41,119 on NT$995.6 billion turnover"
+  },
+  "analysis": {
+   "zh": "Focus Taiwan报道,台湾加权指数周一上涨1,811.47点或4.61%,收41,119.55点,成交金额NT$9,956亿(约302亿美元)。上周五收盘为39,308点,单日涨幅相当可观,显示亚洲科技股在隔夜美股反弹后同步回升。",
+   "en": "Focus Taiwan reports the Taiex rose 1,811.47 points, or 4.61%, to close at 41,119.55 on Monday, with turnover of NT$995.6 billion (about US$30.2 billion). Friday's close was 39,308, so this is a big one-day jump as Asian tech stocks followed Wall Street's rebound."
+  },
+  "dda": {
+   "zh": "单日大涨大跌都可能出现,所以才需要纪律。定期定额不依赖猜测哪一天买,时间一长,成本较为平均。",
+   "en": "Big one-day moves up or down do happen, which is why discipline matters. DDA doesn't rely on guessing the right day to buy and may average your cost over time."
+  },
+  "prs": {
+   "zh": "科技股占比高的市场波动更大。退休组合宜跨地区、跨行业分散,并随退休年龄逐步调整风险,而不是因单日涨幅改变计划。",
+   "en": "Tech-heavy markets swing more. A retirement portfolio may benefit from spreading across regions and sectors, adjusting risk gradually as retirement nears, rather than changing plans on a single day's gain."
+  },
+  "lump": {
+   "zh": "大涨之后进场的单笔资金,更要先检查自己组合的科技与半导体占比,并考虑分批投入,以分散时间风险。",
+   "en": "A lump sum going in after a big rally calls for checking your tech and semiconductor weighting first, and phasing in may help spread timing risk."
+  },
+  "bond": {
+   "zh": "台股单日大涨对马来西亚债券基金影响间接,主要通过区域风险情绪与资金流向传导。债券基金仍可在股市大幅波动时帮助稳定组合。",
+   "en": "A big Taiwan rally affects Malaysian bond funds only indirectly, mainly via regional risk sentiment and capital flows. Bond funds can still help steady a portfolio when equities move sharply."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202611300007"
+  }
+ },
+ {
+  "id": "2026-11-30-a3",
+  "time": "2026-11-30T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "港股11月最后交易日收高0.92%,恒指报22,902点",
+   "en": "Hang Seng closes up 0.92% at 22,902 on November's last trading day"
+  },
+  "analysis": {
+   "zh": "The Standard收市报道,恒生指数上涨207点或0.92%至22,902点,全日成交HK$3,190亿;恒生科技指数涨0.93%至3,671点。蓝筹中舜宇光学涨6.87%、中国人寿涨5.33%、平安涨4.45%,小米跌3.88%。内地方面,上证综指涨1.89%,深证成指涨3.14%。",
+   "en": "The Standard's closing report says the Hang Seng Index rose 207 points, or 0.92%, to 22,902 on turnover of HK$319 billion; the Hang Seng Tech Index gained 0.93% to 3,671. Among blue chips Sunny Optical rose 6.87%, China Life 5.33% and Ping An 4.45%, while Xiaomi fell 3.88%. On the mainland, the Shanghai Composite rose 1.89% and the Shenzhen Composite 3.14%."
+  },
+  "dda": {
+   "zh": "市场连日反弹并不代表一路向上。定期定额帮助你不必判断每个月的高低点,把重点放在长期目标。",
+   "en": "A rebound doesn't mean a straight line up. DDA means you needn't judge each month's highs and lows and can stay focused on long-term goals."
+  },
+  "prs": {
+   "zh": "退休规划着眼数十年。若PRS基金含有中国或亚洲市场,可定期检视地区分布,避免因单日涨跌而频繁转换基金。",
+   "en": "Retirement planning spans decades. If your PRS fund holds China or Asia exposure, review the regional mix periodically instead of switching funds on single-day moves."
+  },
+  "lump": {
+   "zh": "单笔资金面对波动较大的市场,可考虑分批入场,并检查是否过度集中于单一地区或行业,依目标与风险承受度而定。",
+   "en": "With a lump sum in a volatile market, phasing in may help, along with checking for concentration in one region or sector, based on your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股与内地股市的涨跌对马来西亚债券基金影响间接,多经由区域风险情绪与令吉传导。债券基金一般在股市波动时提供一定缓冲。",
+   "en": "Hong Kong and mainland moves affect Malaysian bond funds only indirectly, mostly through regional risk sentiment and the ringgit. Bond funds generally provide some cushioning when equities swing."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350008/Hong-Kong-shares-close-higher-on-Novembers-last-trading-day"
+  }
+ },
+ {
+  "id": "2026-11-30-a4",
+  "time": "2026-11-30T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "北京稳市:机构净买入约8,500亿元A股",
+   "en": "Beijing steadies markets as institutions net-buy about 850 billion yuan of A-shares"
+  },
+  "analysis": {
+   "zh": "The Standard引述央视报道,证监会估计公募基金、自营、养老金及中长期资金合计净买入约8,500亿元人民币A股;10月初以来的净买入约2,800亿元。证券基金保险公司互换便利目前有31家机构参与,规模1,000亿元,已动用逾三分之一。李强在国务院常务会议上也强调逆周期调节,并鼓励上市公司提高分红、增加回购。",
+   "en": "The Standard, citing CCTV, says China's securities regulator estimates institutions including mutual funds, proprietary desks and pension funds net-bought about 850 billion yuan of A-shares, with about 280 billion yuan since early October. The securities-funds-insurers swap facility now has 31 institutions and 100 billion yuan in scale, with over a third deployed. Premier Li Qiang also called for continued counter-cyclical regulation and for listed firms to raise dividends and buyback more shares."
+  },
+  "dda": {
+   "zh": "政策护盘说明各国都在应对市场波动,也提醒我们波动是投资的一部分。坚持定期定额,比押注政策时点更为踏实。",
+   "en": "Policy support shows markets everywhere face volatility, a reminder that swings are part of investing. Sticking with DDA may be steadier than betting on policy timing."
+  },
+  "prs": {
+   "zh": "官方支持措施不一定改变长期走势。退休投资者宜保持分散,并定期检视PRS基金配置,而非因政策消息频繁调整。",
+   "en": "Official support measures don't necessarily change the long-term path. Retirement investors may stay diversified and review PRS allocations periodically rather than adjusting on policy headlines."
+  },
+  "lump": {
+   "zh": "政策推动的行情可能反复。单笔资金可按目标与风险承受度考虑分批入场,并避免过度集中于单一市场。",
+   "en": "Policy-driven rallies may reverse. A lump sum can be phased in according to goals and risk tolerance, avoiding heavy concentration in one market."
+  },
+  "bond": {
+   "zh": "中国股市的稳定措施对马来西亚债券基金影响间接,主要影响区域风险情绪与资金流向。国家银行OPR与本地通胀仍是债券基金的核心参考。",
+   "en": "China's stabilisation measures touch Malaysian bond funds only indirectly, through regional sentiment and flows. Bank Negara's OPR and local inflation remain the core references for bond funds."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350009/Institutional-investors-buy-850-bln-yuan-in-A-shares-as-Beijing-bolsters-market-stability"
+  }
+ },
+ {
+  "id": "2026-11-30-a5",
+  "time": "2026-11-30T17:00:00+08:00",
+  "tags": [
+   "tech",
+   "my"
+  ],
+  "title": {
+   "zh": "技嘉:出口合规,上海服务器样机来自出售予大马客户的样品",
+   "en": "Gigabyte says it followed export rules; Shanghai server was a sample sent to a Malaysian client"
+  },
+  "analysis": {
+   "zh": "Focus Taiwan报道,彭博查出一台技嘉AI服务器机架出现在上海数据中心,涉及受出口限制的Nvidia GB300系统。技嘉发言人表示公司依许可出口,该机为送交一家马来西亚客户的样品,公司已联系该客户并等待解释;若客户违约将停止供货。该客户占技嘉营收不到10%。技嘉也说,美国针对马来西亚、新加坡、泰国与印尼的新AI芯片出口规则会令交货时间延长,但预期不影响库存或销售。",
+   "en": "Focus Taiwan reports Bloomberg traced a Gigabyte AI server rack at a Shanghai data centre, in a probe into how export-restricted Nvidia GB300 systems got there. Gigabyte's spokesperson says it followed export rules under a permit; the unit was a sample sent to a Malaysian client, which it has contacted and will stop supplying if it breached the agreement. That client is under 10% of its revenue. Gigabyte also says new US AI-chip export rules covering Malaysia, Singapore, Thailand and Indonesia may lengthen delivery times but it expects no impact on inventory or sales."
+  },
+  "dda": {
+   "zh": "监管与供应链消息可能带来科技股短期波动。通过信托基金分散投资,再配合定期定额,较不必依赖单一公司或单一消息。",
+   "en": "Regulatory and supply-chain news may cause short-term tech volatility. Spreading across unit trust funds with DDA relies less on any single company or headline."
+  },
+  "prs": {
+   "zh": "大马的数据中心与半导体产业是区域亮点,但也受政策影响。退休组合保持分散,并定期检视即可,无需因单一新闻改变PRS基金。",
+   "en": "Malaysia's data-centre and semiconductor sectors are regional bright spots but are exposed to policy. A retirement portfolio can stay diversified and be reviewed periodically, without switching PRS funds on one story."
+  },
+  "lump": {
+   "zh": "科技主题易受政策消息冲击。有单笔资金者宜检查科技与AI相关占比,并按目标与风险承受度考虑分批投入。",
+   "en": "Tech themes are sensitive to policy news. With a lump sum, check your tech and AI weighting and consider phasing in, in line with goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "此消息对马来西亚债券基金直接影响有限,但若出口限制影响大马数据中心投资与外资流入,可能间接关联令吉与经济增长预期。债券一般仍扮演平衡组合的角色。",
+   "en": "The direct effect on Malaysian bond funds is limited, but if export curbs affect data-centre investment and foreign inflows, they may indirectly touch the ringgit and growth expectations. Bonds generally still balance a portfolio."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202611300010"
+  }
+ }
+]
