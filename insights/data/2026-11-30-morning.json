@@ -1,0 +1,299 @@
+[
+ {
+  "id": "2026-11-30-m0",
+  "kind": "summary",
+  "time": "2026-11-30T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股上周大反弹,本周焦点转向非农与联储12月会议",
+   "en": "Wall Street rebounded sharply last week; jobs data and the Fed's December meeting take centre stage"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "道琼斯",
+     "en": "Dow Jones"
+    },
+    "value": "50,774.94",
+    "change": "+1.18%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "24,129.50",
+    "change": "+2.31%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "吉隆坡综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,589.24",
+    "change": "+1.16%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "台湾加权指数",
+     "en": "Taiex"
+    },
+    "value": "39,308.08",
+    "change": "+0.40%",
+    "dir": "up"
+   }
+  ],
+  "points": [
+   {
+    "zh": "道指与标普500上周各涨约5.7%,道指创2022年10月以来最大单周涨幅;英伟达一周涨20%。",
+    "en": "The Dow and S&P 500 each rose about 5.7% last week, the Dow's biggest weekly gain since October 2022; Nvidia gained 20%."
+   },
+   {
+    "zh": "11月非农数据本周五公布,市场预期联储12月可能加息,数据强弱将影响市场情绪。",
+    "en": "The November jobs report is due Friday, and markets expect a possible Fed hike in December, so the data may sway sentiment."
+   },
+   {
+    "zh": "OPEC+预计维持2027年第一季度产量目标不变;吉隆坡综指上周五连升第四日。",
+    "en": "OPEC+ is expected to hold Q1 2027 output targets unchanged; the KLCI rose for a fourth straight session on Friday."
+   }
+  ],
+  "takeaway": {
+   "zh": "市场大涨大跌的时候,最容易让人冲动。信托基金顾问常提醒:先看自己的目标和风险承受度,再看行情,长期定期投资的节奏比猜测短期涨跌更重要。",
+   "en": "When markets swing hard, emotions run high. As a unit trust consultant I remind clients to start from their own goals and risk tolerance, not the headlines; a steady long-term routine usually matters more than guessing short-term moves."
+  },
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/11/27/bursa-malaysia-ends-week-on-strong-note-as-klci-rallies-18-points"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202611270014"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-m1",
+  "time": "2026-11-30T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "英伟达一周大涨20%,美股迎来2022年以来最强周",
+   "en": "Nvidia jumps 20% as Wall Street posts its best week in years"
+  },
+  "analysis": {
+   "zh": "上周美股强劲反弹:道指周涨5.7%,为2022年10月以来最大单周涨幅,纳指周涨6.7%,科技板块涨7.5%。英伟达在黄仁勋回任CEO后一周涨20%。不过11月以来纳指仍约下跌5%,黄仁勋本周还要出席国会听证。就像过山车爬升后,不代表路已经走平。",
+   "en": "US stocks rebounded strongly last week: the Dow rose 5.7%, its biggest weekly gain since October 2022, the Nasdaq 6.7% and the S&P 500 tech sector 7.5%. Nvidia gained 20% after Jensen Huang's return as CEO. Even so, the Nasdaq is still down about 5% for November, and Huang faces congressional hearings this week. A strong bounce doesn't mean the ride has smoothed out."
+  },
+  "dda": {
+   "zh": "单周大涨后,定期定额(DDA)的好处是不必猜高低:每月固定投入,涨时买到的单位数较少,跌时较多,长期下来成本较为平均。",
+   "en": "After a big weekly jump, DDA's advantage is that you don't have to guess highs and lows: fixed monthly amounts buy fewer units when prices rise and more when they fall, which may smooth your average cost over time."
+  },
+  "prs": {
+   "zh": "退休是20年、30年的长跑,短期波动影响有限。定期检视PRS的基金配置是否仍符合退休年龄,每年最高RM3,000的税务减免也可一并规划。",
+   "en": "Retirement is a 20–30 year marathon, so short-term swings matter less. Review whether your PRS fund choice still suits your retirement timeline, and consider the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "科技股一周内涨幅集中,若手上有单笔资金,可以考虑分批投入以分散时间风险,同时检查自己的组合是否已过度集中在科技板块,并对照目标与风险承受度。",
+   "en": "Tech gains were concentrated in one week. With a lump sum, phasing in may help spread timing risk; also check whether your portfolio is already concentrated in tech, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美股股市大涨本身对马来西亚债券基金影响较间接,但若联储加息预期升温,美债收益率与令吉走势可能间接影响国内MGS资金流向。债券通常在组合中扮演平衡角色。",
+   "en": "A US equity rally has only an indirect effect on Malaysian bond funds, but if Fed hike expectations build, US yields and the ringgit may indirectly influence MGS flows. Bonds generally play a balancing role in a portfolio."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+  }
+ },
+ {
+  "id": "2026-11-30-m2",
+  "time": "2026-11-30T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "非农数据本周五公布,联储12月加息预期成焦点",
+   "en": "Friday's jobs report in focus as markets weigh a possible December Fed hike"
+  },
+  "analysis": {
+   "zh": "The Standard的一周展望指出,市场预期11月非农新增约9万个职位(10月为16.5万),失业率持稳在4.1%,分析师普遍预期联储12月加息25个基点。CNBC则引述FactSet预期为8.5万。若数据强于预期,联储可能更偏鹰派,股市可能承压。",
+   "en": "The Standard's week-ahead piece says economists expect about 90,000 November payrolls (versus 165,000 in October) with unemployment steady at 4.1%, and analysts widely expect a 25 basis-point Fed hike in December. CNBC cites a FactSet forecast of 85,000. A strong print could make the Fed more hawkish and weigh on stocks."
+  },
+  "dda": {
+   "zh": "利率预期来回摆动时,市场波动难免。定期定额的纪律在于不因单一数据而中断,让时间帮忙平衡成本。",
+   "en": "When rate expectations swing, volatility is normal. The discipline of DDA is not stopping because of one data release, letting time help average your cost."
+  },
+  "prs": {
+   "zh": "较高的利率环境下,退休储蓄中的债券与现金类资产回报通常也会改善,PRS可按退休时间表检视基金类型,无需因单月数据大幅调整。",
+   "en": "In a higher-rate environment, returns on bonds and cash-like assets within retirement savings may also improve. Review PRS fund types against your timeline rather than reacting to a single month's data."
+  },
+  "lump": {
+   "zh": "数据公布前后波动可能加大。有单笔资金者可留意投入时点的风险,分批进场是分散时间风险的常见做法之一,并确保符合自身目标。",
+   "en": "Volatility may rise around the data release. If you hold a lump sum, be aware of timing risk; phasing in is one common way to spread it, always matched to your own goals."
+  },
+  "bond": {
+   "zh": "联储加息预期通常推高美债收益率,可能影响全球债市与令吉走势。马来西亚国家银行的OPR是本地债券基金的主要参考,需留意两者变化。",
+   "en": "Fed hike expectations usually lift US Treasury yields, which may affect global bond markets and the ringgit. Bank Negara's OPR remains the key local reference for Malaysian bond funds, so watch both."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/349946/Week-Ahead-US-labor-data-Jensen-Huang-to-face-Congress-HK-retail-sales"
+  }
+ },
+ {
+  "id": "2026-11-30-m3",
+  "time": "2026-11-30T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "吉隆坡综指连升四日,周涨2.1%至1,589点",
+   "en": "KLCI rises for a fourth straight day, up 2.1% on the week to 1,589"
+  },
+  "analysis": {
+   "zh": "The Star报道,富时马来西亚综指周五上涨18.26点或1.16%,收1,589.24点,全周涨32.73点。涨跌比为727比363,广泛买盘加上区域股市普遍上涨支持情绪;令吉兑美元报4.1215。外资当日(周四)净卖出RM2,400万。",
+   "en": "The Star reports the FBM KLCI rose 18.26 points, or 1.16%, to 1,589.24 on Friday, gaining 32.73 points on the week. Gainers beat losers 727 to 363, helped by broad buying and a regional rally; the ringgit was at 4.1215 to the US dollar. Foreign investors were net sellers of RM24 million on Thursday."
+  },
+  "dda": {
+   "zh": "本地股市连日上涨时,不必追高。持续定期投资,让每个月的投入自然跟随市场节奏。",
+   "en": "When the local market climbs for days, there's no need to chase. Staying with regular investing lets each month's contribution follow the market's rhythm."
+  },
+  "prs": {
+   "zh": "退休目标以年为单位,而非以日为单位。可趁市场好转时检视PRS进度,并考虑善用每年RM3,000的税务减免额度。",
+   "en": "Retirement goals run in years, not days. A healthier market is a good time to review PRS progress and consider using the RM3,000 yearly tax relief."
+  },
+  "lump": {
+   "zh": "指数上涨后,单笔投资者可检查持仓是否集中于少数板块,并按目标与风险承受度考虑分批进场以分散时间风险。",
+   "en": "After an index rise, lump-sum investors may check for concentration in a few sectors and consider phasing in to spread timing risk, in line with goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "令吉小幅走弱、外资净卖出,是债券基金需留意的资金流向信号;不过国内股市上涨对MGS与企业债/伊斯兰债券的直接影响有限,债券依然是平衡股市波动的角色。",
+   "en": "A slightly weaker ringgit and foreign net selling are flow signals bond funds watch, but the direct effect of a stock rally on MGS and corporate bonds/sukuk is limited; bonds still serve to balance equity swings."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/11/27/bursa-malaysia-ends-week-on-strong-note-as-klci-rallies-18-points"
+  }
+ },
+ {
+  "id": "2026-11-30-m4",
+  "time": "2026-11-30T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "OPEC+料维持2027年首季产量目标不变",
+   "en": "OPEC+ set to keep Q1 2027 output targets unchanged"
+  },
+  "analysis": {
+   "zh": "据Reuters经The Standard报道,OPEC+预计在周日会议上维持2027年第一季度产量目标不变,原因是伊朗战争扰乱海湾出口,成员对产能评估也有分歧。油价今年曾升破每桶100美元,近期随海湾出口回升与2027年供过于求预期而回落;Rystad预计明年全球日供过于求约500万桶。",
+   "en": "Per Reuters via The Standard, OPEC+ is set to keep Q1 2027 output targets unchanged at Sunday's meeting, as the Iran war disrupts Gulf exports and members disagree on capacity assessments. Oil topped US$100 a barrel this year but has eased as Gulf exports recover and a 2027 surplus is expected; Rystad projects a global surplus of about 5 million barrels a day next year."
+  },
+  "dda": {
+   "zh": "油价大幅波动会牵动通胀预期与市场情绪。定期定额让你无须猜测油价方向,持续投资即可。",
+   "en": "Big oil swings affect inflation expectations and market mood. DDA means you don't need to guess oil's direction; you simply keep investing."
+  },
+  "prs": {
+   "zh": "能源价格影响长期生活成本。做退休规划时,把通胀考虑进去,PRS的长期复利有助于对抗购买力下降。",
+   "en": "Energy prices feed into long-term living costs. Build inflation into your retirement plan; PRS's long horizon may help counter lost purchasing power."
+  },
+  "lump": {
+   "zh": "能源板块波动较大,若手上有单笔资金,应检查是否过度集中于单一主题或行业,并按目标与风险承受度决定节奏。",
+   "en": "Energy stocks can be volatile. With a lump sum, check you aren't over-concentrated in one theme or sector, and set your pace by goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "油价走低有助缓和通胀压力,通常对债券较为友好;但马来西亚为产油国,油价变动也牵涉财政与令吉。国家银行OPR与通胀走势仍是债券基金的主要参考。",
+   "en": "Lower oil may ease inflation pressure, which is generally friendlier to bonds; but Malaysia is an oil producer, so prices also touch fiscal revenue and the ringgit. Bank Negara's OPR and inflation remain the main references for bond funds."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/349951/OPEC-set-to-keep-oil-output-unchanged-as-Iran-war-capacity-rifts-persist"
+  }
+ },
+ {
+  "id": "2026-11-30-m5",
+  "time": "2026-11-30T09:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台股收高,台积电涨1.63%至NT$2,180",
+   "en": "Taiwan shares end higher as TSMC gains 1.63% to NT$2,180"
+  },
+  "analysis": {
+   "zh": "Focus Taiwan报道,加权指数周五涨0.40%收39,308.08点;台积电上涨1.63%,贡献约280点,占大盘市值逾40%。外资当日在主板净卖出NT$296.3亿。联发科下跌0.67%,联电跌1.46%。",
+   "en": "Focus Taiwan reports the Taiex rose 0.40% to 39,308.08 on Friday; TSMC gained 1.63% and added about 280 points, with the stock making up over 40% of market capitalisation. Foreign investors net sold NT$29.63 billion. MediaTek fell 0.67% and UMC 1.46%."
+  },
+  "dda": {
+   "zh": "单一公司占大盘比重很高,提醒我们分散的重要。通过信托基金投资,可间接参与多个市场与行业,配合定期定额降低时间风险。",
+   "en": "One company making up such a large share of a market is a reminder to diversify. Investing through unit trust funds can give indirect exposure to many markets and sectors, and DDA helps lower timing risk."
+  },
+  "prs": {
+   "zh": "退休组合可考虑跨地区分散,避免过度依赖单一市场或企业,并按退休年龄适度调整风险。",
+   "en": "A retirement portfolio may benefit from regional diversification, avoiding heavy dependence on one market or company, with risk adjusted gradually as retirement nears."
+  },
+  "lump": {
+   "zh": "芯片股涨跌集中,单笔投资前先检查组合内的科技与半导体占比,并衡量自己能承受多大的回撤。",
+   "en": "Chip stocks move in clusters. Before investing a lump sum, check your tech and semiconductor weighting and how much of a drawdown you can tolerate."
+  },
+  "bond": {
+   "zh": "台股与台积电对本地债券基金影响间接,多通过区域风险情绪与资金流向传导。债券基金仍可在股市震荡时扮演稳定组合的角色。",
+   "en": "Taiwan stocks and TSMC affect Malaysian bond funds only indirectly, mainly via regional risk sentiment and capital flows. Bond funds can still help steady a portfolio when equities are choppy."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202611270014"
+  }
+ },
+ {
+  "id": "2026-11-30-m6",
+  "time": "2026-11-30T09:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "韩国研究把股市稳定基金扩大一倍至20万亿韩元",
+   "en": "South Korea weighs doubling its stock stabilisation fund to 20 trillion won"
+  },
+  "analysis": {
+   "zh": "据Yonhap经The Standard报道,韩国五大金融集团及其他银行、保险与券商正考虑把各自承诺提高到2万亿韩元,使基金近乎翻倍至20万亿韩元。花旗估计基金最终可能达40万亿韩元,最早12月动用。监管机构倾向维持现行卖空规则,加强监控非法卖空。上周五韩国Kospi涨4.34%。",
+   "en": "Per Yonhap via The Standard, South Korea's five major financial groups and other banks, insurers and brokerages are considering raising pledges to 2 trillion won each, nearly doubling the fund to 20 trillion won. Citigroup estimates it could eventually reach 40 trillion won and be deployed as early as December. Regulators prefer keeping current short-selling rules and tightening monitoring. The Kospi rose 4.34% on Friday."
+  },
+  "dda": {
+   "zh": "各国政府在市场剧烈波动时出手稳市,说明波动属常态。长期投资者以定期定额坚持纪律,往往比试图把握时机更从容。",
+   "en": "Governments stepping in during sharp swings shows volatility is part of investing. Long-term investors who keep DDA discipline often feel calmer than those trying to time the market."
+  },
+  "prs": {
+   "zh": "亚洲市场波动提醒退休投资者:保持分散并定期检视,而非因新闻频繁更改PRS基金。",
+   "en": "Asian volatility reminds retirement investors to stay diversified and review periodically, rather than switching PRS funds on each headline."
+  },
+  "lump": {
+   "zh": "市场急跌急涨时,单笔资金宜按目标与风险承受度考虑分批入场,并避免集中押注单一市场。",
+   "en": "When markets fall and rebound sharply, a lump sum may be phased in according to goals and risk tolerance, avoiding concentration in one market."
+  },
+  "bond": {
+   "zh": "亚洲股市动荡可能影响区域风险情绪和外资流向,间接牵动令吉与本地债券。债券基金通常能为组合提供一定缓冲。",
+   "en": "Asian equity turbulence may affect regional risk sentiment and foreign flows, indirectly touching the ringgit and local bonds. Bond funds generally provide some cushioning to a portfolio."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/349948/South-Korea-weighs-doubling-stock-stabilization-fund-to-20-trillion-won-Yonhap-reports"
+  }
+ }
+]
