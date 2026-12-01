@@ -62,7 +62,7 @@
     // "今日速览" — one per update: key figures, the 2–3 headlines, and Kelly's view.
     summary(it) {
       const figs = (it.figures || []).map(f => `
-      <div class="sfig"><div class="sfig-l">${bi(f.label)}</div><div class="sfig-v">${esc(f.value)}</div>${f.change ? `<div class="sfig-c ${f.dir === 'up' ? 'up' : f.dir === 'dn' ? 'dn' : ''}">${typeof f.change === 'object' ? bi(f.change) : esc(f.change)}</div>` : ''}</div>`).join('');
+      <div class="sfig ${f.dir === 'up' ? 'up' : f.dir === 'dn' ? 'dn' : ''}"><div class="sfig-l">${bi(f.label)}</div><div class="sfig-v">${esc(f.value)}</div>${f.change ? `<div class="sfig-c ${f.dir === 'up' ? 'up' : f.dir === 'dn' ? 'dn' : ''}">${f.dir === 'up' ? '▲ ' : f.dir === 'dn' ? '▼ ' : ''}${typeof f.change === 'object' ? bi(f.change) : esc(f.change)}</div>` : ''}</div>`).join('');
       const pts = (it.points || []).map(p => `<li>${bi(p)}</li>`).join('');
       const srcs = (it.sources || (it.source ? [it.source] : [])).filter(s => s && s.url)
         .map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join(' · ');
