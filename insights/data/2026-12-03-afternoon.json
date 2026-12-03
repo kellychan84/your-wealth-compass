@@ -1,0 +1,179 @@
+[
+ {
+  "id": "2026-12-03-a1",
+  "time": "2026-12-03T17:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "台股周四大涨1.92%,重回4.2万点上方",
+   "en": "Taiwan shares jump 1.92% to close back above 42,000"
+  },
+  "analysis": {
+   "zh": "台湾加权指数周四收涨791.08点,报42,043.09点,成交额约7,592.3亿新台币。早上开盘时指数一度低开约40点,收盘大幅反弹,与周三因获利回吐收在41,252.01点形成对比。就像爬楼梯停下来喘口气后,又继续往上走了一段。",
+   "en": "The Taiex closed up 791.08 points, or 1.92%, at 42,043.09 on turnover of about NT$759.2 billion. It opened about 40 points lower at 41,212.15 this morning before rebounding strongly, a contrast to Wednesday's profit-taking close at 41,252.01. It is like pausing to catch your breath on a long staircase and then climbing another flight."
+  },
+  "dda": {
+   "zh": "一天内情绪可以从获利回吐转为大涨,正是为什么定期定额(DDA)不需要判断高低点,持续投入就好。",
+   "en": "Sentiment swung from profit-taking to a big rally within a day, which is why DDA does not require calling highs and lows; you simply keep investing."
+  },
+  "prs": {
+   "zh": "亚洲科技股在不少环球和区域基金中占比不低。PRS基金成员可留意基金的行业分布是否符合退休年限,并记得每年最高RM3,000的税务减免。",
+   "en": "Asian tech carries a meaningful weight in many global and regional funds. PRS members may check their fund's sector mix against their timeline, and remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "指数急涨后,单笔资金不宜一次性投入,可考虑分阶段进场,并检查是否过度集中在半导体领域。",
+   "en": "After a sharp rally a lump sum need not go in all at once; phasing in may help, along with a check for over-concentration in semiconductors."
+  },
+  "bond": {
+   "zh": "台股涨跌对马来西亚债券基金没有直接影响,主要通过全球风险情绪间接传导。股市波动时,债券通常扮演组合的平衡者。",
+   "en": "Taiwan equity moves do not directly affect Malaysian bond funds; the link is indirect through global risk sentiment. When equities swing, bonds generally act as a balancer."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612030010"
+  }
+ },
+ {
+  "id": "2026-12-03-a2",
+  "time": "2026-12-03T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "香港11月PMI降至49.3,私营部门转入收缩",
+   "en": "Hong Kong PMI falls to 49.3 in November as private sector contracts"
+  },
+  "analysis": {
+   "zh": "标普全球数据显示,香港11月采购经理指数降至49.3,低于50的荣枯线,为4月以来最大跌幅。新业务小幅下滑,企业归因于本地需求疲弱、客户预算紧缩和利率偏高;不过来自内地的需求连续第六个月上升,整体出口需求连续第三个月增长,只是增速放缓。投入成本涨幅是2025年8月以来最慢,企业对未来一年仍偏悲观。就像一家店外面客人还在来,但店内的客人少了。",
+   "en": "S&P Global's Hong Kong PMI fell to 49.3 in November, below the 50 neutral mark and the sharpest decline since April. New business slipped, which firms attributed to weak domestic conditions, tight client budgets and higher interest rates, while mainland demand rose for a sixth month and export demand for a third, both at slower rates. Input cost inflation was the slowest since August 2025, and firms stayed pessimistic about the year ahead. It is like a shop where outside visitors keep coming but fewer customers are walking in."
+  },
+  "dda": {
+   "zh": "经济数据放缓时,市场情绪可能转弱,但长期投资者不必因单月数据改变节奏。定期定额(DDA)的纪律在于持续投入,让时间平均成本。",
+   "en": "Soft data can sour sentiment, but long-term investors need not change pace on one month's reading. The discipline of DDA is to keep investing and let time average out cost."
+  },
+  "prs": {
+   "zh": "退休规划看的是几十年。若PRS基金包含中国或香港市场,可以留意其比重是否仍符合自己的退休年限,并记得每年最高RM3,000的税务减免。",
+   "en": "Retirement planning spans decades. If your PRS fund holds China or Hong Kong exposure, you may check that its weight still suits your timeline, and remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔资金若想参与大中华市场,可以考虑分阶段投入以分散时机风险,并先对照自己的目标和风险承受度。",
+   "en": "A lump sum seeking Greater China exposure may be phased in to spread timing risk, starting from your own goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "香港经济放缓和物价压力减弱,可能让区域利率预期稍微缓和,但马来西亚债券基金主要仍受国家银行OPR和美债收益率影响。影响较间接,债券一般仍是组合的稳定器。",
+   "en": "Slower Hong Kong activity and cooler price pressure may ease regional rate expectations a little, but Malaysian bond funds still mainly follow Bank Negara's OPR and US yields. The effect is indirect, and bonds generally remain a portfolio stabiliser."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350364/HK-PMI-turns-to-contraction-down-to-493-in-November"
+  }
+ },
+ {
+  "id": "2026-12-03-a3",
+  "time": "2026-12-03T17:00:00+08:00",
+  "tags": [
+   "cn",
+   "fed"
+  ],
+  "title": {
+   "zh": "法巴预期2027年中国经济“勉力前行”,美联储连续加息",
+   "en": "BNP Paribas sees China 'muddling through' in 2027, with back-to-back Fed hikes"
+  },
+  "analysis": {
+   "zh": "法国巴黎银行预计2027年全球经济增长,受美国人工智能投资和欧洲国防开支支撑,但通胀难以降下来。该行首席中国经济学家预期中国增长“勉力前行”,GDP目标料在4.5%至5%,出口量增长7%至8%,央行只会在2027年第二季降息10个基点。外汇策略师预计美联储从12月起连续加息,日本央行2027年共加息三次。就像一艘船逆风前行,有动力,但速度不会太快。",
+   "en": "BNP Paribas expects 2027 to bring global growth, backed by US AI investment and European defence spending, though inflation will be hard to bring down. Its chief China economist sees China 'muddling through', with a GDP target of 4.5% to 5%, export volume growth of 7% to 8% and only a 10-basis-point PBOC cut in Q2 2027. Its FX strategist projects back-to-back Fed hikes starting in December, and three Bank of Japan hikes in total. It is like sailing into a headwind: there is power, but not much speed."
+  },
+  "dda": {
+   "zh": "机构的年度展望只是预测,会随数据变化。定期定额(DDA)不依赖预测,重点是持续投入并定期检视目标。",
+   "en": "Annual outlooks are forecasts and change with the data. DDA does not rely on forecasts; the point is to keep investing and review your goals regularly."
+  },
+  "prs": {
+   "zh": "全球增长与高利率并存,提醒我们退休储蓄要长期规划。可借机检视PRS基金的资产配置,并记得每年最高RM3,000的税务减免。",
+   "en": "Growth alongside higher rates is a reminder that retirement saving is a long game. It is a fair moment to review your PRS fund's mix, and to remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "面对多种预测,单笔资金可以考虑分阶段投入,并检查组合是否过度集中在单一市场或主题。",
+   "en": "With many forecasts around, a lump sum may be phased in, with a check that the portfolio is not over-concentrated in one market or theme."
+  },
+  "bond": {
+   "zh": "如果联储真的连续加息,美债收益率可能维持高位,并影响令吉和外资流向,进而间接影响马来西亚债券基金(MGS、企业债和伊斯兰债券)。债券价格通常与收益率反向波动,票息收入有助长期持有者缓冲。",
+   "en": "If the Fed does hike back to back, US yields may stay elevated and affect the ringgit and foreign flows, indirectly reaching Malaysian bond funds (MGS, corporate bonds and sukuk). Bond prices usually move opposite to yields, and coupon income can cushion long-term holders."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350366/2027-to-be-a-year-of-global-economic-growth-with-China-muddling-through-BNP-Paribas"
+  }
+ },
+ {
+  "id": "2026-12-03-a4",
+  "time": "2026-12-03T17:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "黄仁勋周四出席参议院听证会,芯片出口管制受关注",
+   "en": "Nvidia's Huang faces Senate hearing on chip export controls"
+  },
+  "analysis": {
+   "zh": "英伟达首席执行官黄仁勋周四将在参议院银行委员会公开作证,议题涉及对华芯片出口管制和芯片是否被转运。他在书面证词中表示,不相信新加坡云计算公司Megaspeed曾把芯片转运到中国,并称英伟达没有向任何他认为会转运的客户出售受限芯片,同时会继续调查并配合政府。周二他已在众议院闭门作证,议员对其说法看法不一。周三美股半导体股承压,英伟达盘中跌约3%。就像考场外的监考更严了,制度的松紧会影响整个行业。",
+   "en": "Nvidia CEO Jensen Huang is due to testify publicly before the Senate Banking Committee on Thursday on chip export controls and possible diversion of chips to China. In written testimony he said he did not believe Singapore-based cloud firm Megaspeed was diverting chips to China and that Nvidia has not sold restricted chips to any customer it believed would divert them, adding that it would keep investigating and cooperate with inquiries. He testified behind closed doors to House panels on Tuesday, and lawmakers differed on how to read his remarks. Chip shares came under pressure on Wednesday, with Nvidia down about 3% intraday. It is like exam supervision getting stricter: how tight the rules are can affect a whole industry."
+  },
+  "dda": {
+   "zh": "单一公司的新闻可能带来短期波动,而分散投资的信托基金可以降低依赖某一家公司的风险。定期定额(DDA)让你在不同价位持续投入。",
+   "en": "One company's headlines can cause short-term swings, while a diversified unit trust reduces reliance on any single firm. DDA keeps you investing across different price levels."
+  },
+  "prs": {
+   "zh": "科技股在不少环球基金中占比不低。退休规划应留意PRS基金的行业分布,而不是只追逐热门主题,并记得每年最高RM3,000的税务减免。",
+   "en": "Tech weighs heavily in many global funds. Retirement planning should look at a PRS fund's sector mix rather than chase a hot theme, and remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "政策与监管消息可能带来波动。单笔资金可以考虑分阶段投入,并检查与现有持仓在人工智能板块的重叠。",
+   "en": "Policy and regulatory news can add volatility. A lump sum may be phased in, with a check for overlap in AI-related holdings."
+  },
+  "bond": {
+   "zh": "这则新闻对马来西亚债券基金没有直接影响。债券基金的作用在于提供较稳定的收入,平衡股票部分的波动。",
+   "en": "This news has no direct effect on Malaysian bond funds. Their role is to provide steadier income and balance the volatility of the equity portion."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+  }
+ },
+ {
+  "id": "2026-12-03-a5",
+  "time": "2026-12-03T17:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指早盘持稳1,600点,分析员看区间整理",
+   "en": "FBM KLCI holds near 1,600 in early trade as analysts expect a range-bound session"
+  },
+  "analysis": {
+   "zh": "富时隆综指周四早上9时13分报1,601.80点,下跌0.90点(0.06%),开盘报1,603.37点。Rakuten Trade预计全天在1,595至1,610点之间整理,并指出周三尾盘卖压与美元走强、市场预期美联储下周可能加息有关;Berjaya Research认为1,600点是关键支撑。Malacca Securities则看到资金转向小型股和盈利复苏概念股,并称令吉走弱可能对手套业带来助力。这是早盘的报道,本地缺乏新的催化剂。",
+   "en": "At 9.13am on Thursday the FBM KLCI was down 0.90 points (0.06%) at 1,601.80 after opening at 1,603.37. Rakuten Trade expects a 1,595 to 1,610 range and linked Wednesday's late selling to a stronger US dollar ahead of a possible Fed hike next week, while Berjaya Research named 1,600 as key support. Malacca Securities sees interest spreading to small caps and earnings-recovery plays and said a weaker ringgit could help glove makers. This is an early-trade report, with few fresh local catalysts."
+  },
+  "dda": {
+   "zh": "大盘在关键点位附近整理是常见现象。定期定额(DDA)不需要判断支撑位和阻力位,持续投入即可。",
+   "en": "Consolidation around a key level is common. DDA does not require reading support and resistance; you simply keep investing."
+  },
+  "prs": {
+   "zh": "本地市场的短期起伏不改变退休规划的长期方向。可定期检视PRS基金的组合是否符合退休年限,并记得每年最高RM3,000的税务减免。",
+   "en": "Short-term local swings do not change the long-term direction of retirement planning. Review your PRS fund's mix periodically against your timeline, and remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "市场在区间整理时,单笔资金可以考虑分阶段投入,并检查是否过度集中在本地某一行业。",
+   "en": "When the market is range-bound, a lump sum may be phased in, with a check for over-concentration in one local sector."
+  },
+  "bond": {
+   "zh": "美联储加息预期和美元走强可能影响令吉与外资流向,进而间接影响马来西亚政府债券(MGS)。国家银行OPR路径和美债收益率仍是主要因素,债券基金一般仍是组合的稳定器。",
+   "en": "Fed hike expectations and a firmer dollar may affect the ringgit and foreign flows, indirectly touching Malaysian government securities (MGS). Bank Negara's OPR path and US yields remain the main drivers, and bond funds generally stay a portfolio stabiliser."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-slips-in-early-trade-clings-to-1600-level"
+  }
+ }
+]
