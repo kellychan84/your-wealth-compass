@@ -2,6 +2,304 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-12-03-m0",
+  "kind": "summary",
+  "time": "2026-12-03T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股涨跌互现、资金转向防御股,令吉跌至一年低位",
+   "en": "Wall Street mixed as money rotates to defensives; ringgit hits a one-year low"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,401.26",
+    "change": "-0.04%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "24,689.01",
+    "change": "-0.45%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "台湾加权指数",
+     "en": "Taiex"
+    },
+    "value": "41,252.01",
+    "change": "-0.69%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,602.70",
+    "change": "-0.35%",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "道指升0.63%,纳指跌0.45%,科技和半导体股承压,公用事业与医疗保健领涨。",
+    "en": "The Dow rose 0.63% while the Nasdaq fell 0.45%, with tech and chip shares under pressure and utilities and healthcare leading."
+   },
+   {
+    "zh": "交易员已完全消化联储12月9日加息25个基点的预期。",
+    "en": "Traders fully price a 25-basis-point Fed hike on December 9."
+   },
+   {
+    "zh": "霍尔木兹海峡油轮遇袭,布伦特原油升3.9%至95.79美元;令吉跌至一年低位。",
+    "en": "Tanker attacks in Hormuz lifted Brent 3.9% to $95.79, and the ringgit slid to a one-year low."
+   }
+  ],
+  "takeaway": {
+   "zh": "市场每天都有新的故事,但长期目标不会因为一天的涨跌而改变。利率和汇率变化时,更值得和信托基金顾问一起检视组合是否仍符合你的目标和风险承受度。",
+   "en": "Markets bring a new story every day, but your long-term goals do not change with one day's move. When rates and currencies shift, it is a good time to review with your unit trust consultant whether your portfolio still fits your goals and risk tolerance."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://cnbc.com/2026/12/02/gold-dollar-us-jobs-federal-reserve.html"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202612020017"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/02/fbm-klci-holds-above-1600-ringgit-slumps-to-one-year-low"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-m1",
+  "time": "2026-12-03T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "美股周三:道指连涨、纳指回落,资金从科技股转向防御股",
+   "en": "Wall Street Wednesday: Dow edges up, Nasdaq slips as money rotates from tech to defensives"
+  },
+  "analysis": {
+   "zh": "周三收盘,道指升0.63%至51,257.32点,标普500微跌0.04%至7,401.26点,纳指跌0.45%至24,689.01点。公用事业和医疗保健领涨,人工智能和半导体股因估值、美债收益率上升和对华芯片出口审查而承压,英伟达盘中跌约3%。就像球队换了主力上场,整体比分变化不大,但场上的人换了。",
+   "en": "The Dow rose 0.63% to 51,257.32, the S&P 500 slipped 0.04% to 7,401.26 and the Nasdaq fell 0.45% to 24,689.01. Utilities and healthcare led while AI and chip shares came under pressure from valuations, rising Treasury yields and scrutiny of chip exports to China; Nvidia fell about 3% intraday. It is like a team swapping its starters: the scoreboard barely moves, but who is on the field has changed."
+  },
+  "dda": {
+   "zh": "指数几乎持平,内部却有明显轮动,这正是定期定额(DDA)不必押注单一板块的原因:每月固定投入,让时间帮你平均成本。",
+   "en": "The index barely moved but leadership rotated underneath, which is why DDA does not need a bet on any one sector: a fixed monthly amount lets time average out your cost."
+  },
+  "prs": {
+   "zh": "板块轮动提醒我们,退休储蓄应分散而不是押注热门主题。可趁此检视PRS基金的组合是否仍符合退休年限,并记得每年最高RM3,000的税务减免。",
+   "en": "Sector rotation is a reminder that retirement savings are better diversified than tied to a hot theme. It is a fair moment to check that your PRS fund still fits your timeline, and to remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "如果手上有单笔资金,可以考虑分阶段投入以分散入市时间风险,同时检查组合是否过度集中在人工智能相关板块,并确认符合自己的目标和风险承受度。",
+   "en": "If you hold a lump sum, phasing in may help spread timing risk. It also helps to check for over-concentration in AI-related names and that the mix matches your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美债收益率走高可能影响全球债券价格,并通过令吉和外资流向间接影响马来西亚债券基金(MGS、企业债和伊斯兰债券)。股市轮动时,债券通常仍扮演组合平衡者的角色。",
+   "en": "Higher US yields may weigh on global bond prices and reach Malaysian bond funds (MGS, corporate bonds and sukuk) indirectly via the ringgit and foreign flows. When equities rotate, bonds generally still act as a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
+  }
+ },
+ {
+  "id": "2026-12-03-m2",
+  "time": "2026-12-03T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "美国就业数据偏软,市场几乎完全预期联储12月9日再加息",
+   "en": "Softer US jobs data, yet traders fully price a Fed hike on December 9"
+  },
+  "analysis": {
+   "zh": "ADP数据显示11月美国私营部门新增7.6万个职位,低于预期的8万个,10月数据下修至6.7万个;不过职位空缺意外升至近两年半高位。交易员已完全消化12月9日加息25个基点的预期,CME FedWatch显示1月再加息的概率为72%。就像天气预报反复说有雨,大家早已带好伞,关键看接下来的非农报告。",
+   "en": "ADP showed private payrolls rose by 76,000 in November, below the 80,000 expected, with October revised down to 67,000, while job openings unexpectedly rose to a nearly 2½-year high. Traders fully price a 25-basis-point hike on December 9, and the CME FedWatch Tool shows a 72% chance of another in January. It is like a forecast that has promised rain for days: everyone has packed an umbrella, and attention turns to Friday's payrolls report."
+  },
+  "dda": {
+   "zh": "利率政策的短期变化难以预测,定期定额(DDA)的纪律在于持续投入,而不是等利率尘埃落定。",
+   "en": "Short-term rate moves are hard to predict; the discipline of DDA is to keep investing rather than waiting for rates to settle."
+  },
+  "prs": {
+   "zh": "利率上升的环境下,PRS基金中的债券部分和股票部分可能反应不同,值得定期检视组合比例是否符合退休年限。",
+   "en": "In a rising-rate environment the bond and equity parts of a PRS fund may react differently, so it is worth reviewing periodically that the mix suits your retirement timeline."
+  },
+  "lump": {
+   "zh": "单笔资金遇到加息周期,可以考虑分阶段投入,并先确认这笔钱的用途和时间长短,再决定风险水平。",
+   "en": "With a hiking cycle under way, a lump sum may be phased in, and it helps to define the purpose and time horizon of the money first and then the risk level."
+  },
+  "bond": {
+   "zh": "联储加息可能推高美债收益率,令吉和外资流向可能受影响,国家银行(OPR)的决策也会参考外部环境。债券基金价格通常与收益率反向波动,持有期较长时票息收入有助缓冲。",
+   "en": "Fed hikes may lift US yields and affect the ringgit and foreign flows, and Bank Negara's OPR decisions also weigh the external backdrop. Bond fund prices usually move opposite to yields, while coupon income can help cushion over a longer holding period."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://cnbc.com/2026/12/02/gold-dollar-us-jobs-federal-reserve.html"
+  }
+ },
+ {
+  "id": "2026-12-03-m3",
+  "time": "2026-12-03T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "霍尔木兹海峡油轮再遭袭击,布伦特原油收于95.79美元",
+   "en": "Hormuz tanker attacks lift Brent to $95.79"
+  },
+  "analysis": {
+   "zh": "布伦特原油期货上涨3.9%至每桶95.79美元,WTI升1.2%至87.44美元。伊朗革命卫队称三艘油轮在离开霍尔木兹海峡时触雷(尚未获证实),阿联酋11月原油出口也降至三个月低位。但美国商业原油库存增加330万桶,远超预期,ING也预计2027年供应将过剩,限制了涨幅。油价12月至今升约6%,此前11月跌逾20%。",
+   "en": "Brent futures rose 3.9% to $95.79 a barrel and WTI 1.2% to $87.44. Iran's Revolutionary Guards claimed three tankers hit mines leaving the Strait of Hormuz (unverified), and UAE crude exports fell to a three-month low in November. US crude inventories rose 3.3 million barrels, far above forecasts, and ING expects a 2027 surplus, which limited gains. Oil is up about 6% in December after falling more than 20% in November."
+  },
+  "dda": {
+   "zh": "油价短期受地缘消息牵动,但长期投资者不必追逐每一次波动;定期定额让你在不同价位持续投入,降低择时压力。",
+   "en": "Oil reacts to geopolitical headlines in the short run, but long-term investors need not chase each swing; DDA keeps you investing across different price levels and reduces timing pressure."
+  },
+  "prs": {
+   "zh": "油价影响通胀预期,而通胀会侵蚀退休储蓄的购买力。这也是为什么退休规划需要考虑长期通胀,并善用每年最高RM3,000的PRS税务减免。",
+   "en": "Oil feeds into inflation expectations, and inflation erodes the purchasing power of retirement savings. That is why retirement planning should allow for long-term inflation, and make use of the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔资金面对地缘风险引发的波动,可以考虑分阶段投入,并检查组合是否集中在能源或周期性行业。",
+   "en": "With geopolitically driven volatility, a lump sum may be phased in, and it helps to check for concentration in energy or cyclical sectors."
+  },
+  "bond": {
+   "zh": "油价上升可能推高通胀预期,令利率维持高位的时间变长,对债券价格不利;但对马来西亚这样的产油国,油价与令吉、财政收入也有关联,影响需综合来看。",
+   "en": "Higher oil may lift inflation expectations and keep rates high for longer, which is unfavourable for bond prices; for an oil exporter like Malaysia, oil also links to the ringgit and government revenue, so the effect should be read as a whole."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172"
+  }
+ },
+ {
+  "id": "2026-12-03-m4",
+  "time": "2026-12-03T09:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "台股周三收低0.69%,市场在4.2万点关口前获利回吐",
+   "en": "Taiwan stocks close down 0.69% as investors take profit near the 42,000 mark"
+  },
+  "analysis": {
+   "zh": "台湾加权指数收跌288.03点至41,252.01点,成交额约9,919亿新台币。指数自11月底已累计上涨12.69%,由人工智能相关股领涨,交易员指接近4.2万点的技术阻力区。台积电逆势升1.32%至2,310新台币,联发科跌5.65%,世芯电子跌7.09%。就像爬楼梯爬了一大段后停下来喘口气。",
+   "en": "The Taiex closed down 288.03 points at 41,252.01 on turnover of about NT$991.9 billion. It had gained 12.69% since late November, led by AI-related stocks, and dealers pointed to technical resistance near 42,000. TSMC rose 1.32% to NT$2,310 while MediaTek fell 5.65% and Alchip 7.09%. It is like climbing a long flight of stairs and stopping to catch your breath."
+  },
+  "dda": {
+   "zh": "短期大涨后的获利回吐很常见。定期定额(DDA)的好处是不需要判断高低点,持续投入即可。",
+   "en": "Profit-taking after a sharp run is common. DDA's advantage is that you do not need to call highs and lows; you simply keep contributing."
+  },
+  "prs": {
+   "zh": "亚洲科技股在不少环球或区域基金中占比不低,PRS基金成员可留意自己基金的行业分布,确保符合退休年限与风险承受度。",
+   "en": "Asian tech has a meaningful weight in many global and regional funds, so PRS members may check their fund's sector mix against their timeline and risk tolerance."
+  },
+  "lump": {
+   "zh": "单笔资金不宜在指数短期急升后一次性投入,可考虑分阶段进场,并检查是否过度集中在半导体领域。",
+   "en": "A lump sum need not go in all at once after a sharp rally; phasing in may help, along with a check for over-concentration in semiconductors."
+  },
+  "bond": {
+   "zh": "台股涨跌对马来西亚债券基金没有直接影响,主要通过全球风险情绪和资金流向间接传导。股市波动时,债券通常是组合的平衡者。",
+   "en": "Taiwan equity moves do not directly affect Malaysian bond funds; the link runs indirectly through global risk sentiment and capital flows. When equities swing, bonds generally act as a balancer."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612020017"
+  }
+ },
+ {
+  "id": "2026-12-03-m5",
+  "time": "2026-12-03T09:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "英伟达扩大美国制造,联手台积电、鸿海和纬创",
+   "en": "Nvidia expands US manufacturing with TSMC, Hon Hai and Wistron"
+  },
+  "analysis": {
+   "zh": "英伟达宣布与台积电、鸿海和纬创等伙伴扩大美国制造,目标是增加计算系统与零组件的美国产量,可能创造30万个以上制造业职位。台积电亚利桑那前三座晶圆厂预计带来6,000个直接制造职位;鸿海将率先制造基于英伟达DSX POD设计的模块化人工智能数据中心,2027年初开始交付。这像是把供应链的一部分搬到客户家门口。",
+   "en": "Nvidia said it is expanding US manufacturing with partners including TSMC, Foxconn (Hon Hai) and Wistron, aiming to raise US production of computing systems and components, with potential for over 300,000 manufacturing jobs. TSMC's first three Arizona plants are expected to create 6,000 direct jobs, and Foxconn will be first to build containers based on Nvidia's DSX POD design for modular AI data centres, with deliveries from early 2027. It is like moving part of the supply chain closer to the customer."
+  },
+  "dda": {
+   "zh": "人工智能供应链的投资属于长期趋势,但个别公司股价波动大。定期定额(DDA)配合分散的信托基金,可以降低单一公司风险。",
+   "en": "AI supply-chain investment is a long-term theme, but individual share prices swing. DDA into diversified unit trusts can reduce single-company risk."
+  },
+  "prs": {
+   "zh": "科技主题可能已占不少环球基金的比重,退休规划应留意PRS基金的行业分布,而不是只追逐热门主题。",
+   "en": "The tech theme may already carry a large weight in global funds, so retirement planning should look at a PRS fund's sector mix rather than chase a hot theme."
+  },
+  "lump": {
+   "zh": "单笔资金想参与科技长期趋势时,可以考虑分阶段投入,并检查与现有持仓的重叠,避免不知不觉过度集中。",
+   "en": "A lump sum seeking exposure to a long-term tech trend may be phased in, with a check for overlap with existing holdings to avoid hidden concentration."
+  },
+  "bond": {
+   "zh": "这则消息对马来西亚债券基金没有直接影响。债券基金的作用在于提供较稳定的收入来源,平衡股票部分的波动。",
+   "en": "This news has no direct effect on Malaysian bond funds. Their role is to offer steadier income and balance the volatility of the equity portion."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612020005"
+  }
+ },
+ {
+  "id": "2026-12-03-m6",
+  "time": "2026-12-03T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "令吉跌至一年低位,KLCI守住1,600点",
+   "en": "Ringgit hits a one-year low while the KLCI holds above 1,600"
+  },
+  "analysis": {
+   "zh": "令吉周三一度跌0.6%至4.1582兑1美元,为去年11月以来最弱,过去一个月跌约2%,是亚洲货币中表现最差的。原因包括美国可能对马来西亚商品加征18%至25%关税(初步方案,最终决定在2027年第一季)、对先进芯片出口的审查,以及11月外资连续第四个月流出马股。就像天气转凉时多穿一件衣服:先看清原因,再谈应对。",
+   "en": "The ringgit fell as much as 0.6% to 4.1582 per dollar on Wednesday, its weakest since last November, and has lost about 2% in a month, the worst in Asia. Reasons include possible US tariffs of 18% to 25% on Malaysian goods (preliminary, with a final decision due in Q1 2027), tighter scrutiny of advanced chip exports, and a fourth straight month of foreign equity outflows in November. It is like adding a layer when the weather turns cool: understand the cause first, then consider the response."
+  },
+  "dda": {
+   "zh": "令吉走弱会影响海外投资的马币价值,但长期投资者不必因短期汇率波动而中止定期定额(DDA),分散到不同市场与货币也是方法之一。",
+   "en": "A weaker ringgit affects the ringgit value of overseas holdings, but long-term investors need not pause DDA over short-term currency moves; spreading across markets and currencies is one approach."
+  },
+  "prs": {
+   "zh": "退休储蓄的时间很长,汇率会涨跌。可以趁机了解自己的PRS基金有多少海外资产,并记得每年最高RM3,000的税务减免。",
+   "en": "Retirement saving spans many years and currencies go up and down. It is a good moment to learn how much overseas exposure your PRS fund has, and to remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔资金如要投资海外,可以考虑分阶段兑换和投入,分散汇率与入市时间的风险,并先确认资金用途。",
+   "en": "A lump sum going overseas may be converted and invested in phases to spread currency and timing risk, after confirming what the money is for."
+  },
+  "bond": {
+   "zh": "令吉走弱和外资流出可能影响马来西亚政府债券(MGS)的需求与收益率,国家银行的政策和关税进展也值得关注。债券基金的票息收入有助长期持有者缓冲波动。",
+   "en": "A weaker ringgit and foreign outflows may affect demand and yields for Malaysian government securities (MGS), and Bank Negara policy and tariff developments are worth watching. A bond fund's coupon income can help long-term holders cushion volatility."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/02/malaysian-ringgit-drops-to-one-year-low-on-tariffs-outflows"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-02-m0",
   "kind": "summary",
   "time": "2026-12-02T09:00:00+08:00",
