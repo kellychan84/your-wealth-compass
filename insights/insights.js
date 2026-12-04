@@ -2,6 +2,341 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-12-04-m0",
+  "kind": "summary",
+  "time": "2026-12-04T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股涨跌互现,今晚美国11月就业数据成焦点;台股大涨1.92%",
+   "en": "Wall Street ends mixed ahead of tonight's US jobs report; Taiex jumps 1.92%"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,405.98",
+    "change": "+0.06%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "24,773.02",
+    "change": "+0.34%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "台湾加权指数",
+     "en": "Taiex"
+    },
+    "value": "42,043.09",
+    "change": "+1.92%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,596.05",
+    "change": "-0.41%",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "道指跌0.20%结束七连涨,标普500升0.06%、纳指升0.34%;网络安全股和量子计算股大涨,比特币重挫约10%。",
+    "en": "The Dow fell 0.20%, ending a seven-day winning streak, while the S&P 500 rose 0.06% and the Nasdaq 0.34%; cybersecurity and quantum stocks rallied and bitcoin dropped about 10%."
+   },
+   {
+    "zh": "美国11月非农数据今晚公布,市场预期新增约86,000个职位,联储12月会议临近。",
+    "en": "The US November jobs report is due tonight with consensus near +86,000 jobs, and the Fed meets next week."
+   },
+   {
+    "zh": "现货黄金升约2%至每盎司3,700美元以上;WTI原油跌约3%至84美元左右。",
+    "en": "Spot gold rose about 2% to above $3,700 an ounce, while WTI crude fell about 3% to around $84."
+   }
+  ],
+  "takeaway": {
+   "zh": "每天的涨跌都是短期的声音,长期目标才是你的指南针。利率和汇率变化时,不妨和信托基金顾问一起检视组合是否仍符合你的目标和风险承受度。",
+   "en": "Daily moves are short-term noise; your long-term goals are the compass. When rates and currencies shift, it is a good time to review with your unit trust consultant whether your portfolio still fits your goals and risk tolerance."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-225852272.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-020-5065530"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202612030010"
+   },
+   {
+    "name": "The Edge Malaysia",
+    "url": "https://theedgemalaysia.com/node/828386"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-m1",
+  "time": "2026-12-04T09:00:00+08:00",
+  "tags": [
+   "us"
+  ],
+  "title": {
+   "zh": "美股周四:道指结束七连涨,标普500和纳指微升",
+   "en": "Wall Street Thursday: Dow ends seven-day streak, S&P 500 and Nasdaq edge up"
+  },
+  "analysis": {
+   "zh": "周四收盘,道指跌0.20%至51,156.87点,标普500升0.06%至7,405.98点,纳指升0.34%至24,773.02点。IBM涨8.71%领涨道指,Salesforce跌4.93%;纽约证交所下跌股多于上涨股。就像长跑选手稍作喘息,整体方向未变,但步伐慢了下来。",
+   "en": "The Dow fell 0.20% to 51,156.87, the S&P 500 rose 0.06% to 7,405.98 and the Nasdaq gained 0.34% to 24,773.02. IBM jumped 8.71% to lead the Dow while Salesforce fell 4.93%, and decliners outnumbered advancers on the NYSE. It is like a distance runner catching a breath: the direction is unchanged, but the pace slowed."
+  },
+  "dda": {
+   "zh": "七连涨后的小幅回调很正常。定期定额(DDA)的好处是不必猜测哪一天是高点或低点,按月投入即可。",
+   "en": "A small pause after a seven-day run is normal. The benefit of DDA is that you need not guess the high or low of any day; you simply invest on schedule."
+  },
+  "prs": {
+   "zh": "短期的指数起伏对退休储蓄影响有限,更重要的是持续供款。别忘了PRS每年最高RM3,000的税务减免。",
+   "en": "Short-term index swings usually matter less for retirement savings than steady contributions. Remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "市场连涨之后,单笔资金可以考虑分阶段投入,以分散入市时间的风险,并检查组合是否过度集中,是否符合自己的目标和风险承受度。",
+   "en": "After a run higher, a lump sum may be phased in to spread timing risk, with a check on concentration and on whether it matches your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美股涨跌互现对马来西亚债券基金(MGS、企业债和伊斯兰债券)的直接影响有限,主要看美国利率预期和令吉走势。债券一般仍是组合的平衡者。",
+   "en": "Mixed US stocks have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk); US rate expectations and the ringgit matter more. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-020-5065530"
+  }
+ },
+ {
+  "id": "2026-12-04-m2",
+  "time": "2026-12-04T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "网络安全股和量子计算股大涨,比特币重挫约10%",
+   "en": "Cybersecurity and quantum stocks surge as bitcoin drops about 10%"
+  },
+  "analysis": {
+   "zh": "美国国安局呼吁机构尽快采用后量子加密后,资金从加密货币转向量子计算股:Rigetti涨16.12%、IonQ涨20.32%,比特币跌约10.4%至约53,036美元。Rigetti主要是量子处理器制造商,第三季业绩曾不及预期,说明这类上涨带有明显的题材炒作色彩。主题行情像烟花,绚丽但短暂。",
+   "en": "After the NSA urged organisations to adopt post-quantum cryptography quickly, money moved from crypto into quantum stocks: Rigetti rose 16.12%, IonQ 20.32%, while bitcoin fell about 10.4% to roughly $53,036. Rigetti is mainly a quantum processor builder and missed on third-quarter revenue, a sign that this kind of rally is heavily theme-driven. Theme rallies are like fireworks: bright but brief."
+  },
+  "dda": {
+   "zh": "热门主题来得快去得也快。DDA通过分散的信托基金持续投入,不需要追逐每一个题材。",
+   "en": "Hot themes come and go quickly. DDA into diversified unit trusts keeps you investing steadily without chasing each theme."
+  },
+  "prs": {
+   "zh": "退休规划的时间跨度很长,不适合被短期题材牵动。可定期检视PRS基金的分散程度。",
+   "en": "Retirement planning spans decades and is usually not well served by chasing short-term themes. It may help to review how diversified your PRS fund is."
+  },
+  "lump": {
+   "zh": "单日涨跌如此剧烈的主题股,提醒我们单笔投资应留意集中度和波动,并确认符合自己的风险承受度。",
+   "en": "Sharp one-day swings in theme stocks are a reminder to check concentration and volatility on any lump sum, and to match it to your risk tolerance."
+  },
+  "bond": {
+   "zh": "这类股市和加密资产的波动对马来西亚债券基金没有直接影响。风险情绪转弱时,债券通常能起到平衡组合的作用。",
+   "en": "These stock and crypto swings have no direct effect on Malaysian bond funds. When risk sentiment weakens, bonds generally help balance a portfolio."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-225852272.html"
+  }
+ },
+ {
+  "id": "2026-12-04-m3",
+  "time": "2026-12-04T09:00:00+08:00",
+  "tags": [
+   "commodities",
+   "fed"
+  ],
+  "title": {
+   "zh": "黄金反弹逾2%,市场等待美国非农数据",
+   "en": "Gold rebounds more than 2% as markets await US payrolls"
+  },
+  "analysis": {
+   "zh": "现货黄金升约2%至每盎司3,732.68美元,期货升2.1%至3,757.50美元,结束三个月连跌的颓势。美联储理事Waller曾表示12月可考虑加息50个基点,而本周初请失业金人数降至181,000,为1969年以来最低。强劲数据让加息预期升温,但黄金仍获避险买盘支撑。",
+   "en": "Spot gold rose about 2% to $3,732.68 an ounce and futures gained 2.1% to $3,757.50, easing a three-month losing streak. Fed Governor Waller has said a 50-basis-point hike should be considered in December, and initial jobless claims fell to 181,000, the lowest since 1969. Strong data lifted rate-hike bets, yet gold still drew safe-haven demand."
+  },
+  "dda": {
+   "zh": "黄金短期波动大,不应成为定期定额的择时信号。保持纪律、定期投入更重要。",
+   "en": "Gold can swing sharply in the short term and is not a timing signal for DDA; staying disciplined with regular investing matters more."
+  },
+  "prs": {
+   "zh": "黄金价格起伏提醒我们退休组合需要分散,而不是依赖单一资产。可检视PRS基金的资产配置是否符合退休年限。",
+   "en": "Gold's swings show why a retirement portfolio is better diversified than reliant on one asset. Consider checking whether your PRS fund's mix fits your retirement timeline."
+  },
+  "lump": {
+   "zh": "单笔资金可考虑分阶段投入,并检查是否过度集中在某一类资产,是否符合目标和风险承受度。",
+   "en": "A lump sum may be phased in, with a check on concentration in any one asset class and on whether it fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国加息预期升温可能推高美债收益率,并通过令吉和外资流向间接影响马来西亚债券基金。债券通常仍是组合的平衡者。",
+   "en": "Rising US rate-hike expectations may lift US yields and indirectly reach Malaysian bond funds via the ringgit and foreign flows. Bonds generally still act as a portfolio balancer."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087"
+  }
+ },
+ {
+  "id": "2026-12-04-m4",
+  "time": "2026-12-04T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "美国11月非农今晚公布,联储下周预计加息",
+   "en": "US November jobs report due tonight; Fed expected to hike next week"
+  },
+  "analysis": {
+   "zh": "美国11月非农数据将于周五美东时间上午8:30公布,道琼斯调查预期新增86,000个职位,失业率维持4.1%;10月为新增165,000个。CME FedWatch显示,交易员认为加息50个基点的概率仅8.5%,更倾向12月和1月连续加息25个基点。就业数据好比天气预报:不能决定你的行程,但影响你带不带伞。",
+   "en": "The November jobs report is due Friday at 8:30 a.m. ET, with the Dow Jones consensus at +86,000 jobs and unemployment steady at 4.1%; October was +165,000. CME FedWatch puts the odds of a half-point hike at only 8.5%, with traders favouring consecutive quarter-point hikes in December and January. A jobs report is like a weather forecast: it does not decide your trip, but it changes whether you bring an umbrella."
+  },
+  "dda": {
+   "zh": "利率路径不明时,正是定期定额的优势所在:不预测数据,只坚持计划,让时间平均成本。",
+   "en": "When the rate path is uncertain, DDA shows its strength: it does not try to forecast data, it simply follows the plan and lets time average the cost."
+  },
+  "prs": {
+   "zh": "加息周期里通胀和利率都会影响退休储蓄的实际价值,可趁机检视PRS供款是否足够,并善用每年最高RM3,000的税务减免。",
+   "en": "In a rate-hike cycle, inflation and rates can both affect the real value of retirement savings. It may be a good time to check your PRS contributions and use the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "数据公布前后市场可能波动,单笔资金可考虑分阶段投入,并确认符合自己的目标和风险承受度。",
+   "en": "Markets may be volatile around the release; a lump sum may be phased in, matched to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国加息可能推高美债收益率,令令吉承压,并影响外资对马来西亚债券的流向。国家银行的政策立场和通胀走势同样关键。债券基金一般仍扮演组合平衡者。",
+   "en": "US hikes may lift Treasury yields, pressure the ringgit and affect foreign flows into Malaysian bonds; Bank Negara's stance and inflation matter as well. Bond funds generally still play the balancer role."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+  }
+ },
+ {
+  "id": "2026-12-04-m5",
+  "time": "2026-12-04T09:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "台股周四大涨1.92%,收报42,043点",
+   "en": "Taiwan shares close up 1.92% at 42,043"
+  },
+  "analysis": {
+   "zh": "台湾加权指数周四收涨791.08点或1.92%,报42,043.09点,成交额7,592.3亿新台币(约230.4亿美元)。前一日台股曾因获利回吐收低,今天强势收复。亚洲科技股的波动就像潮汐,涨涨落落是常态。",
+   "en": "The Taiex closed up 791.08 points, or 1.92%, at 42,043.09 on turnover of NT$759.23 billion (about US$23.04 billion). It had slipped on profit-taking the day before and rebounded strongly. Asian tech swings are like tides: ebb and flow are normal."
+  },
+  "dda": {
+   "zh": "科技股波动较大,定期定额投资分散的亚洲或全球信托基金,有助于平滑单一市场的起伏。",
+   "en": "Tech shares can be volatile; DDA into diversified Asian or global unit trusts may help smooth swings in any one market."
+  },
+  "prs": {
+   "zh": "退休投资期长,短期的市场涨跌不必过度担心,重点是组合是否分散并符合退休年限。",
+   "en": "With a long retirement horizon, short-term moves need not cause alarm; what matters is that the portfolio is diversified and fits your timeline."
+  },
+  "lump": {
+   "zh": "台股逼近高位时,单笔资金可考虑分阶段投入,并留意是否过度集中在半导体相关主题。",
+   "en": "With Taiwan near highs, a lump sum may be phased in, with attention to over-concentration in semiconductor themes."
+  },
+  "bond": {
+   "zh": "台股涨跌对马来西亚债券基金的直接影响有限。风险偏好回升时,资金可能流向股市,但债券通常仍是平衡组合的工具。",
+   "en": "Taiwan stock moves have little direct effect on Malaysian bond funds. Risk appetite may pull money toward equities, but bonds generally remain a balancing tool."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612030010"
+  }
+ },
+ {
+  "id": "2026-12-04-m6",
+  "time": "2026-12-04T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "港股收跌0.56%,MiniMax因新模型传闻飙升19%",
+   "en": "Hang Seng slips 0.56% as MiniMax surges 19% on new-model buzz"
+  },
+  "analysis": {
+   "zh": "恒生指数周三收跌126点或0.56%,报22,536点,恒生科技指数跌0.64%至3,517点,全日成交1,740亿港元。AI公司MiniMax因社交媒体上有关新模型的传闻收涨19.14%,但文章指出该消息尚未获证实;中芯国际跌1.57%。传闻驱动的涨幅就像听说有新店开张就排队,热闹但未必持久。",
+   "en": "The Hang Seng Index fell 126 points, or 0.56%, to 22,536 and the Hang Seng Tech Index lost 0.64% to 3,517, on turnover of HK$174 billion. AI firm MiniMax closed up 19.14% on social-media buzz about a new model, which the article describes as unconfirmed; SMIC fell 1.57%. A rumour-driven jump is like queuing outside a rumoured new shop: lively, but not necessarily lasting."
+  },
+  "dda": {
+   "zh": "港股与中国科技股波动较大,定期定额投资分散的信托基金,可降低押注单一公司或主题的风险。",
+   "en": "Hong Kong and China tech can be volatile; DDA into diversified unit trusts may reduce the risk of betting on one company or theme."
+  },
+  "prs": {
+   "zh": "退休储蓄宜保持分散,可借此检视PRS基金的区域和资产配置是否符合退休年限。",
+   "en": "Retirement savings are better kept diversified; it may be a good time to check whether your PRS fund's regional and asset mix suits your timeline."
+  },
+  "lump": {
+   "zh": "传闻带动的涨幅可能快速回吐。单笔资金可分阶段投入,并检查组合是否集中在单一主题。",
+   "en": "Rumour-led gains can reverse quickly. A lump sum may be phased in, with a check for concentration in a single theme."
+  },
+  "bond": {
+   "zh": "港股波动对马来西亚债券基金没有直接影响。若中国增长前景或区域风险情绪变化,可能间接影响外资流向。债券一般仍是组合平衡者。",
+   "en": "Hong Kong swings have no direct effect on Malaysian bond funds; shifts in China's outlook or regional risk sentiment may indirectly affect foreign flows. Bonds generally remain a balancer."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350367/MiniMax-surges-19-on-new-model-buzz-Hong-Kong-stocks-slip"
+  }
+ },
+ {
+  "id": "2026-12-04-m7",
+  "time": "2026-12-04T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指周四收跌0.41%,报1,596.05点",
+   "en": "FBM KLCI edges down 0.41% to 1,596.05 on Thursday"
+  },
+  "analysis": {
+   "zh": "富时隆综指周四收盘下跌0.41%,报1,596.05点,略低于1,600点关口。本地市场与区域股市同步,在美国利率预期和数据公布前保持谨慎。KLCI像一艘稳健的船,海浪来时轻轻摇晃,方向看的是长期。",
+   "en": "The FBM KLCI closed down 0.41% at 1,596.05, just under the 1,600 level, tracking regional markets that stayed cautious ahead of US rate expectations and data. The KLCI is like a steady ship: it sways with waves, but direction is judged over the long run."
+  },
+  "dda": {
+   "zh": "本地指数在1,600点上下波动时,定期定额的投资者无需频繁调整,按月投入、长期持有即可。",
+   "en": "When the local index hovers near 1,600, DDA investors need not keep adjusting; regular monthly investing with a long horizon is the idea."
+  },
+  "prs": {
+   "zh": "马来西亚的退休储蓄应兼顾本地与海外分散。可检视PRS基金,并善用每年最高RM3,000的税务减免。",
+   "en": "Malaysian retirement savings may benefit from both local and overseas diversification. Review your PRS fund and use the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔资金可分阶段投入以分散入市时间风险,并确认组合不过度集中在本地某一板块。",
+   "en": "A lump sum may be phased in to spread timing risk, while checking you are not over-concentrated in one local sector."
+  },
+  "bond": {
+   "zh": "本地股市小幅波动对马来西亚债券基金影响不大。更值得留意的是美国利率预期、令吉和国家银行政策立场。债券通常仍是组合的平衡者。",
+   "en": "Small local equity moves matter little for Malaysian bond funds; US rate expectations, the ringgit and Bank Negara's stance matter more. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "The Edge Malaysia",
+   "url": "https://theedgemalaysia.com/node/828386"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-03-m0",
   "kind": "summary",
   "time": "2026-12-03T09:00:00+08:00",
