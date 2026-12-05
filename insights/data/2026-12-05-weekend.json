@@ -1,0 +1,265 @@
+[
+ {
+  "id": "2026-12-05-w0",
+  "kind": "summary",
+  "time": "2026-12-05T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "一周回顾:美股周五因就业意外萎缩和AI忧虑重挫,一周几乎打平;下周三美联储议息成焦点",
+   "en": "Week in review: Wall Street sinks Friday on a surprise jobs contraction and AI worries, leaving the week almost flat; the Fed meeting next Wednesday is the focus"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,297.07",
+    "change": "-1.47%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "24,186.78",
+    "change": "-2.37%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "台湾加权指数",
+     "en": "Taiex"
+    },
+    "value": "40,963.46",
+    "change": "-2.57%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "恒生指数",
+     "en": "Hang Seng"
+    },
+    "value": "22,272",
+    "change": "-1.17%",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "美国11月非农就业减少6,000人,市场原本预期增加9万人;失业率降至4.0%。标普500周五跌1.47%,与上周五收盘的7,297.49几乎持平。",
+    "en": "US nonfarm payrolls fell by 6,000 in November against an expected gain of 90,000, while unemployment dipped to 4.0%. The S&P 500 fell 1.47% on Friday to 7,297.07, almost level with last Friday's 7,297.49 close."
+   },
+   {
+    "zh": "英伟达因董事会调查黄仁勋与出口管制事宜而推迟提交季报,台股周五重挫2.57%,恒指跌1.17%。",
+    "en": "Nvidia delayed its quarterly filing amid a board probe of CEO Jensen Huang and export-control practices; Taiwan shares fell 2.57% and the Hang Seng 1.17% on Friday."
+   },
+   {
+    "zh": "下周三(12月9日)美联储议息,市场几乎完全定价加息25个基点;现货黄金本周约涨2%。",
+    "en": "The Fed meets next Wednesday (December 9) with a 25-basis-point hike almost fully priced in; spot gold is up about 2% on the week."
+   }
+  ],
+  "takeaway": {
+   "zh": "这一周市场像坐过山车,最后又回到原点。对客户来说,重点不是猜测下周的方向,而是确认定期投资的纪律、组合有没有过度集中在AI主题。信托基金顾问可以陪您一起检查。",
+   "en": "The week felt like a roller coaster that ended back where it started. For clients the point is not to guess next week's direction but to confirm the discipline of regular investing and whether the portfolio leans too heavily on the AI theme. A unit trust consultant can review that with you."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202612040013"
+   },
+   {
+    "name": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/350481/Hong-Kong-shares-retreat-at-market-close-MiniMax-ZAI-rally"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-w1",
+  "time": "2026-12-05T09:00:00+08:00",
+  "tags": [
+   "us",
+   "fed"
+  ],
+  "title": {
+   "zh": "美股周五重挫:11月就业意外萎缩,AI股遭抛售",
+   "en": "Wall Street sinks Friday as November payrolls shrink and AI stocks sell off"
+  },
+  "analysis": {
+   "zh": "美国11月非农就业减少6,000人,预期为增加9万人,10月数据下修至增加14.4万人;失业率为4.0%,每小时薪资月增0.2%。标普500跌1.47%至7,297.07,纳斯达克跌2.37%至24,186.78,道指跌396.08点至50,760.79;恐慌指数VIX升17.4%至21.67。雅虎财经指,弱就业数据让市场不再押注50个基点的加息,但下周加息仍在预期之内。就像体检报告忽好忽坏,单看一份数字难下结论。",
+   "en": "US nonfarm payrolls fell by 6,000 in November versus an expected gain of 90,000, with October revised to +144,000; unemployment was 4.0% and hourly earnings rose 0.2% on the month. The S&P 500 fell 1.47% to 7,297.07, the Nasdaq 2.37% to 24,186.78 and the Dow 396.08 points to 50,760.79, while the VIX rose 17.4% to 21.67. Yahoo Finance says the weak data took a 50-basis-point hike off the table, though next week's hike is still expected. Like a medical check-up with mixed readings, one number alone rarely settles the story."
+  },
+  "dda": {
+   "zh": "单日大跌最容易让人想停止投资。定期定额(DDA)按月投入分散的信托基金,不必判断哪天是高点或低点,价格较低时通常能买到较多单位。",
+   "en": "A sharp one-day fall is when people most want to stop investing. Regular (DDA) investing into diversified unit trusts does not need you to judge highs and lows, and generally buys more units when prices are lower."
+  },
+  "prs": {
+   "zh": "退休规划着眼数十年,一天的跌幅一般不必改变计划。可以顺便检查PRS基金是否仍符合退休年龄,并留意每年最高RM3,000的税务减免。",
+   "en": "Retirement planning spans decades, so one day's drop generally need not change the plan. It is a good moment to check your PRS fund still suits your retirement age and to keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "利率和就业数据反复,短期波动可能加大。单笔资金可考虑分阶段投入以分散时机风险,并检查是否过度集中在科技或AI主题,金额应与目标和风险承受度相符。",
+   "en": "With rates and jobs data swinging, short-term volatility may rise. A lump sum may be phased in to spread timing risk, with a check on concentration in tech or AI themes and an amount that fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国10年期国债收益率报5.02%,较前一日下降0.05个百分点。就业疲软可能降低美国加息预期,但马来西亚债券基金更直接受国家银行OPR、通胀和令吉走势影响;债券在组合中仍扮演平衡股票波动的角色。",
+   "en": "The US 10-year yield was 5.02%, down 0.05 percentage point on the day. Weak jobs data may temper US hike expectations, but Malaysian bond funds are more directly tied to Bank Negara's OPR, inflation and the ringgit; bonds still play a balancing role against equity swings."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  }
+ },
+ {
+  "id": "2026-12-05-w2",
+  "time": "2026-12-05T09:00:00+08:00",
+  "tags": [
+   "tech",
+   "us"
+  ],
+  "title": {
+   "zh": "英伟达推迟提交季度报告,董事会调查黄仁勋与出口管制",
+   "en": "Nvidia delays its quarterly filing as the board probes CEO Huang and export-control practices"
+  },
+  "analysis": {
+   "zh": "据英文虎报报道,英伟达表示将错过截至10月25日季度10-Q报告的法定期限,原因是董事会正调查黄仁勋及潜在的出口管制违规问题;常规交易时段股价跌8%,盘后再跌2%。公司称内部控制环境不够有效,并正重新评估部分运往台湾的产品。分析师Gil Luria认为延迟可能只是与国会听证相关的额外披露,若涉及往期财报重述才更令人担心。这像公司账本需要多检查一遍,结果出来前市场先紧张。",
+   "en": "The Standard reports Nvidia will miss the deadline for its Form 10-Q for the quarter ended October 25, citing a board investigation into Huang and potential export-control violations; shares fell 8% in regular trading and 2% more after hours. The company said it did not maintain an effective control environment and is re-evaluating some shipments to Taiwan. D.A. Davidson's Gil Luria suggested the delay may stem from extra disclosures tied to Huang's congressional testimony, with restatements of past periods the bigger worry. It is like a ledger that needs another check: markets get nervous until the result is out."
+  },
+  "dda": {
+   "zh": "单一公司的消息可以牵动整个AI主题。DDA投入分散的基金,不会把命运押在一家公司身上,也不必在消息出来时匆忙决定。",
+   "en": "One company's news can move a whole theme. DDA into diversified funds does not stake everything on a single name and does not force a rushed decision when headlines break."
+  },
+  "prs": {
+   "zh": "许多退休基金也持有大型科技股。可以看看PRS基金的前十大持股与地区分布是否分散,每年最高RM3,000的税务减免也值得一并规划。",
+   "en": "Many retirement funds also hold large tech names. It may help to look at your PRS fund's top holdings and regional spread, and to plan around the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "热门股遭遇坏消息时跌幅可能很快。单笔投资应检查组合中单一公司或主题的占比,可考虑分阶段进场,并确保金额与风险承受度相符。",
+   "en": "Popular stocks can fall fast on bad news. A lump sum should be checked for single-company or single-theme concentration, may be phased in, and should fit your risk tolerance."
+  },
+  "bond": {
+   "zh": "此事主要影响科技股,对马来西亚债券基金的直接影响有限。若股市波动加大,债券基金通常能起到平衡作用,但其表现仍取决于OPR和通胀走向。",
+   "en": "The story mainly hits tech equities, so the direct effect on Malaysian bond funds is limited. If equity volatility rises, bond funds may help balance a portfolio, though their results still depend on the OPR and inflation."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices"
+  }
+ },
+ {
+  "id": "2026-12-05-w3",
+  "time": "2026-12-05T09:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "台股周五重挫逾千点,出口管制忧虑再起",
+   "en": "Taiex plunges over 1,000 points on renewed export-control fears"
+  },
+  "analysis": {
+   "zh": "中央社报道,台湾加权指数周五下跌1,079.63点或2.57%,收报40,963.46点,盘中高点为42,466.63;成交额8,507.7亿新台币,外资净卖出412.2亿新台币。台积电跌2.38%至2,260新台币,自高点回落拖累指数约760点。分析师苏姓人士指,黄仁勋在参议院听证会上受询,重燃美国限制向中国出口AI芯片的担忧,加上指数自11月底以来上涨,投资者借机获利了结。",
+   "en": "Focus Taiwan reports the Taiex fell 1,079.63 points, or 2.57%, to 40,963.46 after a day high of 42,466.63, on turnover of NT$850.77 billion, with foreign investors net sellers of NT$41.22 billion. TSMC fell 2.38% to NT$2,260, and its slide from the day's high cut the index by about 760 points. Analyst Kevin Su said Huang's Senate testimony renewed concerns over potential US limits on AI chip exports to China, and investors who had seen gains since late November used it to take profits."
+  },
+  "dda": {
+   "zh": "半导体周期起伏大,但长期趋势不会因一天的下跌改变。DDA让您在涨跌之间持续投入,平均成本较平稳。",
+   "en": "The semiconductor cycle swings widely, yet one day's fall rarely changes the long-term picture. DDA keeps you investing through ups and downs, which may smooth your average cost."
+  },
+  "prs": {
+   "zh": "退休投资时间长,可以承受短期波动,但需要确认基金的地区和行业分布,避免过度依赖单一板块。",
+   "en": "Retirement investing has a long horizon that can absorb short-term swings, but check the fund's regional and sector mix so you are not overly reliant on one sector."
+  },
+  "lump": {
+   "zh": "台股和科技股涨多跌急时,单笔投入更要留意时机风险。可考虑分阶段进场,并与自己的目标和风险承受度对照。",
+   "en": "When Taiwan and tech shares rise and fall quickly, timing risk matters more for a lump sum. Phasing in may help, checked against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台股的下跌与马来西亚债券的直接联系不大。债券基金受OPR、通胀和外资流向影响较多;在股市震荡时,债券可作为组合的平衡部分。",
+   "en": "The Taiwan sell-off has little direct link to Malaysian bonds, which respond more to the OPR, inflation and foreign flows; during equity turbulence bonds may serve as a balancing part of a portfolio."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612040013"
+  }
+ },
+ {
+  "id": "2026-12-05-w4",
+  "time": "2026-12-05T09:00:00+08:00",
+  "tags": [
+   "commodities",
+   "fed"
+  ],
+  "title": {
+   "zh": "黄金一度跌逾2%,但本周仍有望连续第二周上涨",
+   "en": "Gold dips more than 2% at one point but is on track for a second weekly gain"
+  },
+  "analysis": {
+   "zh": "据CNBC报道,现货黄金周五报每盎司3,728.51美元,一度下跌逾2%,本周累计约涨2%,有望连续第二周上涨。美元指数跌0.3%,但仍处于近两年来最长的周度连涨。就业数据疲软后,期货显示2027年再加息两次,低于此前的三次。分析师Tai Wong称,疲软的非农报告「拯救了金属」。就像天平两端,美元走强和加息预期压着黄金,就业疲软又托着它。",
+   "en": "CNBC reports spot gold at $3,728.51 an ounce on Friday, after falling more than 2% earlier, and up about 2% on the week, on track for a second straight weekly gain. The dollar index fell 0.3% but is on its longest weekly winning streak in nearly two years. After the weak payrolls, futures imply two more quarter-point hikes in 2027, down from three. Analyst Tai Wong said the weak payrolls report \"has saved the day for metals.\" It is a balance: a firm dollar and hike bets weigh on gold, while soft jobs data lifts it."
+  },
+  "dda": {
+   "zh": "黄金价格一周内大幅波动,说明短期难预测。DDA的长期纪律不依赖猜测,分散于不同资产的基金也有助平衡风险。",
+   "en": "Gold's wide swings within a week show short-term moves are hard to predict. The long-term discipline of DDA does not rely on guesses, and diversifying across assets may help balance risk."
+  },
+  "prs": {
+   "zh": "退休资金需要多元配置,黄金只是众多资产之一。可以检视PRS基金的资产配置是否符合退休年龄,并留意每年最高RM3,000的税务减免。",
+   "en": "Retirement savings need diversification and gold is only one asset. Check whether your PRS fund's asset mix suits your retirement age, and keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "商品价格波动可能很大。单笔投入前,应了解自己对波动的承受度,可考虑分阶段进场,并检查组合是否过度集中在单一资产。",
+   "en": "Commodity prices can be very volatile. Before a lump sum, understand your tolerance for swings, consider phasing in, and check the portfolio is not concentrated in a single asset."
+  },
+  "bond": {
+   "zh": "美联储下周加息的预期,以及2027年加息次数的减少,会影响全球利率方向。马来西亚债券基金更直接受OPR和令吉走势影响,但全球利率的变化也可能带来间接影响。",
+   "en": "Next week's expected Fed hike and the reduced 2027 hike count shape global rate direction. Malaysian bond funds are more directly tied to the OPR and the ringgit, though global rates may still have an indirect effect."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html"
+  }
+ },
+ {
+  "id": "2026-12-05-w5",
+  "time": "2026-12-05T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "港股周五跌1.17%,科技指数跌1.38%,MiniMax逆市大涨",
+   "en": "Hong Kong shares fall 1.17% as the tech index drops 1.38%, while MiniMax surges"
+  },
+  "analysis": {
+   "zh": "英文虎报报道,恒生指数下跌264点或1.17%,收报22,272点,全日成交额2,550亿港元;恒生科技指数跌1.38%至3,469点。MiniMax涨17.19%,Z.AI涨2.72%,但宁德时代跌6.31%,中芯国际跌4.5%,阿里巴巴跌2.84%,腾讯跌2.17%。上证综指跌45点或1.24%至3,618点。这一天像逆风行船,个别股票逆势上扬,但大盘仍受压。",
+   "en": "The Standard reports the Hang Seng fell 264 points, or 1.17%, to 22,272 on turnover of HK$255 billion, with the Hang Seng Tech index down 1.38% to 3,469. MiniMax jumped 17.19% and Z.AI gained 2.72%, but CATL fell 6.31%, SMIC 4.5%, Alibaba 2.84% and Tencent 2.17%. The Shanghai Composite lost 45 points, or 1.24%, to 3,618. Like sailing against the wind, a few stocks surged but the broader market stayed under pressure."
+  },
+  "dda": {
+   "zh": "个别股票大涨大跌,说明单押一只股票风险高。DDA投入分散的信托基金,可以降低对单一公司的依赖。",
+   "en": "Big moves in single stocks show how risky it is to bet on one name. DDA into diversified unit trusts can reduce reliance on any single company."
+  },
+  "prs": {
+   "zh": "退休规划不必因港股一天的下跌调整,但可以检视PRS基金在中国与亚洲的比重是否合适,并留意每年最高RM3,000的税务减免。",
+   "en": "Retirement plans need not change because of one day in Hong Kong, but it may help to review the PRS fund's China and Asia weighting and to keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "中国与香港市场波动较大,单笔投入应注意地区集中度,可考虑分阶段进场,并与自己的目标和风险承受度对照。",
+   "en": "China and Hong Kong markets can be volatile, so a lump sum should consider regional concentration, may be phased in, and should be matched to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股的涨跌对马来西亚债券基金的直接影响不大。债券基金受OPR、通胀和令吉影响较多,在股市震荡时可作为组合的平衡部分。",
+   "en": "Hong Kong's moves have little direct effect on Malaysian bond funds, which respond more to the OPR, inflation and the ringgit, and which may serve as a balancing part of a portfolio during equity turbulence."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350481/Hong-Kong-shares-retreat-at-market-close-MiniMax-ZAI-rally"
+  }
+ }
+]
