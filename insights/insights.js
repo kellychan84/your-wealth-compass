@@ -2,6 +2,342 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-12-06-w0",
+  "kind": "summary",
+  "time": "2026-12-06T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "周末回顾与下周前瞻:美联储周三议息、英伟达推迟提交季报,油价周线回落、Hon Hai创11月销售纪录",
+   "en": "Weekend wrap and week ahead: the Fed meets Wednesday, Nvidia delays its quarterly filing, oil ends the week lower and Hon Hai posts record November sales"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "布伦特原油",
+     "en": "Brent crude"
+    },
+    "value": "$91.63",
+    "change": "-1.4%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "WTI原油",
+     "en": "WTI crude"
+    },
+    "value": "$83.15",
+    "change": "-1.43%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,596.05",
+    "change": "-0.41%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "鸿海11月销售",
+     "en": "Hon Hai Nov sales"
+    },
+    "value": "NT$1.26兆",
+    "change": "+49.33%",
+    "dir": "up"
+   }
+  ],
+  "points": [
+   {
+    "zh": "美联储将于12月9日(周三)议息,基本预期加息25个基点,市场更关注点阵图是否暗示2027年继续加息;11月CPI周四公布。",
+    "en": "The Fed decides on Wednesday, December 9 with a quarter-point hike the base case; markets will watch whether the dot plot signals more hikes in 2027, and November CPI follows on Thursday."
+   },
+   {
+    "zh": "英伟达因董事会调查黄仁勋及出口管制事宜,错过10-Q提交期限,预计五天宽限期内(约12月9日)提交;博通周三财报是AI情绪的下一个考验。",
+    "en": "Nvidia missed its 10-Q deadline amid a board probe of CEO Jensen Huang and export controls and expects to file within a five-day extension; Broadcom's Wednesday results are the next test for AI sentiment."
+   },
+   {
+    "zh": "布伦特原油本周约跌4%,但荷莫兹海峡油轮遇袭风险仍在。",
+    "en": "Brent fell about 4% on the week, though attacks on tankers in the Strait of Hormuz keep supply risks alive."
+   }
+  ],
+  "takeaway": {
+   "zh": "下周的重点是美联储的前瞻指引,而不只是加息本身。对长期投资者来说,波动周往往是回头检查目标、风险承受度和投资组合是否过度集中的好时机。作为信托基金顾问,我会提醒大家:先看清自己的计划,再看新闻。",
+   "en": "Next week is about the Fed's guidance rather than the hike itself. For long-term investors, a volatile week is a good moment to revisit goals, risk tolerance and concentration. As your unit trust consultant, my reminder is: look at your plan first, then the headlines."
+  },
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bourse-ends-lower-as-profit-taking-persists"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202612050011"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-w1",
+  "time": "2026-12-06T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "下周焦点:美联储周三料加息25个基点,点阵图和沃什记者会成关键",
+   "en": "Week ahead: Fed expected to hike 25 basis points Wednesday, with the dot plot and Warsh's press conference the focus"
+  },
+  "analysis": {
+   "zh": "路透社报道,美联储周三(12月9日)料加息一码(25个基点),联邦基金期货显示小概率加息半码。美联储9月时隔三年首次加息,10月维持利率在3.75%-4%。市场预期点阵图显示2027年约再加息两次,若超过两次将被视为偏鹰。10月核心PCE同比升3.3%,远高于2%目标。就像天气预报,大家都知道会下雨,真正要看的是后面几天还会不会继续下。",
+   "en": "Reuters says the Fed is widely expected to raise rates by a quarter point on Wednesday, December 9, with futures showing a small chance of a half-point move. The Fed hiked in September for the first time in three years and held at 3.75%-4% in October. Investors expect the dot plot to show about two hikes next year, and more than two would be read as hawkish. Core PCE rose 3.3% year on year in October, well above the 2% target. It is like a forecast of rain everyone already expects; what matters is whether more days of rain follow."
+  },
+  "dda": {
+   "zh": "利率消息频繁时,定期定额(DDA)按月投入的好处是不必预测决议结果,价格波动时通常能平均买入成本。",
+   "en": "When rate headlines come thick and fast, regular (DDA) investing means you do not have to guess the decision; it generally averages your cost as prices move."
+  },
+  "prs": {
+   "zh": "退休规划的时间以数十年计,一次议息不太可能改变长期方向。可顺便检查PRS配置是否仍符合退休年龄,并留意每年最高RM3,000的税务减免。",
+   "en": "Retirement planning runs over decades, so one rate meeting is unlikely to change the long-term direction. It is a good time to check that your PRS holdings still suit your retirement age and to keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "议息前后市场可能波动加大。单笔资金可考虑分阶段投入以分散时机风险,同时检查是否过度集中于单一主题,金额应与目标及风险承受度相符。",
+   "en": "Markets may swing around the decision. A lump sum may be phased in to spread timing risk, with a check on concentration in any one theme and an amount that fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国加息和较高的美债收益率可能影响资金流向和令吉走势,进而间接影响马来西亚债券基金(MGS、企业债和伊斯兰债券);不过国家银行的OPR、通胀和信用状况通常更直接。债券在组合中仍扮演平衡股票波动的角色。",
+   "en": "US hikes and higher Treasury yields may affect fund flows and the ringgit, indirectly touching Malaysian bond funds (MGS, corporate bonds and sukuk), though Bank Negara's OPR, inflation and credit conditions are generally more direct drivers. Bonds still play a role in balancing equity swings."
+  },
+  "source": {
+   "name": "Yahoo Finance (Reuters)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html"
+  }
+ },
+ {
+  "id": "2026-12-06-w2",
+  "time": "2026-12-06T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "下周财报与数据:博通、Adobe周三公布,11月CPI周四出炉",
+   "en": "Earnings and data next week: Broadcom and Adobe report Wednesday, November CPI on Thursday"
+  },
+  "analysis": {
+   "zh": "Investing.com指,Synopsys周二(12月8日)盘后公布财报,博通和Adobe周三盘后公布;博通此前预测季度营收约348亿美元,其中AI半导体营收217亿美元。Adobe是新任CEO Anil Chakravarthy上任后的首份财报。美联储决定在周三下午2点(美东时间),11月CPI在周四公布;纳斯达克指数调整结果周五收盘后公布。财报季像学期末的成绩单,看的不只是分数,还有老师对下学期的评语。",
+   "en": "Investing.com says Synopsys reports after the close on Tuesday, December 8, with Broadcom and Adobe after the close on Wednesday. Broadcom previously forecast roughly $34.8 billion in quarterly revenue, including $21.7 billion from AI semiconductors, and Adobe's report is its first under new CEO Anil Chakravarthy. The Fed decision comes Wednesday at 2 p.m. ET, November CPI on Thursday, and Nasdaq index reconstitution results after Friday's close. Earnings are like end-of-term report cards: the score matters, but so do the teacher's comments about next term."
+  },
+  "dda": {
+   "zh": "单一财报周的消息不宜主导长期计划。DDA按月投入分散的信托基金,可以降低因追逐热门主题而集中押注的倾向。",
+   "en": "One earnings week should not drive a long-term plan. Regular DDA investing in diversified unit trusts can reduce the pull to chase hot themes."
+  },
+  "prs": {
+   "zh": "AI和科技公司的业绩影响很多全球基金的表现。检查PRS基金是否已分散于不同行业与地区,并留意每年最高RM3,000的税务减免。",
+   "en": "AI and tech results influence many global funds. Check that your PRS fund is diversified across sectors and regions, and keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "财报密集的一周,AI相关股价可能波动。单笔资金可考虑分阶段投入,并检查科技类集中度是否与自己的目标和风险承受度相符。",
+   "en": "In a heavy earnings week AI-related shares may swing. A lump sum may be phased in, with a check that tech concentration matches your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "11月CPI数据会影响市场对利率路径的看法,间接影响债券收益率。马来西亚债券基金仍主要受国家银行OPR、国内通胀和令吉影响;债券的角色是平衡股票波动。",
+   "en": "November CPI may shape views on the rate path and so bond yields indirectly. Malaysian bond funds are still driven mainly by Bank Negara's OPR, domestic inflation and the ringgit; bonds' role is to balance equity volatility."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001"
+  }
+ },
+ {
+  "id": "2026-12-06-w3",
+  "time": "2026-12-06T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "英伟达错过10-Q提交期限,董事会调查黄仁勋及出口管制事宜",
+   "en": "Nvidia misses its 10-Q deadline as board probes CEO Huang and export-control practices"
+  },
+  "analysis": {
+   "zh": "英伟达周五表示将错过截至10月25日季度的10-Q提交期限,原因是董事会对黄仁勋及可能的出口管制违规展开调查;公司称内部控制环境不够有效,并正重新评估部分运往台湾的受控产品,预计在五天宽限期内提交。CNBC报道,股价周五收跌约8%,盘后再跌。D.A. Davidson的Gil Luria认为延迟可能与国会证词引发的额外披露有关。对市场而言,英伟达是AI行情的支柱,就像一座大桥的主梁,出现疑问时,整条路的车流都会放慢。",
+   "en": "Nvidia said Friday it would miss the deadline for its 10-Q for the quarter ended October 25, citing a board investigation into CEO Jensen Huang and possible export-control violations. It said its control environment was not effective and that it is re-evaluating some controlled-product shipments in Taiwan, expecting to file within a five-day extension. CNBC reports shares fell about 8% Friday with further losses after hours, and D.A. Davidson's Gil Luria suggested the delay may stem from extra disclosures tied to congressional testimony. Nvidia is a pillar of the AI trade, like the main beam of a bridge: when it is questioned, traffic along the whole road slows."
+  },
+  "dda": {
+   "zh": "单一公司的治理风波可能牵动整个主题。通过DDA投资分散的信托基金,可以避免把长期计划绑在某一家公司的消息上。",
+   "en": "A governance storm at one company can ripple across a whole theme. Regular DDA investing in diversified unit trusts avoids tying a long-term plan to one company's news."
+  },
+  "prs": {
+   "zh": "许多全球及科技类基金持有英伟达等大型科技股。检查PRS基金的持仓集中度是否合适,并留意每年最高RM3,000的税务减免。",
+   "en": "Many global and tech funds hold large tech names such as Nvidia. Check how concentrated your PRS fund's holdings are, and keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "热门主题出现意外消息时,集中度风险会被放大。单笔资金可考虑分阶段投入,并检查组合是否过度依赖少数几只大型科技股,金额应与目标和风险承受度相符。",
+   "en": "When a popular theme meets surprise news, concentration risk is magnified. A lump sum may be phased in, with a check that the portfolio is not too reliant on a few mega-cap tech names and that the amount fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "这则消息对马来西亚债券基金的直接影响有限。若股市波动加大,投资者有时会转向较稳健的资产,债券基金在组合中扮演平衡股票波动的角色;利率和令吉走势仍是主要影响因素。",
+   "en": "The direct effect on Malaysian bond funds is limited. If equity volatility rises, investors sometimes lean toward steadier assets, and bond funds balance equity swings in a portfolio; rates and the ringgit remain the main drivers."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+  }
+ },
+ {
+  "id": "2026-12-06-w4",
+  "time": "2026-12-06T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "英伟达推迟季报:香港英文虎报报道其重新评估运往台湾的受控产品",
+   "en": "Nvidia delay: The Standard reports the company is re-evaluating controlled shipments in Taiwan"
+  },
+  "analysis": {
+   "zh": "英文虎报报道(12月5日),英伟达的10-Q延迟与董事会调查黄仁勋及可能的出口管制违规有关。公司称高层未能「树立恰当基调」,也未按行为准则申报相关关系;此前公司从未设立专职出口管制合规主管,职位于上月才新设。美国议员同时审视AI芯片是否被转运到中国。这对亚洲芯片供应链意味着,出口管制的合规成本和不确定性可能上升,就像过关口时手续变严,货物走得更慢。",
+   "en": "The Standard (December 5) ties Nvidia's 10-Q delay to the board probe of Huang and possible export-control violations. It says Nvidia admitted senior management failed to set an appropriate tone and did not report relationships as its code of conduct requires, and that the dedicated export-control compliance role was created only last month. US lawmakers are also examining whether AI chips were diverted to China. For Asia's chip supply chain, compliance costs and uncertainty around export controls may rise, like stricter checks at a border that slow the goods."
+  },
+  "dda": {
+   "zh": "亚洲芯片股受全球政策和出口管制影响较大。DDA按月投入分散于多个市场的信托基金,可以降低对单一国家或公司的依赖。",
+   "en": "Asian chip stocks are sensitive to global policy and export controls. Regular DDA investing in funds spread across markets can reduce reliance on any one country or company."
+  },
+  "prs": {
+   "zh": "退休资金的时间跨度长,政策与地缘消息通常属于长期背景噪音。可检查PRS基金的地区分布,并留意每年最高RM3,000的税务减免。",
+   "en": "Retirement money has a long horizon, and policy and geopolitical headlines are generally part of the long-term background. Check your PRS fund's regional spread and keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "供应链与监管消息可能让芯片相关股价波动。单笔资金可考虑分阶段投入,并检查地区和行业集中度是否与自己的目标和风险承受度相符。",
+   "en": "Supply-chain and regulatory news may make chip-related shares volatile. A lump sum may be phased in, with a check that regional and sector concentration fit your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "对马来西亚债券基金的直接影响较小。马来西亚的半导体产业与全球供应链相连,若出口受影响,可能间接影响经济和令吉预期,但OPR、通胀和信用状况仍是主要因素;债券在组合中起平衡作用。",
+   "en": "The direct effect on Malaysian bond funds is small. Malaysia's semiconductor sector is tied to global supply chains, so export disruption could indirectly affect growth and ringgit expectations, but the OPR, inflation and credit conditions remain the main factors; bonds play a balancing role."
+  },
+  "source": {
+   "name": "The Standard (HK)",
+   "url": "https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices"
+  }
+ },
+ {
+  "id": "2026-12-06-w5",
+  "time": "2026-12-06T09:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "鸿海11月销售创纪录:同比增49.33%至1.26兆新台币,云端与AI需求强劲",
+   "en": "Hon Hai posts record November sales: up 49.33% to NT$1.26 trillion on strong cloud and AI demand"
+  },
+  "analysis": {
+   "zh": "中央社报道,鸿海11月合并营收同比增49.33%至1.26兆新台币(约381亿美元),创同期纪录,较10月减少3.40%;四大产品部门均同比增长,前11个月营收增41.44%至10.24兆新台币。公司预计第四季营收将较上季及去年同期显著增长。就像餐厅的订单排到下个月,说明AI服务器的实际需求仍然强劲,即使股价短期因消息波动。",
+   "en": "Focus Taiwan reports Hon Hai's November consolidated sales rose 49.33% year on year to NT$1.26 trillion (US$38.1 billion), a record for the month, though down 3.40% from October. All four major divisions grew, and sales for the first 11 months rose 41.44% to NT$10.24 trillion. The company expects fourth-quarter sales to grow significantly from both the previous quarter and a year earlier. Like a restaurant booked out for the coming weeks, it shows real demand for AI servers persists even when share prices swing on headlines."
+  },
+  "dda": {
+   "zh": "基本面数据与股价短期波动不一定同步。DDA定期投入分散的信托基金,可以让长期计划不被一时的情绪牵着走。",
+   "en": "Fundamentals and short-term share prices do not always move together. Regular DDA investing in diversified funds keeps a long-term plan from being pulled around by sentiment."
+  },
+  "prs": {
+   "zh": "科技供应链的增长可能反映在全球及亚洲基金中,但退休规划更看重分散与时间。可检查PRS基金配置,并留意每年最高RM3,000的税务减免。",
+   "en": "Tech supply-chain growth may show up in global and Asian funds, but retirement planning relies more on diversification and time. Check your PRS allocation and keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "强劲数据不代表股价会持续上涨。单笔资金可考虑分阶段投入,并检查是否过度集中于AI硬件主题,金额应与目标和风险承受度相符。",
+   "en": "Strong data does not mean prices will keep rising. A lump sum may be phased in, with a check on concentration in AI hardware themes and an amount that fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "这则消息对马来西亚债券基金的直接影响较小。亚洲出口和科技投资的强劲可能间接支持区域经济,但债券基金仍主要受OPR、通胀和令吉走势影响;债券的角色是平衡股票波动。",
+   "en": "The direct effect on Malaysian bond funds is small. Strong Asian exports and tech investment may indirectly support regional growth, but bond funds are still driven mainly by the OPR, inflation and the ringgit; bonds balance equity volatility."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612050011"
+  }
+ },
+ {
+  "id": "2026-12-06-w6",
+  "time": "2026-12-06T09:00:00+08:00",
+  "tags": [
+   "commodities",
+   "us"
+  ],
+  "title": {
+   "zh": "油价周五续跌:美国就业萎缩与库存上升压过荷莫兹海峡风险,布伦特周线跌约4%",
+   "en": "Oil slips again Friday as US job losses and rising inventories outweigh Hormuz risks; Brent down about 4% on the week"
+  },
+  "analysis": {
+   "zh": "CNBC报道,布伦特原油周五收报每桶91.63美元,跌1.31美元(1.4%),WTI收83.15美元,跌1.43%;本周布伦特约跌4%,WTI约涨0.2%。美国11月就业减少6,000人(预期增加9万人)引发需求放缓疑虑,美国原油库存上升、炼油厂开工率接近98%。伊朗持续袭击霍尔木兹海峡油轮,但市场大致淡然处之。海湾原油装运量约为战前水平的80%以上。就像一场大雨前后,市场一边担心洪水(供应),一边看到水库(库存)正在加满。",
+   "en": "CNBC reports Brent settled Friday at $91.63 a barrel, down $1.31 (1.4%), and WTI at $83.15, down 1.43%; for the week Brent fell about 4% while WTI rose about 0.2%. US payrolls fell by 6,000 in November against an expected gain of 90,000, raising demand doubts, while US crude inventories rose and refinery activity ran near 98% of capacity. Iran continues attacks on tankers in the Strait of Hormuz, but the market has largely taken it in stride, and Gulf loadings were above 80% of prewar levels. It is like watching both the flood risk (supply) and the reservoir filling (inventories) at once."
+  },
+  "dda": {
+   "zh": "油价波动会影响通胀和企业成本,但对长期计划来说只是背景因素。DDA按月投入分散的信托基金,通常能在价格起伏中平均成本。",
+   "en": "Oil swings affect inflation and company costs but are background noise for a long-term plan. Regular DDA investing in diversified unit trusts generally averages the cost through price swings."
+  },
+  "prs": {
+   "zh": "能源价格影响长期通胀,而通胀会侵蚀退休金的购买力。可检查PRS基金是否包含对通胀有一定抵御能力的资产,并留意每年最高RM3,000的税务减免。",
+   "en": "Energy prices feed into long-run inflation, which erodes retirement purchasing power. Check whether your PRS fund holds assets with some resilience to inflation, and keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "商品价格容易受地缘消息推动而急涨急跌。单笔资金可考虑分阶段投入,并检查能源或商品主题的集中度是否与目标和风险承受度相符。",
+   "en": "Commodity prices can jump and drop on geopolitical headlines. A lump sum may be phased in, with a check that energy or commodity concentration fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "油价回落可能缓解通胀压力,对债券有一定支持;但马来西亚债券基金仍主要受国家银行OPR、令吉和外资流向影响。若地缘风险再起,油价和收益率可能再度波动。",
+   "en": "Lower oil prices may ease inflation pressure and offer some support for bonds, but Malaysian bond funds are still driven mainly by Bank Negara's OPR, the ringgit and foreign flows. If geopolitical risk flares again, oil and yields may swing once more."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html"
+  }
+ },
+ {
+  "id": "2026-12-06-w7",
+  "time": "2026-12-06T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指跌至1,596点,分析师:失守1,600关口显示买盘动能降温",
+   "en": "FBM KLCI eases to 1,596 as analyst says failure to hold 1,600 shows buying momentum has cooled"
+  },
+  "analysis": {
+   "zh": "The Star报道,富时隆综指收报1,596.05点,较前一交易日下跌6.65点;日内波动区间1,594.36至1,604.16,上涨股570只,下跌股446只,成交29.7亿单位、价值22.1亿令吉。Rakuten Trade的Thong Pak Leng指,指数无法守住1,600点显示强劲反弹后买盘动能降温,但对选股仍抱「谨慎乐观」,并认为较高的美债收益率可能限制短期涨幅,预计周末前在1,590至1,610点区间内波动。就像爬山后停下来喘气,不代表方向改变。",
+   "en": "The Star reports the FBM KLCI closed at 1,596.05, down 6.65 points, within a 1,594.36 to 1,604.16 intraday range, with 570 gainers against 446 losers and turnover of 2.97 billion units worth RM2.21 billion. Rakuten Trade's Thong Pak Leng said failing to hold 1,600 suggests buying momentum has cooled after a strong rebound, though he stays cautiously optimistic on selected stocks and sees elevated US Treasury yields as a possible limit on near-term gains, expecting a 1,590-1,610 range toward the weekend. Like pausing for breath on a climb, it does not by itself change the direction."
+  },
+  "dda": {
+   "zh": "本地市场短期上落是常态。DDA按月投入分散的信托基金,通常不需要判断指数在1,600点上方或下方。",
+   "en": "Short-term ups and downs in the local market are normal. Regular DDA investing in diversified unit trusts generally does not require judging whether the index is above or below 1,600."
+  },
+  "prs": {
+   "zh": "退休规划着眼数十年,短期指数波动一般不必改变计划。可检查PRS基金的本地与海外配置,并留意每年最高RM3,000的税务减免。",
+   "en": "Retirement planning looks decades ahead, and short-term index moves generally need not change the plan. Check your PRS fund's local and overseas mix and keep the PRS tax relief of up to RM3,000 a year in mind."
+  },
+  "lump": {
+   "zh": "分析师提到选股偏向盈利改善、估值合理且受内需支持的公司。单笔资金可考虑分阶段投入以分散时机风险,并检查是否过度集中于单一行业,金额应与目标和风险承受度相符。",
+   "en": "The analyst favors stocks with improving earnings, reasonable valuations and domestic-demand support. A lump sum may be phased in to spread timing risk, with a check on single-sector concentration and an amount that fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "分析师指较高的美债收益率可能限制本地股市涨幅;对马来西亚债券基金而言,美国收益率、令吉走势和外资流向可能影响市场情绪,但国家银行OPR和国内通胀通常更直接。债券在组合中扮演平衡股票波动的角色。",
+   "en": "The analyst says elevated US Treasury yields may cap local equity gains. For Malaysian bond funds, US yields, the ringgit and foreign flows may influence sentiment, though Bank Negara's OPR and domestic inflation are generally more direct. Bonds balance equity volatility in a portfolio."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bourse-ends-lower-as-profit-taking-persists"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-05-w0",
   "kind": "summary",
   "time": "2026-12-05T09:00:00+08:00",
