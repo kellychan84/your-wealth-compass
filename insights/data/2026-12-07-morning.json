@@ -1,0 +1,301 @@
+[
+ {
+  "id": "2026-12-07-m0",
+  "kind": "summary",
+  "time": "2026-12-07T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "AI股重挫拖累美股,联储下周三料加息;台股、港股、马股同步走低",
+   "en": "AI selloff drags Wall Street lower ahead of a widely expected Fed hike; Taiwan, Hong Kong and Malaysia slip too"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,297.07",
+    "change": "-1.47%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "24,186.78",
+    "change": "-2.37%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "台湾加权指数",
+     "en": "Taiex"
+    },
+    "value": "40,963.46",
+    "change": "-2.57%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,582.41",
+    "change": "-0.85%",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "上周五美股收低:标普500跌1.47%、纳指跌2.37%,英伟达跌约7.8%,AI相关股领跌;当周标普500和道指大致持平。",
+    "en": "On Friday the S&P 500 fell 1.47% and the Nasdaq 2.37% as Nvidia dropped about 7.8% and AI-linked shares led losses; for the week the S&P 500 and Dow were roughly flat."
+   },
+   {
+    "zh": "美国11月非农意外减少6,000个职位(预期增加90,000),失业率降至4.0%;市场仍普遍预期联储下周加息四分之一个百分点。",
+    "en": "US payrolls unexpectedly fell by 6,000 in November (consensus +90,000) while unemployment slipped to 4.0%; a quarter-point Fed hike is still widely expected next week."
+   },
+   {
+    "zh": "富时隆综指周五跌0.85%至1,582.41点,令吉接近一年低位,报4.1840。",
+    "en": "The FBM KLCI fell 0.85% to 1,582.41 on Friday and the ringgit hovered near a one-year low at 4.1840."
+   }
+  ],
+  "takeaway": {
+   "zh": "市场情绪在AI题材和利率预期之间摇摆时,最容易让人想临时改变计划。信托基金顾问提醒:先回到自己的长期目标与风险承受度,再决定是否需要调整。",
+   "en": "When sentiment swings between AI themes and rate expectations, it is tempting to change plans on impulse. Your unit trust consultant would suggest starting from your long-term goals and risk tolerance before deciding whether anything needs adjusting."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202612040013"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/policy/article/sour-november-jobs-report-isnt-likely-to-stop-the-fed-from-hiking-rates-next-week-135742284.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-m1",
+  "time": "2026-12-07T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "英伟达重挫近8%,AI股拖累美股周五大跌",
+   "en": "Nvidia sinks nearly 8% as AI shares drag Wall Street lower"
+  },
+  "analysis": {
+   "zh": "周五标普500跌1.47%至7,297.07点,纳指跌2.37%至24,186.78点,道指跌0.77%至50,760.79点。《华尔街日报》报道OpenAI第四季营收未达内部目标,加上英伟达被报道可能推迟提交季报,英伟达跌约7.8%,费城半导体指数跌6.4%,但今年仍累计上涨约32%。就像一场热门演唱会门票突然被质疑定价过高,最热的板块波动也最大。",
+   "en": "On Friday the S&P 500 fell 1.47% to 7,297.07, the Nasdaq 2.37% to 24,186.78 and the Dow 0.77% to 50,760.79. After a Wall Street Journal report that OpenAI is falling short of its internal fourth-quarter revenue targets, and a press report that Nvidia may delay its 10-Q filing, Nvidia fell about 7.8% and the PHLX chip index dropped 6.4%, though it is still up about 32% this year. Like a hit concert suddenly questioned on ticket pricing, the hottest corner of the market swings the most."
+  },
+  "dda": {
+   "zh": "单日大跌最能考验定期定额(DDA)的纪律。按月投入不必判断今天是否是低点,也有助于避免把所有资金押在同一个热门主题上。",
+   "en": "A sharp one-day drop is a test of DDA discipline. Investing monthly means you need not judge whether today is a low, and it can help avoid leaning on one popular theme."
+  },
+  "prs": {
+   "zh": "退休储蓄的时间跨度往往以数十年计,单周的科技股波动通常不是主角。重点是持续供款,并别忘了PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement savings often run over decades, so one week of tech volatility is usually not the main character. Steady contributions matter more, and the PRS tax relief of up to RM3,000 a year is worth remembering."
+  },
+  "lump": {
+   "zh": "热门板块急跌时,单笔资金可以考虑分阶段投入,以分散入市时间的风险;同时检查组合是否过度集中在AI或科技,是否符合自己的目标与风险承受度。",
+   "en": "When a popular sector drops sharply, a lump sum may be phased in to spread timing risk, alongside a check on whether the portfolio is too concentrated in AI or tech and whether it fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美股科技股的跌幅对马来西亚债券基金(MGS、企业债和伊斯兰债券)直接影响有限,更值得留意的是美国利率预期与令吉走势。风险情绪转弱时,债券一般仍扮演组合平衡者的角色。",
+   "en": "A tech selloff has limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk); US rate expectations and the ringgit matter more. When risk appetite weakens, bonds generally still play their role as a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance (Reuters)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+  }
+ },
+ {
+  "id": "2026-12-07-m2",
+  "time": "2026-12-07T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "美国11月非农意外减少6,000个职位,联储下周仍料加息",
+   "en": "US jobs unexpectedly fall by 6,000 in November, yet Fed still expected to hike next week"
+  },
+  "analysis": {
+   "zh": "美国11月非农就业减少6,000个,市场原本预期增加90,000个;失业率却降至4.0%,因为劳动参与率下滑。10月数据下修至+144,000,9月下修至+3,000。RSM首席经济学家Joe Brusuelas表示市场已经计入加息,这个数字\"不会阻止\"联储。Capital Economics的Ariane Curtis则认为,这可能让部分官员不再倾向一次加息50个基点。",
+   "en": "US employers cut 6,000 jobs in November versus an expected gain of 90,000, yet unemployment fell to 4.0% as labor force participation slipped. October was revised to +144,000 and September to +3,000. RSM's Joe Brusuelas said markets have already priced in a hike and the number \"will not deter that\", while Capital Economics' Ariane Curtis said it may discourage some FOMC hawks from backing a larger 50-basis-point move."
+  },
+  "dda": {
+   "zh": "利率路径不确定时,DDA的好处是不必押注某一次会议的结果。分批投入的成本会随时间平均,比猜测利率更容易坚持。",
+   "en": "When the rate path is uncertain, the appeal of DDA is that you need not bet on any one meeting. Spreading purchases over time averages your entry cost and is easier to stick with than guessing rates."
+  },
+  "prs": {
+   "zh": "美国加息周期通常会影响全球资金流向和利率环境。对退休规划来说,重点仍是长期目标、供款的持续性,以及PRS每年最高RM3,000的税务减免。",
+   "en": "A US hiking cycle can influence global capital flows and the rate environment. For retirement planning the priority remains long-term goals, steady contributions and the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "联储决议前后波动可能加大。单笔资金可以考虑分阶段投入以分散时间风险,并确认投资期限和风险承受度相符,而不是预测会议结果。",
+   "en": "Volatility can pick up around the Fed decision. A lump sum may be phased in to spread timing risk, with a check that the time horizon and risk tolerance match, rather than trying to predict the meeting."
+  },
+  "bond": {
+   "zh": "美国加息预期可能使美元偏强、令吉承压,也可能影响外资对马来西亚债券(MGS)的态度,不过国家银行的OPR是否调整还取决于本地通胀与增长。债券基金短期净值可能随收益率波动,长期则是组合的稳定器。",
+   "en": "Expectations of US hikes may firm the dollar and weigh on the ringgit and could influence foreign appetite for MGS, although any change to Bank Negara's OPR depends on local inflation and growth. Bond fund NAVs may move with yields in the short run, while over time they act as a portfolio stabiliser."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/article/sour-november-jobs-report-isnt-likely-to-stop-the-fed-from-hiking-rates-next-week-135742284.html"
+  }
+ },
+ {
+  "id": "2026-12-07-m3",
+  "time": "2026-12-07T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "台股暴跌逾千点,黄仁勋国会听证引发芯片出口管制忧虑",
+   "en": "Taiex plunges over 1,000 points as Nvidia chief's Senate grilling stokes chip export fears"
+  },
+  "analysis": {
+   "zh": "台湾加权指数周五下跌1,079.63点或2.57%,收40,963.46点,盘中一度达42,466.63点。台积电跌2.38%至NT$2,260,联发科跌3.63%;外资主板净卖超NT$412.2亿。华南永昌证券分析师Kevin Su表示,黄仁勋在参议院听证会上的证词\"再度引发对美国可能限制对华AI芯片出口的担忧\"。",
+   "en": "The Taiex fell 1,079.63 points, or 2.57%, to 40,963.46 on Friday after touching 42,466.63 intraday. TSMC lost 2.38% to NT$2,260 and MediaTek 3.63%, while foreign investors sold a net NT$41.22 billion on the main board. Hua Nan Securities analyst Kevin Su said Jensen Huang's Senate testimony \"renewed concerns over potential U.S. regulatory restrictions on AI chip exports to China\"."
+  },
+  "dda": {
+   "zh": "芯片股涨多了回吐很常见。若你的DDA基金已含亚洲科技股,长期来看供应链地位与盈利才是重点,短期消息不一定改变定期投入的节奏。",
+   "en": "Profit-taking after a rally is common. If your DDA funds hold Asian tech, the long-run drivers are supply-chain position and earnings, and a headline does not necessarily change the rhythm of regular investing."
+  },
+  "prs": {
+   "zh": "PRS基金多为分散投资,单一行业的短期波动通常对整体影响较小。保持供款与定期检视,并留意每年最高RM3,000的税务减免。",
+   "en": "PRS funds are usually diversified, so one sector's short-term swing generally has a smaller effect on the whole. Keep contributing, review regularly and remember the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单一行业或国家的波动提醒我们检查集中度。单笔资金可以考虑分阶段投入,并确认地区与行业分布符合自己的目标与风险承受度。",
+   "en": "A single sector or country moving sharply is a reminder to check concentration. A lump sum may be phased in, with a check that regional and sector exposure fit your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台股与芯片出口消息对马来西亚债券基金的直接影响有限;若区域风险情绪转弱,可能带来资金流动与令吉波动,这时债券一般仍是组合的平衡者。",
+   "en": "Taiwan stock and chip-export headlines have limited direct effect on Malaysian bond funds; if regional risk appetite weakens, fund flows and the ringgit may wobble, and bonds generally remain the balancer in a portfolio."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612040013"
+  }
+ },
+ {
+  "id": "2026-12-07-m4",
+  "time": "2026-12-07T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "恒指跌1.17%,中芯、宁德时代、阿里巴巴领跌",
+   "en": "Hang Seng falls 1.17% with SMIC, CATL and Alibaba among the decliners"
+  },
+  "analysis": {
+   "zh": "恒生指数周五收报22,272点,下跌264点或1.17%,成交额HK$2,550亿;恒生科技指数跌1.38%至3,469点。中芯国际跌4.5%,宁德时代跌6.31%,百度跌3.81%,阿里巴巴跌2.84%,腾讯跌2.17%;MiniMax则逆市升17.19%。",
+   "en": "The Hang Seng Index closed at 22,272 on Friday, down 264 points or 1.17%, on turnover of HK$255 billion; the tech gauge fell 1.38% to 3,469. SMIC dropped 4.5%, CATL 6.31%, Baidu 3.81%, Alibaba 2.84% and Tencent 2.17%, while MiniMax rose 17.19% against the tide."
+  },
+  "dda": {
+   "zh": "中国与香港股市波动较大,若通过信托基金参与,长期分散与定期投入有助于平滑单日起伏。",
+   "en": "China and Hong Kong shares can be volatile; if you take part through unit trusts, diversification and regular investing may help smooth single-day swings."
+  },
+  "prs": {
+   "zh": "退休规划强调长期,通常不会因一天的港股起伏而调整方向。持续供款,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning is long term and usually does not change course over one day of Hong Kong moves. Keep contributing and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔资金投向中国或香港主题时,可以考虑分阶段投入,并检查是否过度集中在同一地区或科技板块,与目标和风险承受度是否匹配。",
+   "en": "For a lump sum aimed at a China or Hong Kong theme, phasing in may spread timing risk, alongside a check on concentration in one region or the tech sector and on fit with your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股走势对马来西亚债券基金的直接影响有限。若区域情绪转弱,债券的角色是为组合提供相对平稳的一面。",
+   "en": "Hong Kong moves have limited direct effect on Malaysian bond funds. If regional sentiment weakens, bonds generally offer the steadier side of a portfolio."
+  },
+  "source": {
+   "name": "The Standard (HK)",
+   "url": "https://www.thestandard.com.hk/finance/article/350481/Hong-Kong-shares-retreat-at-market-close-MiniMax-ZAI-rally"
+  }
+ },
+ {
+  "id": "2026-12-07-m5",
+  "time": "2026-12-07T09:00:00+08:00",
+  "tags": [
+   "my",
+   "tech"
+  ],
+  "title": {
+   "zh": "富时隆综指跌0.85%,令吉接近一年低位",
+   "en": "FBM KLCI slips 0.85% as ringgit hovers near a one-year low"
+  },
+  "analysis": {
+   "zh": "富时隆综指周五收1,582.41点,跌13.64点或0.85%,连续第四个交易日下跌;全周下跌6.83点。跌股747只、涨股337只。区域股市普遍下挫,MSCI亚太(日本除外)指数跌2.45%,韩国综指跌5.01%;令吉兑美元跌0.34%至4.1840。盘中最低1,578.48点,最高1,600.76点。",
+   "en": "The FBM KLCI closed Friday at 1,582.41, down 13.64 points or 0.85%, its fourth straight losing session, and 6.83 points lower for the week. Decliners beat gainers 747 to 337. Regional shares fell broadly, with MSCI's Asia ex-Japan index down 2.45% and Korea's Kospi down 5.01%, while the ringgit weakened 0.34% to 4.1840 per US dollar. The intraday range was 1,578.48 to 1,600.76."
+  },
+  "dda": {
+   "zh": "本地市场连日回调时,定期定额(DDA)让你不必去猜底部。保持节奏,并定期检视基金是否仍符合目标。",
+   "en": "When the local market slips for several days, DDA means you need not guess the bottom. Keep the rhythm and review periodically whether your funds still fit your goals."
+  },
+  "prs": {
+   "zh": "令吉走弱对退休规划的影响取决于资产配置;若基金含海外资产,汇率变化可能影响以令吉计算的价值。继续供款,别忘了PRS每年最高RM3,000的税务减免。",
+   "en": "A weaker ringgit affects retirement savings depending on the assets held; if a fund holds overseas assets, currency moves may change its ringgit value. Keep contributing, and remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔资金面对连续回调,可以考虑分阶段投入,以分散入市时间的风险,并检查组合在本地与海外的分布是否符合自己的目标与风险承受度。",
+   "en": "With a run of declines, a lump sum may be phased in to spread timing risk, with a check that the local and overseas mix fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "令吉接近一年低位、外围情绪转弱,可能影响外资对马来西亚债券(MGS)的需求;国家银行的利率政策则取决于本地通胀与增长。债券基金一般仍是组合的平衡者。",
+   "en": "With the ringgit near a one-year low and global sentiment softer, foreign demand for MGS may be affected, while Bank Negara's rate policy depends on domestic inflation and growth. Bond funds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+  }
+ },
+ {
+  "id": "2026-12-07-m6",
+  "time": "2026-12-07T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "美国原油库存上升压低油价,中东供应风险仍在",
+   "en": "Rising US crude stocks weigh on oil even as Middle East supply risks persist"
+  },
+  "analysis": {
+   "zh": "周五早段,布伦特原油报每桶93.00美元,WTI报84.38美元;前一交易日分别下跌2.51%和3.02%。美国能源信息署数据显示原油库存增加、炼油活动上升,缓解了对美以与伊朗战争造成供应中断的担忧。不过伊朗仍在霍尔木兹海峡袭击油轮,也门胡塞武装攻击沙特能源设施;澳新银行分析师称交易员仍对冲突升级感到紧张。",
+   "en": "In early Friday trade Brent was at $93.00 a barrel and WTI at $84.38, after falling 2.51% and 3.02% the previous session. US EIA data showed higher crude inventories and refinery activity, easing fears of supply disruption from the US-Israeli war with Iran. Iran has kept attacking tankers in the Strait of Hormuz and Yemen's Houthis have targeted Saudi energy infrastructure, and ANZ analysts said traders remain on edge about the escalating conflict."
+  },
+  "dda": {
+   "zh": "油价波动会通过通胀影响利率预期,进而影响各类资产。DDA的长期纪律,可帮助你不被能源新闻牵着走。",
+   "en": "Oil swings feed into inflation and rate expectations, which touch many asset classes. The long-term discipline of DDA can help you avoid being led around by energy headlines."
+  },
+  "prs": {
+   "zh": "能源价格影响生活成本,也影响退休所需的资金规划。通胀是退休规划的长期变量,持续供款并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Energy prices affect living costs and therefore retirement funding needs. Inflation is a long-run variable in retirement planning; keep contributing and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "地缘政治推动的油价波动难以预测。单笔资金可以考虑分阶段投入,以分散入市时间的风险,并检查是否过度集中在能源相关主题。",
+   "en": "Geopolitically driven oil swings are hard to predict. A lump sum may be phased in to spread timing risk, with a check on concentration in energy-related themes."
+  },
+  "bond": {
+   "zh": "油价与通胀预期会影响利率走向,进而影响马来西亚债券基金(MGS、企业债和伊斯兰债券)的收益率与净值。油价回落可能缓解通胀压力,但冲突风险仍可能使走势反复。",
+   "en": "Oil prices and inflation expectations influence the rate outlook and so the yields and NAVs of Malaysian bond funds (MGS, corporate bonds and sukuk). Lower oil may ease inflation pressure, but conflict risk can keep moves choppy."
+  },
+  "source": {
+   "name": "CNBC (Reuters)",
+   "url": "https://www.cnbc.com/2026/12/04/oil-inches-up-after-more-than-2percent-drop-investors-eye-middle-east-disruptions.html"
+  }
+ }
+]
