@@ -1,0 +1,181 @@
+[
+ {
+  "id": "2026-12-07-a1",
+  "time": "2026-12-07T17:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台股周一收跌5.07%,英伟达调查消息重挫芯片股",
+   "en": "Taiwan shares close down 5.07% as Nvidia probe news hits chip stocks"
+  },
+  "analysis": {
+   "zh": "台湾加权指数周一(12月7日)下跌2,077.18点,收在38,886.28点,成交额约6,606亿新台币。早盘一度跌逾2,000点;据中央社报道,英伟达上周五表示,董事会正调查其首席执行官及可能的出口管制问题,并重新评估自台湾出口的AI服务器是否合规,权重最大的台积电开盘跌逾4%。就像一家大客户突然暂停订单,整条供应链都会跟着紧张。",
+   "en": "The Taiex fell 2,077.18 points to 38,886.28 on Monday (Dec 7), on turnover of NT$660.64 billion. Per Focus Taiwan, it was down more than 2,000 points in the morning after Nvidia said on Friday that its board is investigating its CEO and possible export-control issues, and that it is reassessing AI servers exported from Taiwan; TSMC, the heaviest weighting, fell over 4% at the open. Like a major customer suddenly pausing orders, the whole supply chain gets nervous."
+  },
+  "dda": {
+   "zh": "定期定额(DDA)的意义,在于不必猜测单日的恐慌是否已到尽头。单一行业或单一公司的消息,也提醒长期投资者留意组合是否过度依赖同一主题。",
+   "en": "The point of DDA is that you need not guess whether one day's panic is over. News about a single sector or company is also a reminder for long-term investors to check whether a portfolio leans too heavily on one theme."
+  },
+  "prs": {
+   "zh": "退休储蓄的时间以数十年计,一天的台股波动通常不会改变长期方向。保持定期供款,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement savings run over decades, so one day of Taiwan volatility usually does not change the long-term path. Keep contributing regularly and make use of the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "市场急跌时,单笔资金可以考虑分阶段投入,以分散入市时间的风险,并检查是否过度集中在半导体或单一市场,是否符合自己的目标与风险承受度。",
+   "en": "After a sharp fall, a lump sum may be phased in to spread timing risk, with a check on whether it is too concentrated in semiconductors or a single market and fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台股的波动对马来西亚债券基金(MGS、企业债和伊斯兰债券)直接影响有限。风险情绪转弱时,资金可能流向较安全的资产,债券一般仍是组合的平衡者,但仍要留意美国利率与令吉走势。",
+   "en": "Taiwan's swings have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk). When risk appetite weakens, money may move toward safer assets; bonds generally remain a portfolio balancer, though US rates and the ringgit are still worth watching."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612070007"
+  }
+ },
+ {
+  "id": "2026-12-07-a2",
+  "time": "2026-12-07T17:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech",
+   "fed"
+  ],
+  "title": {
+   "zh": "亚洲股市周一偏弱,恒指逆势涨1%而台股重挫",
+   "en": "Asian markets subdued on Monday: Hang Seng up 1% while Taiwan sinks"
+  },
+  "analysis": {
+   "zh": "据Investing.com报道,周一亚洲股市在华尔街科技股下挫与联储加息预期下偏弱:恒生指数涨1%,上证综指跌0.5%,日经225跌0.5%,韩国KOSPI跌0.3%,台股跌逾5%。市场预计联储将在12月8至9日会议加息25个基点,尽管美国11月非农意外减少6,000个职位。各地市场步调不一,就像同一场雨,每个城市淋到的雨量并不相同。",
+   "en": "Investing.com reports Asian markets were subdued on Monday after Wall Street's tech selloff and expectations of more Fed tightening: the Hang Seng rose 1%, the Shanghai Composite fell 0.5%, the Nikkei 225 slipped 0.5% and KOSPI ticked down 0.3%, while Taiwan fell more than 5%. Markets expect a 25 basis point Fed hike at the Dec 8-9 meeting despite November payrolls unexpectedly falling by 6,000. Moves were uneven, like one storm that drops different amounts of rain on different cities."
+  },
+  "dda": {
+   "zh": "各市场表现不同,正是分散投资的意义。定期定额(DDA)搭配不同地区与资产的信托基金,可能有助于减轻单一市场波动的冲击。",
+   "en": "Uneven moves across markets are exactly why diversification matters. DDA into unit trusts spanning different regions and asset classes may help soften the impact of any single market's swings."
+  },
+  "prs": {
+   "zh": "退休规划着眼长期,不需要因每日的亚洲股市涨跌而调整。持续供款,并记得PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning is a long-horizon exercise and need not change with each day's Asian market moves. Keep contributing, and remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "当各市场走势分歧时,单笔资金可以考虑分阶段投入,并检查地区分布是否过度集中,是否符合自己的目标与风险承受度。",
+   "en": "When markets diverge, a lump sum may be phased in, with a check on whether regional exposure is too concentrated and fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "联储加息预期通常推高美元与美债收益率,可能影响令吉和外资流向,进而影响马来西亚债券基金的收益率与净值。债券一般仍可在组合中发挥平衡作用。",
+   "en": "Expectations of a Fed hike usually lift the US dollar and Treasury yields, which may affect the ringgit and foreign flows and in turn the yields and NAVs of Malaysian bond funds. Bonds can still generally play a balancing role in a portfolio."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/asia-stocks-subdued-as-ai-concerns-fed-rate-outlook-weigh-5069879"
+  }
+ },
+ {
+  "id": "2026-12-07-a3",
+  "time": "2026-12-07T17:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "马股本周料谨慎交易,富时隆综指上周五收1,582.41点",
+   "en": "Bursa Malaysia expected to trade cautiously this week as KLCI starts from 1,582.41"
+  },
+  "analysis": {
+   "zh": "据Bernama(星报转载)周日的报道,在美国经济数据与联储周三决议之前,马股本周料谨慎交易,美国通胀数据将在周四公布。富时隆综指上周累计下跌6.83点至1,582.41点;Rakuten Trade的分析员预计指数本周在1,570至1,600点之间波动,1,600点是短期阻力位,并建议选择盈利前景改善、估值具吸引力的公司。这份是周日的展望,不是周一的收盘报告。",
+   "en": "Per Bernama via The Star on Sunday, Bursa Malaysia is expected to trade cautiously ahead of US economic data and Wednesday's Fed decision, with US inflation data due Thursday. The FBM KLCI lost 6.83 points last week to 1,582.41; an analyst at Rakuten Trade expects it to range between 1,570 and 1,600 this week, with 1,600 the immediate resistance, and favours selective picks with improving earnings and attractive valuations. This is Sunday's weekly outlook, not a Monday closing report."
+  },
+  "dda": {
+   "zh": "本地市场短期偏谨慎时,定期定额(DDA)的纪律更显重要。按月投入不必预测指数落在区间的哪一端。",
+   "en": "When the local market is cautious in the short term, DDA discipline matters more. Monthly investing means you need not predict which end of the range the index lands on."
+  },
+  "prs": {
+   "zh": "退休规划应看十年、二十年后的生活需要,而非本周的指数区间。持续供款,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning looks at living needs ten or twenty years ahead, not this week's index range. Keep contributing and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "分析员建议选择性布局,这与单笔资金的原则相呼应:可以考虑分阶段投入,检查行业集中度,并确保符合自己的目标与风险承受度。",
+   "en": "The analyst's call to be selective echoes lump-sum principles: consider phasing in, check sector concentration, and make sure it fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "联储周三的决议与美国通胀数据,可能影响美国利率预期、令吉和外资流向,进而影响马来西亚债券基金(MGS、企业债和伊斯兰债券)的收益率。国家银行的OPR与本地通胀同样值得关注。",
+   "en": "Wednesday's Fed decision and US inflation data may influence US rate expectations, the ringgit and foreign flows, and so the yields of Malaysian bond funds (MGS, corporate bonds and sukuk). Bank Negara's OPR and local inflation are worth watching too."
+  },
+  "source": {
+   "name": "The Star (Bernama)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/bursa-malaysia-expected-to-trade-cautiously-from-monday-dec-7-amid-us-data-and-fed-decision"
+  }
+ },
+ {
+  "id": "2026-12-07-a4",
+  "time": "2026-12-07T17:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "欧股微跌,五家央行本周开会,美联储周三决议成焦点",
+   "en": "European shares slip as five central banks meet this week, Fed decision on Wednesday"
+  },
+  "analysis": {
+   "zh": "据Investing.com周一报道,泛欧STOXX 600早盘下跌0.2%,德国DAX跌0.4%。本周有五家央行开会,至少三家预计加息以应对顽固通胀:美联储周三决议、美国CPI周四公布,欧洲央行12月17日开会,市场已完全消化加息25个基点的预期。就像天气预报同时发出多个台风警告,投资者会先观望再行动。",
+   "en": "Investing.com reports on Monday that the STOXX 600 fell 0.2% in early trade and Germany's DAX 0.4%. Five central banks meet this week and at least three are widely expected to hike to tackle persistent inflation: the Fed decides on Wednesday, US CPI is due Thursday, and the ECB meets on December 17 with a 25 basis point hike fully priced in. Like several typhoon warnings at once, investors tend to wait and watch before acting."
+  },
+  "dda": {
+   "zh": "加息周期里市场容易反复,定期定额(DDA)按月投入,不必押注单一决议后的走势,有助于平均入市成本。",
+   "en": "Rate-hike periods can be choppy; investing monthly through DDA means you do not have to bet on how the market reacts to one decision, and it can help average out entry costs."
+  },
+  "prs": {
+   "zh": "较高的利率与通胀会影响退休所需的资金规划。持续供款,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Higher rates and inflation affect how much retirement funding is needed. Keep contributing and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "重大央行会议前后波动可能加大,单笔资金可以考虑分阶段投入以分散时间风险,并按目标与风险承受度检查组合。",
+   "en": "Volatility can rise around major central-bank meetings; a lump sum may be phased in to spread timing risk, with the portfolio checked against goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "全球加息会推高收益率,并可能影响美元、令吉与外资流向,债券基金净值短期可能波动。较高的收益率长远也可能提高新增投资的票息,债券一般仍是组合的平衡者。",
+   "en": "Global hikes can lift yields and may affect the dollar, the ringgit and foreign flows, so bond fund NAVs may fluctuate in the short term. Higher yields may also raise the coupons on new holdings over time, and bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-nvidia-jitters-central-bank-ratehike-week-weigh-5070055"
+  }
+ },
+ {
+  "id": "2026-12-07-a5",
+  "time": "2026-12-07T17:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "油价周一反弹,Brent约93美元,中东油轮遇袭支撑价格",
+   "en": "Oil rebounds on Monday with Brent near $93 as Middle East tanker attacks add support"
+  },
+  "analysis": {
+   "zh": "据Investing.com转载的路透社报道,周一Brent原油上涨1.5%至每桶93.00美元,WTI涨1.68%至84.55美元,收复上周部分跌幅。胡塞武装袭击红海一座发电厂,海事情报机构也报告阿联酋东部海域两天内有六起疑似油轮遇袭;另一方面,美国原油库存增加,国际能源署预测本季全球市场将回到供应过剩。就像天平两端各放着担忧与缓冲,价格因此来回摆动。",
+   "en": "In a Reuters report carried by Investing.com, Brent rose 1.5% to $93.00 a barrel on Monday and WTI 1.68% to $84.55, recovering part of last week's losses. The Houthis attacked a power plant off Saudi Arabia's Red Sea coast and a maritime intelligence service reported six possible tanker attacks off the UAE within about 48 hours; on the other side, US crude inventories rose and the IEA forecasts the global market returning to surplus this quarter. With worries on one side of the scale and buffers on the other, prices swing back and forth."
+  },
+  "dda": {
+   "zh": "油价波动会通过运输与生产成本影响通胀。定期定额(DDA)有助于不必在能源价格消息中判断进出时机。",
+   "en": "Oil swings feed into inflation through transport and production costs. DDA helps you avoid trying to time entries and exits around energy headlines."
+  },
+  "prs": {
+   "zh": "能源价格影响生活成本,也影响退休所需的资金。通胀是退休规划的长期变量,持续供款并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Energy prices affect living costs and so the funding retirement needs. Inflation is a long-run variable in retirement planning; keep contributing and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "地缘政治推动的油价波动难以预测。单笔资金可以考虑分阶段投入,并检查是否过度集中在能源相关主题。",
+   "en": "Geopolitically driven oil swings are hard to predict. A lump sum may be phased in, with a check on concentration in energy-related themes."
+  },
+  "bond": {
+   "zh": "油价与通胀预期会影响利率走向,进而影响马来西亚债券基金(MGS、企业债和伊斯兰债券)的收益率与净值。油价走低可能缓解通胀压力,但中东风险可能使走势反复。",
+   "en": "Oil prices and inflation expectations influence the rate outlook and so the yields and NAVs of Malaysian bond funds (MGS, corporate bonds and sukuk). Lower oil may ease inflation pressure, but Middle East risk can keep moves choppy."
+  },
+  "source": {
+   "name": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
+  }
+ }
+]
