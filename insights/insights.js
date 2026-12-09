@@ -301,6 +301,186 @@ window.INSIGHTS = [].concat(
 ],
 [
  {
+  "id": "2026-12-09-a1",
+  "time": "2026-12-09T17:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指开盘跌至17个月新低,联储决议前买盘观望",
+   "en": "FBM KLCI hits a fresh 17-month low in early trade as investors wait for the Fed"
+  },
+  "analysis": {
+   "zh": "周三上午9时22分(大马时间)的报道显示,富时隆综指开盘数分钟下跌8.67点至1,538.63点,创17个月新低。交易员在联储预期加息及2027年指引公布前趋于谨慎,Apex证券也提到本周末的砂拉越州选举带来不确定性,并认为指数在跌破九个月的三重顶后仍偏弱,除非收复1,578点。个股方面,金务大跌10仙至RM4.40,Maybank跌6仙至RM10.06。这是上午的开盘报道,并非收市数据。就像大考前夕,大家都先按兵不动。",
+   "en": "A report at 9:22 a.m. Malaysia time on Wednesday showed the FBM KLCI down 8.67 points at 1,538.63 in the opening minutes, a fresh 17-month low. Traders were cautious ahead of the Fed's expected hike and its 2027 guidance, and Apex Securities also flagged this weekend's Sarawak state election as an uncertainty, calling the trend bearish unless the index reclaims 1,578. Gamuda fell 10 sen to RM4.40 and Maybank 6 sen to RM10.06. This is an early-trade report, not a closing figure. It is like the night before a big exam: everyone holds back and waits."
+  },
+  "dda": {
+   "zh": "本地股市走弱时,定期定额(DDA)的好处是按月投入、在较低价位也能累积更多单位,不必猜测底部在哪里。一般建议坚持原有计划,并定期检视目标是否改变。",
+   "en": "When the local market is soft, DDA lets you keep investing monthly and may accumulate more units at lower prices without trying to call the bottom. Generally it helps to stick to the plan and review your goals periodically."
+  },
+  "prs": {
+   "zh": "退休规划的时间很长,几天的指数波动通常不是重点。持续供款、善用PRS每年最高RM3,000的税务减免,往往比择时更重要。",
+   "en": "Retirement planning spans decades, so a few days of index moves are usually not the main point. Steady contributions and using the PRS tax relief of up to RM3,000 a year generally matter more than timing."
+  },
+  "lump": {
+   "zh": "指数创新低时,单笔资金可以考虑分阶段投入以分散入市时间风险,同时检查是否过度集中于某些行业或个股,并确认符合自己的目标与风险承受度。",
+   "en": "With an index at a new low, a lump sum may be phased in to spread timing risk, while checking concentration in particular sectors or stocks and whether it suits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "股市观望情绪下,马来西亚债券基金(MGS、企业债与伊斯兰债券)可能受益于资金寻求稳定,但更直接的影响来自美国利率路径、国家银行OPR与令吉走势。债券一般仍是组合的平衡者。",
+   "en": "When equities are cautious, Malaysian bond funds (MGS, corporate bonds and sukuk) may see demand for stability, but the more direct drivers are the US rate path, Bank Negara's OPR and the ringgit. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/09/fbm-klci-drops-further-as-selling-pressure-continues"
+  }
+ },
+ {
+  "id": "2026-12-09-a2",
+  "time": "2026-12-09T17:00:00+08:00",
+  "tags": [
+   "tech",
+   "us"
+  ],
+  "title": {
+   "zh": "亚洲芯片股走低:东京电子跌逾8%,三星、SK海力士各跌约3%",
+   "en": "Asian chip stocks slide: Tokyo Electron falls more than 8%, Samsung and SK Hynix about 3% each"
+  },
+  "analysis": {
+   "zh": "路透周三报道,亚太(日本除外)MSCI指数早盘跌0.8%,日经225跌1.1%,韩国综指跌1.3%。科技股领跌:东京电子跌逾8%,三星电子与SK海力士各跌约3%。投资者在等待英伟达延迟提交的季度文件(周三到期)以及黄仁勋周四在国会作证,美国司法部的一项起诉也指有公司协助把敏感AI技术转运至中国。标普500期货当时下跌0.6%、纳指期货下跌1.1%。就像一艘大船转向,整个供应链都会感到摇晃。",
+   "en": "Reuters reported on Wednesday that MSCI Asia-Pacific ex-Japan fell 0.8% in early trade, the Nikkei 225 1.1% and Kospi 1.3%. Tech led the losses: Tokyo Electron dropped more than 8% while Samsung Electronics and SK Hynix each fell about 3%. Investors await Nvidia's delayed quarterly filing, due Wednesday, and CEO Jensen Huang's congressional testimony on Thursday, while a US Justice Department indictment alleges sensitive AI technology was diverted to China. S&P 500 futures were down 0.6% and Nasdaq futures 1.1% at the time. Like a large ship changing course, the whole supply chain feels the sway."
+  },
+  "dda": {
+   "zh": "单一主题的剧烈波动提醒我们分散的重要性。定期定额(DDA)投资于多元化的信托基金,可以避免把赌注全押在某一类科技股上。",
+   "en": "Sharp swings in a single theme are a reminder of diversification. DDA into diversified unit trusts can avoid putting everything on one group of tech stocks."
+  },
+  "prs": {
+   "zh": "退休储蓄的目标是几十年后的生活,而不是下周的科技股走势。持续供款并善用PRS每年最高RM3,000的税务减免,同时留意基金是否分散。",
+   "en": "Retirement saving is about life decades from now, not next week's tech moves. Keep contributing, use the PRS tax relief of up to RM3,000 a year, and check that your funds are diversified."
+  },
+  "lump": {
+   "zh": "热门主题波动时,单笔资金可考虑分阶段投入,并检查组合在半导体与AI题材上的集中度是否与自己的风险承受度相符。",
+   "en": "When a hot theme gets volatile, a lump sum may be phased in, with a check on how concentrated the portfolio is in semiconductors and AI and whether that fits your risk tolerance."
+  },
+  "bond": {
+   "zh": "芯片股波动对马来西亚债券基金(MGS、企业债与伊斯兰债券)的直接影响有限,更需关注美元强势、美国利率与令吉。债券通常在股市震荡时起到平衡作用。",
+   "en": "Chip-stock swings have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk); the strong dollar, US rates and the ringgit matter more. Bonds usually help balance a portfolio when equities are choppy."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html"
+  }
+ },
+ {
+  "id": "2026-12-09-a3",
+  "time": "2026-12-09T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "恒指收跌0.49%至22,443点,新世界发展涨7.76%、华润置地跌逾8%",
+   "en": "Hang Seng closes down 0.49% at 22,443 as New World jumps 7.76% and China Resources Land falls over 8%"
+  },
+  "analysis": {
+   "zh": "英文虎报报道,恒生指数周三收盘下跌109点或0.49%,报22,443点,全日成交额1,560亿港元;恒生科技指数跌0.73%至3,523点,结束了两天的反弹。新世界发展涨7.76%,华润置地跌逾8%,中国海外发展跌近4%;京东涨1.37%,腾讯跌0.1%。上证综指跌0.12%至3,635点,深证成指跌0.94%至10,667点。就像两天的小反弹后,市场先歇一口气。",
+   "en": "The Standard reports the Hang Seng Index closed down 109 points, or 0.49%, at 22,443 on Wednesday, with full-day turnover of HK$156 billion; the Hang Seng Tech Index fell 0.73% to 3,523, ending a two-day rebound. New World Development rose 7.76% while China Resources Land fell more than 8% and China Overseas Land nearly 4%; JD.com gained 1.37% and Tencent slipped 0.1%. The Shanghai Composite fell 0.12% to 3,635 and the Shenzhen Component 0.94% to 10,667. After two days of rebound, the market takes a breather."
+  },
+  "dda": {
+   "zh": "港股和中国股市短期起伏频繁,定期定额(DDA)按月投入能分散进场时间,也不必每天判断反弹能否延续。",
+   "en": "Hong Kong and China stocks swing often in the short term; DDA spreads your entry over time so you need not judge each day whether a rebound will last."
+  },
+  "prs": {
+   "zh": "退休规划中的中国或亚洲配置应着眼长期,个别板块的单日涨跌(如房地产股)影响有限。PRS每年最高RM3,000税务减免仍值得善用。",
+   "en": "In retirement planning, China or Asia exposure should be viewed long term; single-day moves in sectors such as property matter little. The PRS tax relief of up to RM3,000 a year is still worth using."
+  },
+  "lump": {
+   "zh": "地产股一天大涨大跌显示个股波动可能很大。单笔资金可以分阶段投入,并检查是否过度集中于单一市场或行业。",
+   "en": "Property stocks swinging sharply in one day shows single-stock volatility can be large. A lump sum may be phased in, with a check on concentration in one market or sector."
+  },
+  "bond": {
+   "zh": "港股与中国股市的日常起伏对马来西亚债券基金(MGS、企业债与伊斯兰债券)直接影响不大,债券更看重利率、通胀与令吉。债券一般是组合的稳定器。",
+   "en": "Daily moves in Hong Kong and China stocks have little direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk), which respond more to rates, inflation and the ringgit. Bonds are generally a portfolio stabiliser."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350873/Hk-stocks-close-low-after-two-days-of-rebound-with-New-World-leaping-over-7pc"
+  }
+ },
+ {
+  "id": "2026-12-09-a4",
+  "time": "2026-12-09T17:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "台股收跌0.88%至38,633点,成交额5,395亿新台币",
+   "en": "Taiwan shares close down 0.88% at 38,633 on NT$539.5 billion turnover"
+  },
+  "analysis": {
+   "zh": "中央社报道,台湾加权指数周三下跌343.52点或0.88%,收报38,633.29点,成交额5,395.3亿新台币(约163.7亿美元)。早盘开盘时指数已下跌220.15点,在亚洲芯片股走弱的背景下全日承压。这则报道没有提供个股细节,所以我们只看大盘:台股与全球科技情绪高度相连。就像近邻之间,一家着凉,另一家也容易打喷嚏。",
+   "en": "Focus Taiwan reports the Taiwan stock index fell 343.52 points, or 0.88%, to close at 38,633.29 on Wednesday, with turnover of NT$539.53 billion (about US$16.37 billion). The index had opened down 220.15 points, and Asian chip stocks were weak across the region. The report gives no stock-level detail, so we look only at the headline index: Taiwan moves closely with global tech sentiment. Like close neighbours, when one catches a cold the other tends to sneeze."
+  },
+  "dda": {
+   "zh": "科技比重高的市场波动较大,定期定额(DDA)可在起伏中平均成本。也可检查基金是否已涵盖不同地区与行业。",
+   "en": "Markets heavy in technology can be volatile; DDA can help average your cost through the swings. It is also worth checking that your funds cover different regions and sectors."
+  },
+  "prs": {
+   "zh": "退休规划以长期为主,不必因某一天台股或芯片股的波动而改变计划。保持供款纪律,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning is long term, so one day's move in Taiwan or chip stocks need not change the plan. Keep contributing and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔资金投入科技主题前,可以分阶段进场以分散时间风险,并确认科技比重与自己的目标和风险承受度相符。",
+   "en": "Before putting a lump sum into a tech theme, phasing in may spread timing risk, with a check that the tech weighting suits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台股的日常波动对马来西亚债券基金(MGS、企业债与伊斯兰债券)影响有限,债券更受国家银行OPR、美国利率与令吉影响,通常在组合中起平衡作用。",
+   "en": "Daily Taiwan stock moves have limited effect on Malaysian bond funds (MGS, corporate bonds and sukuk), which are driven more by Bank Negara's OPR, US rates and the ringgit, and generally help balance a portfolio."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612090008"
+  }
+ },
+ {
+  "id": "2026-12-09-a5",
+  "time": "2026-12-09T17:00:00+08:00",
+  "tags": [
+   "commodities",
+   "fed"
+  ],
+  "title": {
+   "zh": "油价持平:美国原油库存增加2.23百万桶,霍尔木兹风险仍在",
+   "en": "Oil flat as US crude stocks rise 2.23 million barrels while Hormuz risks linger"
+  },
+  "analysis": {
+   "zh": "路透周三报道,布伦特原油报每桶90.72美元,WTI报82.28美元,两者周二各涨约1%。美国石油协会数据显示截至12月4日当周原油库存增加223万桶,高于分析师预期的约130万桶;汽油与馏分油库存各增加约515万与506万桶。同时霍尔木兹海峡航运仍受威胁,胡塞武装袭击沙特设施,美国也对伊朗石油运输网络增加制裁。库存上升与供应风险相互拉扯,油价因此变化不大。就像拔河,双方力道相当,绳子几乎不动。",
+   "en": "Reuters reported on Wednesday that Brent was at $90.72 a barrel and WTI at $82.28, after each rose about 1% on Tuesday. The American Petroleum Institute said US crude stocks rose 2.23 million barrels in the week to December 4, above the roughly 1.3 million analysts expected, with gasoline and distillate stocks up about 5.15 million and 5.06 million barrels. Meanwhile shipping through the Strait of Hormuz remains under threat, Houthi attacks hit a Saudi facility, and the US added sanctions on a network carrying Iranian oil. Inventory builds and supply risks pulled in opposite directions, so prices barely moved. Like a tug of war with equal strength on both sides, the rope hardly moves."
+  },
+  "dda": {
+   "zh": "油价影响通胀与利率预期,进而影响各类资产。定期定额(DDA)的好处在于不必预测油价方向,按月投入即可平均成本。",
+   "en": "Oil prices influence inflation and rate expectations, and through them many asset classes. The benefit of DDA is that you need not forecast oil: investing monthly averages your cost."
+  },
+  "prs": {
+   "zh": "较高的能源价格若推高通胀,可能影响退休金的实际购买力,这是长期规划中需要考虑的因素。持续供款并善用PRS每年最高RM3,000的税务减免。",
+   "en": "If higher energy prices push up inflation, the purchasing power of retirement savings may be affected, which is a long-term planning factor. Keep contributing and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "地缘政治消息可能让油价短期大幅波动。单笔资金可以考虑分阶段投入,并检查组合对能源相关行业的集中度。",
+   "en": "Geopolitical news can move oil sharply in the short term. A lump sum may be phased in, with a check on concentration in energy-related sectors."
+  },
+  "bond": {
+   "zh": "油价与通胀预期可能影响国家银行对OPR的考量与全球收益率,进而影响马来西亚债券基金(MGS、企业债与伊斯兰债券)。较高的通胀通常对债券价格不利,但票息提供一定缓冲。",
+   "en": "Oil prices and inflation expectations may affect Bank Negara's OPR thinking and global yields, and so Malaysian bond funds (MGS, corporate bonds and sukuk). Higher inflation is generally unfavourable for bond prices, though coupons offer some cushion."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-08-m0",
   "kind": "summary",
   "time": "2026-12-08T09:00:00+08:00",
