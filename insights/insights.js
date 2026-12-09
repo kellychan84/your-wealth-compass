@@ -2,6 +2,305 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-12-09-m0",
+  "kind": "summary",
+  "time": "2026-12-09T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股周二反弹:软件股领涨;联储周三料加息25个基点",
+   "en": "Wall Street rebounds on software stocks; Fed expected to hike 25 basis points Wednesday"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,257.08",
+    "change": "+0.48%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "24,026.11",
+    "change": "+0.84%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "恒生指数",
+     "en": "Hang Seng"
+    },
+    "value": "22,568",
+    "change": "+0.97%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "美国10年期国债收益率",
+     "en": "US 10-year yield"
+    },
+    "value": "5.026%",
+    "change": "+2 bps",
+    "dir": ""
+   }
+  ],
+  "points": [
+   {
+    "zh": "周二美股收高:标普500涨0.48%、纳指涨0.84%,微软涨约4%带动软件股反弹;英伟达微跌,五个交易日累计跌约16%。",
+    "en": "Wall Street closed higher on Tuesday: the S&P 500 rose 0.48% and the Nasdaq 0.84%, led by software with Microsoft up about 4%; Nvidia slipped slightly, down roughly 16% over five sessions."
+   },
+   {
+    "zh": "CME FedWatch显示联储周三加息25个基点的概率约95%;10年期美债收益率升至5.026%。",
+    "en": "CME FedWatch shows about a 95% chance of a 25-basis-point Fed hike on Wednesday; the 10-year Treasury yield rose to 5.026%."
+   },
+   {
+    "zh": "恒指周二涨0.97%至22,568点;令吉升至4.1400/1440兑1美元。",
+    "en": "The Hang Seng rose 0.97% to 22,568 on Tuesday, and the ringgit firmed to 4.1400/1440 against the US dollar."
+   }
+  ],
+  "takeaway": {
+   "zh": "联储决议前后市场容易大起大落。信托基金顾问提醒:先回到自己的长期目标与风险承受度,再检视组合,不必被单日消息牵着走。",
+   "en": "Markets can swing around Fed decisions. Your unit trust consultant would suggest starting from your long-term goals and risk tolerance, then reviewing your portfolio calmly instead of reacting to a single day's news."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+   },
+   {
+    "name": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/350743/Hang-Seng-Index-climbs-216-points-and-closes-higher"
+   },
+   {
+    "name": "The Star",
+    "url": "https://thestar.com.my/business/business-news/2026/12/08/ringgit-ends-higher-against-us-other-major-currencies"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-m1",
+  "time": "2026-12-09T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "微软涨约4%带动软件股反弹,英伟达五日累跌约16%",
+   "en": "Microsoft jumps about 4% as software rebounds; Nvidia down about 16% in five sessions"
+  },
+  "analysis": {
+   "zh": "周二标普500收报7,257.08点,涨0.48%;道指涨0.63%至50,738.80点;纳指涨0.84%至24,026.11点。软件股领涨,微软上涨约4%,增加约1,350亿美元市值,Palantir和CrowdStrike也走高。芯片股则缺乏动力,英伟达收盘略低,前四个交易日已累计下跌约16%。就像球队里换了主力,市场的焦点从芯片轮到了软件。",
+   "en": "The S&P 500 closed at 7,257.08, up 0.48%; the Dow rose 0.63% to 50,738.80 and the Nasdaq 0.84% to 24,026.11. Software led, with Microsoft up roughly 4%, adding about $135 billion in market value, while Palantir and CrowdStrike also climbed. Chip stocks lost steam, with Nvidia closing just below flat after losing roughly 16% over the prior four sessions. It is like a team rotating its star player: the spotlight moved from chips to software."
+  },
+  "dda": {
+   "zh": "热门题材轮动很快,这正是定期定额(DDA)的意义:按月投入,不必猜测哪个板块明天领涨,也有助于分散单一主题的风险。",
+   "en": "Themes rotate quickly, which is where DDA helps: investing monthly means you need not guess which sector leads next, and it can help spread single-theme risk."
+  },
+  "prs": {
+   "zh": "退休规划着眼数十年,科技板块一两周的轮动通常不是重点。持续供款更关键,PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "Retirement planning spans decades, so a week or two of sector rotation is usually not the main point. Steady contributions matter more, and the PRS tax relief of up to RM3,000 a year is worth using."
+  },
+  "lump": {
+   "zh": "当某一主题从大跌转为反弹,单笔资金可以考虑分阶段投入以分散入市时间风险,同时检查组合是否过度集中于科技,并对照自己的目标与风险承受度。",
+   "en": "When a theme swings from sharp falls to a rebound, a lump sum may be phased in to spread timing risk, while checking concentration in tech and whether it matches your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美股个股与板块轮动对马来西亚债券基金(MGS、企业债与伊斯兰债券)的直接影响有限,更需留意美国利率预期、国家银行OPR与令吉走势。债券一般仍是组合的平衡者。",
+   "en": "Single-stock and sector moves have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk); US rate expectations, Bank Negara's OPR and the ringgit matter more. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+  }
+ },
+ {
+  "id": "2026-12-09-m2",
+  "time": "2026-12-09T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "美债收益率小幅走高,联储周三料加息25个基点",
+   "en": "Treasury yields edge higher as the Fed is expected to hike 25 basis points Wednesday"
+  },
+  "analysis": {
+   "zh": "周二10年期美债收益率升至5.026%,2年期升至4.832%,30年期升至5.391%。CME FedWatch显示加息25个基点的概率约95%,决议将在周三美东时间下午2点公布。BMO称10年期国债拍卖表现强劲。德意志银行预计本周再加息,并认为点阵图将暗示进一步收紧。11月CPI将在周四公布。这就像考试前夕,大家都已知道题型,重点转到老师的评语。",
+   "en": "The 10-year yield rose to 5.026%, the 2-year to 4.832% and the 30-year to 5.391%. CME FedWatch shows about a 95% chance of a 25-basis-point hike, with the decision due Wednesday at 2 p.m. ET. BMO called the 10-year auction strong. Deutsche Bank expects a hike this week and a dot plot signalling further tightening, and November CPI is due Thursday. It is like the night before an exam: the question is known, and the focus shifts to the teacher's comments."
+  },
+  "dda": {
+   "zh": "利率环境变化时,定期定额(DDA)的纪律尤其重要:按计划持续投入,而不是等待利率尘埃落定。可定期检视基金组合是否仍符合目标。",
+   "en": "When rates are shifting, the discipline of DDA matters: keep investing to plan rather than wait for rate uncertainty to clear, and review periodically whether the portfolio still fits your goals."
+  },
+  "prs": {
+   "zh": "较高的利率环境有时会影响不同资产的表现,但退休储蓄的时间跨度很长。持续供款并善用PRS每年最高RM3,000的税务减免,仍是重点。",
+   "en": "Higher-rate environments can affect assets differently, but retirement saving has a long horizon. Steady contributions and the PRS tax relief of up to RM3,000 a year remain the focus."
+  },
+  "lump": {
+   "zh": "联储决议前后波动可能加大。单笔资金可以考虑分阶段投入以分散时间风险,并确认投资期限、目标与风险承受度相符。",
+   "en": "Volatility may rise around the Fed decision. A lump sum may be phased in to spread timing risk, with the time horizon, goals and risk tolerance checked first."
+  },
+  "bond": {
+   "zh": "美债收益率上升可能牵动全球债市,也可能影响国家银行对OPR的考量和令吉走势,进而影响马来西亚债券基金(MGS、企业债与伊斯兰债券)的价格。长期持有者关注票息与存续期是否匹配自己的目标。",
+   "en": "Higher US yields may influence global bond markets and could affect the ringgit and Bank Negara's OPR thinking, which in turn may move Malaysian bond fund prices (MGS, corporate bonds and sukuk). Long-term holders may check whether coupon and duration suit their goals."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+  }
+ },
+ {
+  "id": "2026-12-09-m3",
+  "time": "2026-12-09T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "台股周二小涨0.23%,市场静候黄仁勋国会听证",
+   "en": "Taiex edges up 0.23% as investors await Jensen Huang's congressional testimony"
+  },
+  "analysis": {
+   "zh": "台湾加权指数周二收涨90.53点或0.23%,报38,976.81点,成交值6,077亿新台币,较周一缩量。台积电跌0.47%至NT$2,130,外资净卖超约249.5亿新台币;联发科涨1.34%,广达涨1.72%。分析师认为,英伟达执行长黄仁勋周四在美国众议院情报委员会的闭门听证,对AI服务器芯片出口中国的问题特别关键。",
+   "en": "The Taiex rose 90.53 points, or 0.23%, to 38,976.81 on Tuesday, with turnover of NT$607.71 billion, lower than Monday. TSMC fell 0.47% to NT$2,130 and foreign investors were net sellers of about NT$24.95 billion; MediaTek rose 1.34% and Quanta 1.72%. Analysts see Nvidia CEO Jensen Huang's closed-door House Intelligence hearing on Thursday as particularly important for questions about AI server chip exports to China."
+  },
+  "dda": {
+   "zh": "亚洲芯片股受政策消息影响波动大。通过定期定额(DDA)分批投入基金,有助于平滑单一市场或单一主题的波动。",
+   "en": "Asian chip stocks swing on policy headlines. Investing in funds through DDA may help smooth out the swings of any single market or theme."
+  },
+  "prs": {
+   "zh": "退休投资重视分散,避免过度依赖某个行业或某只公司。可检视PRS基金的地区与行业分布,并别忘了每年最高RM3,000的税务减免。",
+   "en": "Retirement investing values diversification and not leaning on one sector or company. You may check the regional and sector spread of your PRS funds, and keep the up to RM3,000 yearly tax relief in mind."
+  },
+  "lump": {
+   "zh": "台积电占台股总市值逾40%,集中度很高。单笔投资可以考虑分阶段进场,并检查组合对单一市场或芯片主题的集中程度。",
+   "en": "TSMC makes up over 40% of Taiwan's market value, so concentration is high. A lump sum may be phased in, with a check on concentration in any single market or chip theme."
+  },
+  "bond": {
+   "zh": "台股与芯片股消息对马来西亚债券基金(MGS、企业债与伊斯兰债券)直接影响有限。风险情绪波动时,债券一般仍是组合的平衡者,主要还是看利率与令吉。",
+   "en": "Taiwan and chip-stock news has limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk). When risk sentiment swings, bonds generally still act as a balancer; rates and the ringgit matter more."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612080017"
+  }
+ },
+ {
+  "id": "2026-12-09-m4",
+  "time": "2026-12-09T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "油价结束四连跌:荷莫兹海峡油轮遇袭重燃供应忧虑",
+   "en": "Oil ends a four-day slide as Hormuz tanker attacks revive supply worries"
+  },
+  "analysis": {
+   "zh": "周二油价止跌回升,截至美东16:15,2月布伦特原油涨1%至每桶90.79美元,WTI涨0.9%至82.32美元;周一两者各收跌近2%。伊朗革命卫队称数艘油轮在荷莫兹海峡触水雷起火,阿联酋富查伊拉附近也有船只遇袭。不过EIA预计2027年布伦特均价约85美元,IEA预计本季全球供应超过需求。就像天气预报同时有晴有雨,市场两头都要看。",
+   "en": "Oil rose on Tuesday, ending a four-session losing streak: as of 16:15 ET, February Brent was up 1% at $90.79 a barrel and WTI up 0.9% at $82.32, after both had settled nearly 2% lower on Monday. Iran's Revolutionary Guards said several tankers hit naval mines and caught fire in the Strait of Hormuz, and vessels were also targeted near Fujairah in the UAE. Meanwhile the EIA forecasts Brent averaging $85 in 2027 and the IEA expects supply to exceed demand this quarter. Like a forecast with both sun and rain, the market has to weigh both."
+  },
+  "dda": {
+   "zh": "油价波动会影响通胀与企业成本。定期定额(DDA)投资者不必为短期油价下注,持续投入并保持分散更重要。",
+   "en": "Oil swings feed into inflation and company costs. DDA investors need not bet on short-term oil moves; staying consistent and diversified matters more."
+  },
+  "prs": {
+   "zh": "通胀会侵蚀长期购买力,这是退休规划要考虑的因素之一。持续供款并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Inflation can erode purchasing power over time, one factor in retirement planning. Keep contributing steadily and make use of the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "能源价格受地缘消息驱动,波动可能较大。单笔资金可考虑分阶段投入,并检查组合是否过度集中于能源或相关主题。",
+   "en": "Energy prices are driven by geopolitical news and may swing widely. A lump sum may be phased in, with a check on concentration in energy-related themes."
+  },
+  "bond": {
+   "zh": "油价上升可能推高通胀预期,进而影响利率走向,对马来西亚债券基金(MGS、企业债与伊斯兰债券)的价格可能带来压力;油价回落则通常有所缓解。令吉与国家银行的OPR立场也值得留意。",
+   "en": "Higher oil can lift inflation expectations and rate paths, which may weigh on Malaysian bond fund prices (MGS, corporate bonds and sukuk), while lower oil usually eases that. The ringgit and Bank Negara's OPR stance are also worth watching."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://investing.com/news/commodities-news/oil-slips-for-4th-straight-session-as-resilient-gulf-exports-weigh-5072308"
+  }
+ },
+ {
+  "id": "2026-12-09-m5",
+  "time": "2026-12-09T09:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "恒指涨0.97%至22,568点,科技股与芯片股反弹",
+   "en": "Hang Seng gains 0.97% to 22,568 as tech and chip stocks rebound"
+  },
+  "analysis": {
+   "zh": "恒生指数周二收涨216点或0.97%,报22,568点,成交额1,679.8亿港元。恒生科技指数涨1.47%,腾讯涨3.24%,小米涨3.22%,美团涨3.03%,阿里巴巴涨1.66%。芯片股回升,华虹半导体涨2.15%、中芯国际涨0.48%。内地方面,上证指数涨1.08%至3,639点,深证成指涨1.59%至10,768点。",
+   "en": "The Hang Seng Index closed up 216 points, or 0.97%, at 22,568 on Tuesday, with turnover of HK$167.98 billion. The Hang Seng Tech gauge rose 1.47%, with Tencent up 3.24%, Xiaomi 3.22%, Meituan 3.03% and Alibaba 1.66%. Chipmakers rebounded, with Hua Hong Semiconductor up 2.15% and SMIC 0.48%. On the mainland, the Shanghai Composite gained 1.08% to 3,639 and the Shenzhen Component 1.59% to 10,768."
+  },
+  "dda": {
+   "zh": "中国与香港市场波动较大,通过定期定额(DDA)投资区域基金,有助于分散单一市场风险,并避免追涨杀跌。",
+   "en": "China and Hong Kong markets can be volatile; investing in regional funds through DDA may help spread single-market risk and avoid chasing short-term moves."
+  },
+  "prs": {
+   "zh": "退休投资着重长期与分散。若PRS基金含有大中华股票,可留意其占比是否符合自己的风险承受度。",
+   "en": "Retirement investing emphasises the long term and diversification. If a PRS fund holds Greater China equities, you may check the weight against your risk tolerance."
+  },
+  "lump": {
+   "zh": "单日反弹不代表趋势。单笔资金可考虑分阶段投入,并检查对中国与科技主题的集中程度。",
+   "en": "One day's rebound is not a trend. A lump sum may be phased in, with a check on concentration in China and tech themes."
+  },
+  "bond": {
+   "zh": "港股与A股的涨跌对马来西亚债券基金(MGS、企业债与伊斯兰债券)直接影响有限。风险偏好回升时,资金流向可能略有变化,但利率与令吉仍是主要因素。",
+   "en": "Hong Kong and mainland share moves have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk). Flows may shift slightly with risk appetite, but rates and the ringgit remain the main drivers."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/350743/Hang-Seng-Index-climbs-216-points-and-closes-higher"
+  }
+ },
+ {
+  "id": "2026-12-09-m6",
+  "time": "2026-12-09T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "令吉升至4.1400/1440兑美元,弱于预期的美国就业数据提供支撑",
+   "en": "Ringgit firms to 4.1400/1440 against the US dollar on soft US jobs data"
+  },
+  "analysis": {
+   "zh": "周二令吉收高,兑美元报4.1400/1440,前一收盘为4.1605/1645。报道指,弱于预期的美国就业数据,加上评级机构惠誉对马来西亚财政状况的正面评估带来的本地乐观情绪,支撑了令吉。就像一把伞,汇率走强能为进口成本带来一点缓冲。",
+   "en": "The ringgit ended higher on Tuesday at 4.1400/1440 against the US dollar, from 4.1605/1645 at the previous close. The report cited weaker-than-expected US employment data and positive domestic sentiment after Fitch Ratings' favourable assessment of Malaysia's fiscal position. Like an umbrella, a firmer ringgit can cushion import costs a little."
+  },
+  "dda": {
+   "zh": "汇率变动会影响海外基金以令吉计的回报。定期定额(DDA)分批投入,可平滑汇率时点的影响。",
+   "en": "Exchange-rate moves affect the ringgit-denominated returns of overseas funds. Investing through DDA in instalments may smooth out currency timing."
+  },
+  "prs": {
+   "zh": "退休目标以令吉计算,海外资产的比重会受汇率影响。检视PRS基金的资产配置,并善用每年最高RM3,000的税务减免。",
+   "en": "Retirement goals are in ringgit, so the weight of overseas assets is affected by exchange rates. Review your PRS fund's asset mix and use the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "投资海外资产的单笔资金,可考虑分阶段投入以分散汇率与入市时间风险,并确认符合自己的目标与风险承受度。",
+   "en": "For a lump sum going into overseas assets, phasing in may spread currency and entry-timing risk, with goals and risk tolerance checked first."
+  },
+  "bond": {
+   "zh": "令吉走强通常有利于外资对马来西亚债券的兴趣,对MGS、企业债与伊斯兰债券基金可能带来支撑,但联储政策与美债收益率仍是关键变数。",
+   "en": "A firmer ringgit generally supports foreign interest in Malaysian bonds and may help MGS, corporate bond and sukuk funds, though Fed policy and US yields remain key variables."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://thestar.com.my/business/business-news/2026/12/08/ringgit-ends-higher-against-us-other-major-currencies"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-08-m0",
   "kind": "summary",
   "time": "2026-12-08T09:00:00+08:00",
