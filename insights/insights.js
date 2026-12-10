@@ -2,6 +2,269 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-12-10-m0",
+  "kind": "summary",
+  "time": "2026-12-10T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美联储加息25个基点并暗示2027年再加息,美股几乎收平",
+   "en": "Fed hikes 25 basis points and signals more in 2027; Wall Street ends almost flat"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,258.07",
+    "change": "+0.01%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "24,063.38",
+    "change": "+0.16%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "布伦特原油",
+     "en": "Brent crude"
+    },
+    "value": "$89.70",
+    "change": "-1.16%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,538.79",
+    "change": "-0.55%",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "联储周三一致同意加息25个基点至4%-4.25%,点阵图显示2027年至少再加息两次;股市先跌后回升,收盘几乎持平。",
+    "en": "The Fed voted unanimously to raise rates 25 basis points to 4%-4.25% on Wednesday, with its dot plot pointing to at least two more hikes in 2027; stocks dipped then recovered to close almost flat."
+   },
+   {
+    "zh": "博通财报强劲,AI芯片收入同比增长245%至223亿美元,盘后股价约涨4%。",
+    "en": "Broadcom's results were strong, with AI chip revenue up 245% to $22.3 billion and shares about 4% higher after hours."
+   },
+   {
+    "zh": "富时隆综指周三跌0.55%至1,538.79点,令吉微跌至4.1505兑1美元。",
+    "en": "The FBM KLCI fell 0.55% to 1,538.79 on Wednesday and the ringgit eased to 4.1505 against the US dollar."
+   }
+  ],
+  "takeaway": {
+   "zh": "联储决议已落地,市场的不确定性反而小了一些。信托基金顾问提醒:利率走势会影响各类资产,但长期目标和风险承受度才是调整组合的依据,不必被单日行情牵着走。",
+   "en": "With the Fed decision out of the way, one source of uncertainty has eased. Your unit trust consultant would remind you that rates affect many assets, but your long-term goals and risk tolerance, not a single day's move, should guide any review of your portfolio."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-m1",
+  "time": "2026-12-10T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "美联储一致加息25个基点至4%-4.25%,点阵图指2027年至少再加息两次",
+   "en": "Fed votes unanimously for a 25 bp hike to 4%-4.25%; dot plot points to at least two more in 2027"
+  },
+  "analysis": {
+   "zh": "联储周三在年内最后一次会议上加息25个基点至4%-4.25%,这是今年第二次加息,投票一致通过。点阵图显示2027年至少还有两次加息,中位数预测利率为4.6%。主席沃什表示,目前要做的是收紧金融环境,但他不认为通胀情况在恶化。决议公布后三大指数一度下跌超过1%,收盘时标普500收报7,258.07点,几乎持平。就像天气预报提前说了要下雨,雨真的来了,人们反而松了口气。",
+   "en": "At its last meeting of 2026 on Wednesday the Fed raised rates 25 basis points to 4%-4.25%, its second hike this year, in a unanimous vote. The dot plot points to at least two more hikes in 2027, with a median projected rate of 4.6%. Chair Kevin Warsh said the Fed needs to tighten financial conditions but does not believe inflation is deteriorating. Major indexes briefly fell more than 1% after the decision, then recovered, and the S&P 500 closed at 7,258.07, almost flat. It is like a rain forecast that finally arrives: once it does, people often relax a little."
+  },
+  "dda": {
+   "zh": "利率偏高的环境里市场可能更波动,而定期定额(DDA)按月投入,让你在高低不同的价位都有参与,有助于分散入市时机的风险,也不必预测联储下一步。",
+   "en": "Markets may be choppier when rates are elevated. DDA invests monthly, so you take part at both higher and lower prices, which can help spread timing risk without having to predict the Fed's next move."
+  },
+  "prs": {
+   "zh": "退休规划着眼十几二十年以上,一两次利率调整不是重点。保持稳定供款更关键,PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "Retirement planning looks decades ahead, so one or two rate moves are rarely the main point. Steady contributions matter more, and the PRS tax relief of up to RM3,000 a year is worth using."
+  },
+  "lump": {
+   "zh": "联储释放可能继续加息的信号时,单笔资金可以考虑分阶段投入,以分散入市时间风险,同时检查组合是否过度集中,并对照自己的目标与风险承受度。",
+   "en": "When the Fed signals possible further hikes, a lump sum may be phased in to spread timing risk, while checking concentration and whether the mix fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国利率走高可能影响马来西亚国债(MGS)、企业债与伊斯兰债券的收益率走向,也会通过美元与令吉影响外资流向。国家银行的OPR决定仍取决于本地通胀与增长。债券通常仍是组合的平衡者。",
+   "en": "Higher US rates may influence Malaysian MGS, corporate bond and sukuk yields and, through the dollar and ringgit, foreign flows. Bank Negara's OPR still depends on local inflation and growth. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+  }
+ },
+ {
+  "id": "2026-12-10-m2",
+  "time": "2026-12-10T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "博通财报超预期:AI芯片收入增长245%,盘后股价约涨4%",
+   "en": "Broadcom beats estimates: AI chip revenue up 245%, shares about 4% higher after hours"
+  },
+  "analysis": {
+   "zh": "博通周三公布财报:营收354.4亿美元,同比增长97%,高于预期的348.8亿美元;调整后每股盈利3.91美元,高于预期的3.81美元。AI芯片收入达223亿美元,同比增长245%。公司预计下一季营收约387亿美元,并把2027财年AI收入目标由1,150亿美元上调至1,250亿美元。盘后股价约涨4%。AI需求像一条仍在加粗的水管,但市场也在留意这股资金会流多久。",
+   "en": "Broadcom reported on Wednesday revenue of $35.44 billion, up 97% and above the $34.88 billion consensus, with adjusted EPS of $3.91 versus $3.81 expected. AI chip revenue hit $22.3 billion, up 245%. It guided next-quarter revenue to about $38.7 billion and raised its fiscal 2027 AI revenue target to $125 billion from $115 billion. Shares rose about 4% after hours. AI demand is like a pipe that keeps getting wider, though investors are also watching how long the flow lasts."
+  },
+  "dda": {
+   "zh": "单一公司的亮眼财报可能带动热门主题,但主题轮动很快。定期定额(DDA)按月投入,不必押注哪家公司或板块领先,也有助于分散单一主题的风险。",
+   "en": "One strong earnings report can lift a hot theme, but themes rotate quickly. DDA invests monthly, so you need not bet on one company or sector, which can help spread single-theme risk."
+  },
+  "prs": {
+   "zh": "许多信托基金的科技股占比会随市场上升,长期退休储蓄可以定期检视组合的行业分布,确认与退休年限和风险承受度相符;PRS每年最高RM3,000税务减免也别忘了。",
+   "en": "Many unit trusts' tech weight can grow as markets rise. Long-term retirement savers may review sector spread from time to time to check it fits their time horizon and risk tolerance, and remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "当AI题材热度很高时,单笔资金可以考虑分阶段投入,以分散入市时间风险,并留意组合是否已过度集中于科技与芯片。",
+   "en": "When the AI theme is running hot, a lump sum may be phased in to spread timing risk, while checking whether the portfolio is already concentrated in tech and chips."
+  },
+  "bond": {
+   "zh": "博通的业绩对马来西亚债券基金(MGS、企业债与伊斯兰债券)没有直接影响,更相关的是利率与令吉走势。当股市主题波动较大时,债券通常发挥平衡组合的作用。",
+   "en": "Broadcom's results have no direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk); rates and the ringgit matter more. When equity themes swing, bonds generally play a balancing role."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+  }
+ },
+ {
+  "id": "2026-12-10-m3",
+  "time": "2026-12-10T09:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "台股加权指数周三跌0.88%至38,633点",
+   "en": "Taiex closes down 0.88% at 38,633 on Wednesday"
+  },
+  "analysis": {
+   "zh": "台湾加权指数周三收盘下跌343.52点,或0.88%,报38,633.29点,成交额为5,395亿元新台币(约163.7亿美元)。前一交易日台股在成交量减少的情况下小涨,投资者正等待英伟达CEO黄仁勋在美国国会的证词。台股以芯片和电子制造为主,指数起落往往反映全球科技情绪,就像一面科技业的晴雨表。",
+   "en": "The Taiex closed down 343.52 points, or 0.88%, at 38,633.29 on Wednesday, with turnover of NT$539.53 billion (about US$16.37 billion). The previous session had edged up on reduced turnover as investors awaited Nvidia CEO Jensen Huang's US congressional testimony. Taiwan's market is heavy in chips and electronics, so it often works as a barometer of global tech sentiment."
+  },
+  "dda": {
+   "zh": "单日的科技股涨跌很常见,定期定额(DDA)按月投入的好处,正是不需要在波动日里做选择,让时间帮忙平摊成本。",
+   "en": "Daily swings in tech are common. DDA's benefit is that you need not make decisions on volatile days, and time helps average out your cost."
+  },
+  "prs": {
+   "zh": "退休投资以长期为主,亚洲科技基金的短期起伏不应左右退休计划。可以确认自己的PRS基金选择是否符合年龄与风险承受度。",
+   "en": "Retirement investing is long term, so short-term moves in Asian tech funds should not drive the plan. You may check that your PRS fund choice fits your age and risk tolerance."
+  },
+  "lump": {
+   "zh": "如果考虑把单笔资金投向亚洲科技,可以分阶段进场以分散时间风险,并先看看组合中科技与单一地区的占比是否已偏高。",
+   "en": "If considering Asian tech with a lump sum, phasing in may spread timing risk, and it helps to first check whether tech or a single region already weighs heavily in the portfolio."
+  },
+  "bond": {
+   "zh": "台股走势对马来西亚债券基金的直接影响有限。若股市波动加大,债券的收息与相对稳定特性,通常有助于平衡整体组合。",
+   "en": "Taiwan stocks have limited direct effect on Malaysian bond funds. If equities get choppier, bonds' income and relative stability generally help balance the overall portfolio."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612090008"
+  }
+ },
+ {
+  "id": "2026-12-10-m4",
+  "time": "2026-12-10T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指跌0.55%至1,538.79点,投资者预期美国加息",
+   "en": "FBM KLCI slips 0.55% to 1,538.79 as investors brace for a US rate hike"
+  },
+  "analysis": {
+   "zh": "大马股市周三收低,富时隆综指跌8.51点或0.55%,报1,538.79点,盘中区间为1,531.04至1,545.02点。跌股663只、涨股319只,成交额22.9亿令吉。报道指出,投资者对美国加息的预期以及对AI的担忧拖累情绪,令吉也微跌0.11%至4.1505兑1美元。前一天外资净卖出2,200万令吉。就像大家在风雨来临前先收好晾晒的衣服。",
+   "en": "Bursa Malaysia ended lower on Wednesday, with the FBM KLCI down 8.51 points, or 0.55%, at 1,538.79, within an intraday range of 1,531.04 to 1,545.02. Losers outnumbered gainers 663 to 319 and turnover was RM2.29 billion. The report cited expectations of a US rate hike and lingering AI-related concerns, and the ringgit eased 0.11% to 4.1505 against the US dollar. Foreign investors were net sellers of RM22 million the day before. It is like bringing in the laundry before the rain arrives."
+  },
+  "dda": {
+   "zh": "本地股市在外围消息前后波动是常态,按月定期定额(DDA)投资可以不被单日行情左右,长期累积单位数。",
+   "en": "Local markets often wobble around external news. Monthly DDA investing lets you avoid reacting to one day's move and keep building units over time."
+  },
+  "prs": {
+   "zh": "令吉走弱和股市下跌并不改变退休规划的长期方向。持续供款、善用PRS每年最高RM3,000的税务减免,通常比猜测短期走势更重要。",
+   "en": "A softer ringgit and lower stocks do not change the long-term direction of retirement planning. Steady contributions and using the PRS tax relief of up to RM3,000 a year usually matter more than guessing short-term moves."
+  },
+  "lump": {
+   "zh": "市场情绪偏弱时,单笔资金可以考虑分阶段投入以分散入市时间风险,同时检查本地与海外资产是否配置均衡,并对照自己的目标与风险承受度。",
+   "en": "When sentiment is soft, a lump sum may be phased in to spread timing risk, while checking the balance between local and overseas assets against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国利率上升和令吉走弱可能影响外资对马来西亚国债(MGS)与伊斯兰债券的兴趣,进而影响收益率;国家银行的OPR决定仍取决于本地通胀与增长。债券通常仍是组合的平衡者。",
+   "en": "Higher US rates and a softer ringgit may affect foreign interest in Malaysian MGS and sukuk and, in turn, yields; Bank Negara's OPR still depends on local inflation and growth. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+  }
+ },
+ {
+  "id": "2026-12-10-m5",
+  "time": "2026-12-10T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "霍尔木兹海峡袭击支撑油价,布伦特收于89.70美元",
+   "en": "Hormuz shipping attacks keep a floor under oil as Brent settles at $89.70"
+  },
+  "analysis": {
+   "zh": "据CNBC 12月9日报道,布伦特原油收跌1.05美元或1.16%,报每桶89.70美元,为两个多星期以来最低收盘价;西德州中质原油收于82.01美元,跌0.34%。美国原油库存增加240万桶至4.246亿桶,高于预期的130万桶。不过霍尔木兹海峡的商船遭袭击,为油价提供支撑。库存增加像压低油价的重物,地缘风险则像托住油价的手。",
+   "en": "CNBC reported on December 9 that Brent fell $1.05, or 1.16%, to $89.70 a barrel, its lowest close in more than two weeks, while WTI settled at $82.01, down 0.34%. US crude stocks rose 2.4 million barrels to 424.6 million, above the 1.3 million expected. Attacks on commercial shipping in the Strait of Hormuz kept a floor under prices. Rising inventories are a weight on prices, while geopolitical risk is a hand holding them up."
+  },
+  "dda": {
+   "zh": "油价受地缘消息影响容易大起大落,定期定额(DDA)让你不必在消息面上择时,长期持续投入通常更从容。",
+   "en": "Oil can swing sharply on geopolitical headlines. DDA means you need not time the news, and investing steadily over the long term is usually calmer."
+  },
+  "prs": {
+   "zh": "油价影响通胀,通胀影响退休金的购买力。退休规划可以把通胀因素考虑进去,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Oil feeds into inflation, and inflation affects the buying power of retirement savings. Retirement plans may build in inflation, and the PRS tax relief of up to RM3,000 a year is worth using."
+  },
+  "lump": {
+   "zh": "能源价格波动较大时,单笔资金可以考虑分阶段投入以分散时间风险,并检查组合是否过度集中在能源或某个主题上。",
+   "en": "When energy prices are volatile, a lump sum may be phased in to spread timing risk, while checking concentration in energy or any single theme."
+  },
+  "bond": {
+   "zh": "油价会影响通胀预期,进而影响利率走向和债券收益率;马来西亚作为产油国之一,油价也与国家收入和令吉有关联。若利率不确定,债券通常仍有平衡组合的作用。",
+   "en": "Oil shapes inflation expectations and so the path of rates and bond yields; as an oil producer, Malaysia also sees oil prices linked to government revenue and the ringgit. When rates are uncertain, bonds generally still help balance a portfolio."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-09-m0",
   "kind": "summary",
   "time": "2026-12-09T09:00:00+08:00",
