@@ -264,6 +264,187 @@ window.INSIGHTS = [].concat(
  }
 ],
 [
+  {
+    "id": "2026-12-10-a1",
+    "time": "2026-12-10T17:00:00+08:00",
+    "tags": [
+      "my",
+      "fed"
+    ],
+    "title": {
+      "zh": "联储局加息后马股延续跌势:富时隆综指早盘报1,534.62点",
+      "en": "Bursa extends its slide after the Fed hike: FBM KLCI at 1,534.62 in early trade"
+    },
+    "analysis": {
+      "zh": "周四早盘(上午9:25)富时隆综指下跌4.17点至1,534.62点,延续周三的跌势。联储局周三一致通过加息25个基点至4%-4.25%,并暗示2027年至少再加息半个百分点。Apex Securities表示,外围不确定性和疲弱的市场情绪下,指数短期内预计维持谨慎。银行股有所反弹(如Hong Leong Bank涨12仙),种植股则走低(如KLK跌30仙)。",
+      "en": "The FBM KLCI fell 4.17 points to 1,534.62 in early trade on Thursday (9:25am MYT), extending Wednesday's decline. The Fed unanimously raised rates by 25 basis points to 4%-4.25% on Wednesday and signalled at least another half-point of hikes in 2027. Apex Securities said it expects the index to stay cautious in the near term amid external uncertainty and weak sentiment. Banks rebounded (Hong Leong Bank up 12 sen) while plantations slipped (KLK down 30 sen)."
+    },
+    "dda": {
+      "zh": "市场连续几天下跌时,最容易让人想停下定期投资。但定期定额(DDA)的意义,正是不去猜哪天是低点,而是长期持续地买入;价格低的时候,同样金额一般可以买到较多单位。可以和您的信托基金顾问一起检查投资期限是否仍然匹配。",
+      "en": "After several down days it is tempting to pause regular investing. The point of DDA is not to guess the low but to keep investing steadily; when prices are lower, the same amount generally buys more units. It can help to review with your unit trust consultant whether your time horizon still matches your plan."
+    },
+    "prs": {
+      "zh": "退休规划的时间跨度往往是十几二十年,短期的指数波动通常不是主要考量。PRS每年最高RM3,000的税务减免,可作为持续供款的参考之一,但还是应以个人退休目标和风险承受度为主。",
+      "en": "Retirement horizons often span 10-20 years, so short-term index swings are usually not the main consideration. The PRS tax relief of up to RM3,000 a year can be one reason to keep contributing, but personal retirement goals and risk tolerance should lead."
+    },
+    "lump": {
+      "zh": "若手上有一笔资金想投入,市场波动期可以考虑分批进场以分散时间风险,同时检查是否过度集中于单一行业或市场,并确认投资目标与风险承受度相符。这里只是原则说明,并非买卖建议。",
+      "en": "If you have a lump sum to invest, phasing in during volatile periods may help spread timing risk. Also check for concentration in a single sector or market, and make sure the goal matches your risk tolerance. These are principles only, not a buy or sell call."
+    },
+    "bond": {
+      "zh": "联储局加息、美元利率偏高,可能影响马来西亚政府债券(MGS)与企业债券/伊斯兰债券的收益率走向,也会影响外资流向;国家银行的OPR政策则取决于本地通胀与增长。债券基金在股市波动时通常扮演组合平衡的角色。",
+      "en": "Higher US rates can influence Malaysian government bond (MGS), corporate bond and sukuk yields and foreign flows, while Bank Negara's OPR decisions depend on local inflation and growth. Bond funds generally act as a portfolio balancer when equities are volatile."
+    },
+    "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/10/bursa-malaysia-extends-slide-following-fed039s-hawkish-projections"
+    }
+  },
+  {
+    "id": "2026-12-10-a2",
+    "time": "2026-12-10T17:00:00+08:00",
+    "tags": [
+      "my",
+      "fed"
+    ],
+    "title": {
+      "zh": "令吉早盘走强至4.1255:美国国债收益率与美元指数回落",
+      "en": "Ringgit opens stronger at 4.1255 as US Treasury yields and the dollar index ease"
+    },
+    "analysis": {
+      "zh": "周四上午8点,令吉兑美元开盘升至4.1255/1350,周三收盘为4.1310/1350。Bank Muamalat首席经济学家Mohd Afzanizam Abdul Rashid指出,联储局一致加息25个基点至4.00-4.25%符合市场预期,美国国债收益率和美元指数下滑,市场转而关注联储局的长期政策走向。他预计联储局2027年再加息50个基点,2028年才开始降息,并认为令吉当天可能进一步升值。",
+      "en": "At 8am on Thursday the ringgit opened at 4.1255/1350 against the US dollar, from 4.1310/1350 at Wednesday's close. Bank Muamalat chief economist Mohd Afzanizam Abdul Rashid said the Fed's unanimous 25 bp hike to 4.00-4.25% was in line with expectations, that US Treasury yields and the dollar index fell as markets looked to the longer-term outlook, and that he expects another 50 bp of hikes in 2027 with cuts starting in 2028. He said the ringgit could appreciate further on the day."
+    },
+    "dda": {
+      "zh": "令吉走强对以美元计价的海外基金,换算成令吉后的回报会有影响,但汇率短期波动很难预测。定期投资的好处之一,是不必判断汇率的最佳时机。",
+      "en": "A stronger ringgit can affect the ringgit-converted returns of funds that hold US-dollar assets, but short-term currency moves are hard to predict. One benefit of regular investing is that you don't need to time the currency."
+    },
+    "prs": {
+      "zh": "退休基金的长期目标是以令吉计算的生活开销,因此分散于不同市场与货币的投资,通常有助于降低单一因素的影响。PRS每年最高RM3,000税务减免仍是可考虑的因素之一。",
+      "en": "Retirement spending is in ringgit, so spreading investments across markets and currencies may help reduce reliance on any single factor. The PRS tax relief of up to RM3,000 a year remains one consideration."
+    },
+    "lump": {
+      "zh": "若考虑单笔投资海外资产,汇率是需要留意的因素之一。分批投入可以分散入场时点与汇率时点的风险,但并不能消除风险。",
+      "en": "If a lump sum is going into overseas assets, the exchange rate is one factor to watch. Phasing in can spread entry-timing and currency-timing risk, but it does not remove risk."
+    },
+    "bond": {
+      "zh": "美国国债收益率回落与令吉走强,一般有利于外资对马来西亚债券的兴趣;不过国家银行的OPR走向仍取决于本地通胀与增长。债券基金的表现也受信用质量和存续期影响。",
+      "en": "Lower US Treasury yields and a firmer ringgit may generally support foreign interest in Malaysian bonds, though Bank Negara's OPR path still depends on local inflation and growth. Bond fund performance also depends on credit quality and duration."
+    },
+    "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/10/ringgit-opens-higher-vs-us-on-longer-term-fed-policy-outlook"
+    }
+  },
+  {
+    "id": "2026-12-10-a3",
+    "time": "2026-12-10T17:00:00+08:00",
+    "tags": [
+      "commodities",
+      "fed"
+    ],
+    "title": {
+      "zh": "联储局加息后现货黄金回落约1.9%至每盎司3,763美元",
+      "en": "Spot gold slips about 1.9% to $3,763 an ounce after the Fed hike"
+    },
+    "analysis": {
+      "zh": "周四GMT 01:55,现货黄金下跌约1.9%至每盎司3,763.08美元,前一天曾触及11月18日以来的高位。美国黄金期货跌0.4%至3,786美元,白银跌4.3%至45.01美元。联储局周三加息25个基点并暗示明年继续加息,美国CPI数据将于当天公布。Tastylive的Ilya Spivak表示:“现在的大问题是CPI数据会显示什么。”他也认为股市的抛售可能尚未结束。",
+      "en": "At 0155 GMT on Thursday spot gold fell about 1.9% to $3,763.08 an ounce, after touching its highest since November 18 the day before. US gold futures slipped 0.4% to $3,786 and silver dropped 4.3% to $45.01. The Fed raised rates 25 bp on Wednesday and signalled more hikes next year, with US CPI due later the same day. Tastylive's Ilya Spivak said: \"The big question now is what the CPI data is going to show,\" and that he thinks the stock selloff is not over."
+    },
+    "dda": {
+      "zh": "黄金短期波动大,提醒我们不同资产的走势并不同步。定期定额投资于多元化的信托基金,可以让时间帮忙平滑波动。",
+      "en": "Gold's sharp short-term swings remind us that asset classes don't always move together. Regular investing in diversified unit trusts lets time help smooth out volatility."
+    },
+    "prs": {
+      "zh": "退休投资重视长期稳健,不宜因为单日的商品价格波动而频繁调整。可以定期与信托基金顾问检视退休目标,PRS每年最高RM3,000税务减免也可一并了解。",
+      "en": "Retirement investing favours long-term steadiness rather than reacting to one day's commodity move. Review your goals regularly with your unit trust consultant; the PRS tax relief of up to RM3,000 a year is also worth understanding."
+    },
+    "lump": {
+      "zh": "若考虑把一笔资金投入黄金或相关资产,可留意是否会造成过度集中,并考虑分批投入以分散时间风险。这只是原则说明,并非买卖建议。",
+      "en": "If considering a lump sum in gold or related assets, check whether it creates concentration and consider phasing in to spread timing risk. These are principles only, not a buy or sell call."
+    },
+    "bond": {
+      "zh": "利率上升的环境下,债券收益率通常也会抬高,可能影响债券基金的短期净值,但也意味着新买入债券的票息较高。马来西亚债券基金还受OPR、通胀、令吉与外资流向影响。",
+      "en": "When rates rise, bond yields generally rise too, which may affect bond fund NAVs in the short run while new purchases carry higher coupons. Malaysian bond funds are also influenced by the OPR, inflation, the ringgit and foreign flows."
+    },
+    "source": {
+      "name": "CNBC",
+      "url": "https://cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html"
+    }
+  },
+  {
+    "id": "2026-12-10-a4",
+    "time": "2026-12-10T17:00:00+08:00",
+    "tags": [
+      "tech",
+      "cn"
+    ],
+    "title": {
+      "zh": "亚洲股市周四走高:韩国综指涨2.7%,SK海力士涨3.2%、三星涨2.5%",
+      "en": "Asian stocks rise as tech rebounds: KOSPI up 2.7%, SK Hynix up 3.2%, Samsung up 2.5%"
+    },
+    "analysis": {
+      "zh": "据Investing.com报道,联储局加息25个基点至4.00%-4.25%、并暗示2027年至少再加息半个百分点后,亚洲股市周四走高:日经225涨0.8%,韩国综指涨2.7%,台湾加权指数涨1%,上证综指涨0.5%。美光周三上涨11%,博通财报后也走高,带动SK海力士(+3.2%)与三星电子(+2.5%)上扬。报道同时提到市场对AI基础设施融资的担忧仍在。",
+      "en": "Investing.com reported Asian stocks rose on Thursday after the Fed lifted rates 25 bp to 4.00%-4.25% and projected at least another half-point of hikes in 2027: Nikkei 225 +0.8%, KOSPI +2.7%, Taiwan's benchmark +1%, Shanghai Composite +0.5%. Micron's 11% jump on Wednesday and Broadcom's results lifted SK Hynix (+3.2%) and Samsung Electronics (+2.5%). The report also noted that concerns over AI infrastructure financing persist."
+    },
+    "dda": {
+      "zh": "科技与半导体股涨跌幅度可能较大,通过多元化的信托基金定期投资,可以避免把资金过度押在单一主题。",
+      "en": "Tech and chip shares can swing widely; investing regularly through diversified unit trusts can help avoid putting too much into a single theme."
+    },
+    "prs": {
+      "zh": "退休账户通常以十年计,单日的科技股反弹不应主导决策。PRS每年最高RM3,000税务减免可作为持续供款的参考之一。",
+      "en": "Retirement accounts run on decade-long horizons, so one day's tech rebound should not drive decisions. The PRS tax relief of up to RM3,000 a year can be one reason to keep contributing."
+    },
+    "lump": {
+      "zh": "科技股近期涨幅较大时,单笔投入需要留意行业集中度。分批投入可分散时间风险,并应确认与自己的投资目标和风险承受度相符。",
+      "en": "After strong tech rallies, a lump sum should consider sector concentration. Phasing in may spread timing risk, and the choice should match your goals and risk tolerance."
+    },
+    "bond": {
+      "zh": "股市反弹对马来西亚债券基金的直接影响较小,但美国利率走向会通过收益率与令吉间接影响本地债券。债券基金在组合中仍起到平衡股票波动的作用。",
+      "en": "An equity rebound has little direct effect on Malaysian bond funds, though US rate expectations influence local bonds indirectly via yields and the ringgit. Bond funds still help balance equity volatility."
+    },
+    "source": {
+      "name": "Investing.com",
+      "url": "https://investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099"
+    }
+  },
+  {
+    "id": "2026-12-10-a5",
+    "time": "2026-12-10T17:00:00+08:00",
+    "tags": [
+      "cn"
+    ],
+    "title": {
+      "zh": "恒指周四午市微跌0.3%至22,436点,上证综指涨1.05%",
+      "en": "Hang Seng dips 0.3% to 22,436 at midday Thursday while Shanghai Composite gains 1.05%"
+    },
+    "analysis": {
+      "zh": "据《英文虎报》周四午市报道,恒生指数下跌6.5点或0.3%,报22,436点;恒生科技指数微升0.13%至3,562点,半日成交额908.6亿港元。内地市场表现较强,上证综指涨1.05%至3,673点,深证成指涨2.34%至10,917点。",
+      "en": "The Standard's Thursday midday report said the Hang Seng Index fell 6.5 points, or 0.3%, to 22,436, while the Hang Seng Tech Index rose 0.13% to 3,562 on half-day turnover of HK$90.86 billion. Mainland markets were stronger, with the Shanghai Composite up 1.05% to 3,673 and the Shenzhen Component up 2.34% to 10,917."
+    },
+    "dda": {
+      "zh": "港股与内地股市近期表现分化,提醒我们单一市场的走势不一定代表全球。通过多元化信托基金定期投资,可以分散地区风险。",
+      "en": "Hong Kong and mainland markets diverged here, a reminder that one market doesn't represent the world. Regular investing in diversified unit trusts may help spread regional risk."
+    },
+    "prs": {
+      "zh": "退休投资宜着眼长期,中国相关资产可作为多元配置的一部分来了解,但应与自己的风险承受度相符。PRS每年最高RM3,000税务减免可一并了解。",
+      "en": "Retirement investing is long term; China-related assets can be understood as one part of diversification, provided they match your risk tolerance. The PRS tax relief of up to RM3,000 a year is also worth knowing."
+    },
+    "lump": {
+      "zh": "单笔投资中国或香港市场时,留意地区集中度,并可考虑分批投入以分散时间风险。这只是原则说明,并非买卖建议。",
+      "en": "For a lump sum in China or Hong Kong markets, watch regional concentration and consider phasing in to spread timing risk. These are principles only, not a buy or sell call."
+    },
+    "bond": {
+      "zh": "港股与内地股市的小幅波动对马来西亚债券基金影响有限,债券基金更多受OPR、通胀、令吉及外资流向影响。",
+      "en": "Modest moves in Hong Kong and mainland stocks have limited direct effect on Malaysian bond funds, which are driven more by the OPR, inflation, the ringgit and foreign flows."
+    },
+    "source": {
+      "name": "The Standard",
+      "url": "https://www.thestandard.com.hk/finance/article/350963/Hang-Seng-Index-falls-at-noon-on-Thursday"
+    }
+  }
+],
+[
  {
   "id": "2026-12-09-m0",
   "kind": "summary",
