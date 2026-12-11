@@ -2,6 +2,343 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-12-11-m0",
+  "kind": "summary",
+  "time": "2026-12-11T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股周四重挫:道指跌3.1%,通胀数据与AI融资忧虑叠加联储加息阴影",
+   "en": "Wall Street slumps on Thursday: Dow down 3.1% as inflation data and AI funding worries meet Fed hike fears"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,046.57",
+    "change": "-2.91%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "23,334.34",
+    "change": "-3.03%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "现货黄金",
+     "en": "Spot gold"
+    },
+    "value": "$3,709.57",
+    "change": "-3.3%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "恒生指数",
+     "en": "Hang Seng"
+    },
+    "value": "22,424",
+    "change": "-0.08%",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "道指收跌1,586.58点至49,148.59点,为一个多月来最差单日;英伟达跌约5%,Nscale暂停西弗吉尼亚数据中心工程拖累AI股。",
+    "en": "The Dow fell 1,586.58 points to 49,148.59, its worst day in over a month; Nvidia dropped about 5% and Nscale pausing a West Virginia data center weighed on AI stocks."
+   },
+   {
+    "zh": "美国11月CPI月率-0.1%,但年率仍为3.7%;现货黄金一度大跌近4%,因市场预期联储2027年还会加息。",
+    "en": "US November CPI fell 0.1% on the month but stayed at 3.7% a year; spot gold dropped as much as nearly 4% as markets price more Fed hikes in 2027."
+   },
+   {
+    "zh": "台积电11月营收5,619.07亿新台币,年增63.5%,创同月新高。",
+    "en": "TSMC's November revenue was NT$561.907 billion, up 63.5% year on year, a record for the month."
+   }
+  ],
+  "takeaway": {
+   "zh": "市场一天大跌,最容易让人心慌。信托基金顾问提醒:单日行情不等于长期趋势,先回头看自己的目标、年期和风险承受度,再决定是否需要检视组合。",
+   "en": "A big one-day fall is unsettling. Your unit trust consultant would remind you that one day is not a long-term trend: look back at your goals, time horizon and risk tolerance first, then decide whether a portfolio review is needed."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-1-300-points-182309738.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html"
+   },
+   {
+    "name": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/351006/HK-stock-market-closes-low-on-Thursday"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202612100011"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-m1",
+  "time": "2026-12-11T09:00:00+08:00",
+  "tags": [
+   "us",
+   "fed"
+  ],
+  "title": {
+   "zh": "道指暴跌1,586点:联储加息阴影加上AI忧虑,三大指数跌约3%",
+   "en": "Dow plunges 1,586 points as Fed hike fears and AI worries drag the major indexes down about 3%"
+  },
+  "analysis": {
+   "zh": "周四美股大幅下挫:道指跌3.13%至49,148.59点,标普500跌2.91%至7,046.57点,纳斯达克跌3.03%至23,334.34点。联储周三加息25个基点并暗示2027年可能再加两次,借贷成本上升对依赖融资的AI公司特别敏感。富兰克林邓普顿的分析师指出,盈利增速放缓不代表市场一定下跌;Sevens Report的Tom Essaye则建议检视组合风险。就像连续几天的大雨过后又来一场暴雨,先稳住脚步比急着换路更重要。",
+   "en": "US stocks fell sharply on Thursday: the Dow lost 3.13% to 49,148.59, the S&P 500 fell 2.91% to 7,046.57 and the Nasdaq dropped 3.03% to 23,334.34. The Fed raised rates 25 basis points on Wednesday and hinted at two more hikes next year, and higher borrowing costs are especially painful for AI firms that rely on financing. Franklin Templeton's Taylor Topousis noted that slower earnings growth does not mean markets must fall, while Tom Essaye of the Sevens Report suggested reviewing portfolio risk. It is like a second storm after days of rain: steady footing matters more than rushing to change routes."
+  },
+  "dda": {
+   "zh": "市场急跌时,定期定额(DDA)的好处是每月照常投入,低价位时也能买到更多单位,有助于分散入市时机的风险,不必猜哪一天是底部。",
+   "en": "When markets drop quickly, DDA keeps investing every month, so lower prices may buy more units and help spread timing risk, without needing to guess the bottom."
+  },
+  "prs": {
+   "zh": "退休储蓄的时间跨度很长,一天的跌幅通常不改变长期方向。保持稳定供款比频繁调整更重要,PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "Retirement saving spans many years, and one day's fall generally does not change the long-term direction. Steady contributions matter more than frequent changes, and the PRS tax relief of up to RM3,000 a year is worth using."
+  },
+  "lump": {
+   "zh": "看到大跌想一次投入很自然,但单笔资金可以考虑分阶段投入,以分散入市时间风险,同时检查组合是否过度集中,并对照自己的目标与风险承受度。",
+   "en": "After a sharp fall it is tempting to invest everything at once, yet a lump sum may be phased in to spread timing risk, while checking concentration and whether the mix fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美股急跌时资金可能转向避险资产,这可能对马来西亚国债(MGS)、企业债与伊斯兰债券带来支撑;但美国利率偏高也可能影响令吉与外资流向。债券通常仍是组合的平衡者。",
+   "en": "When US stocks fall, money may move toward safer assets, which could support Malaysian MGS, corporate bonds and sukuk; but high US rates may also affect the ringgit and foreign flows. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-1-300-points-182309738.html"
+  }
+ },
+ {
+  "id": "2026-12-11-m2",
+  "time": "2026-12-11T09:00:00+08:00",
+  "tags": [
+   "us",
+   "fed"
+  ],
+  "title": {
+   "zh": "美国11月CPI月率-0.1%,年率仍高达3.7%,加息预期未减",
+   "en": "US November CPI falls 0.1% on the month but stays at 3.7% a year, leaving hike expectations intact"
+  },
+  "analysis": {
+   "zh": "美国劳工统计局公布,11月消费者物价指数月率下降0.1%,是6月以来首次出现负增长,10月为上升0.4%。年率为3.7%,与9月持平。汽油价格下跌近9%是主因,食品价格则上升0.6%,汽车保险、电话服务与电费也在上涨;经济学家说,数据中心需求正推高电价和芯片价格。通胀像一杯慢慢降温的热茶,表面不烫了,但离合适的温度还有一段距离。",
+   "en": "The Bureau of Labor Statistics said November consumer prices fell 0.1% from October, the first negative monthly reading since June, after a 0.4% rise in October. The annual rate was 3.7%, unchanged from September. A near-9% drop in gasoline was the main driver, while groceries rose 0.6% and motor vehicle insurance, telephone services and electricity also climbed; economists said data center demand is lifting power and chip prices. Inflation is like a cup of tea cooling slowly: no longer scalding, but not yet at a comfortable temperature."
+  },
+  "dda": {
+   "zh": "通胀仍偏高时,购买力的压力不会消失。定期定额(DDA)长期持有的目标之一,是让资产有机会跑赢通胀,而不必每个月去判断数据好坏。",
+   "en": "When inflation stays elevated, pressure on purchasing power does not disappear. One aim of long-term DDA investing is to give assets a chance to keep pace with inflation, without judging each month's data."
+  },
+  "prs": {
+   "zh": "通胀会侵蚀退休金的实际价值,所以规划退休目标时要把物价上涨算进去。PRS每年最高RM3,000的税务减免,可以帮助提高每年的储蓄动力。",
+   "en": "Inflation erodes the real value of retirement savings, so retirement targets should allow for rising prices. The PRS tax relief of up to RM3,000 a year can help motivate steady yearly saving."
+  },
+  "lump": {
+   "zh": "数据显示通胀降温但仍高,市场对利率的看法可能反复,单笔资金可以考虑分阶段投入,以分散入市时间风险,并核对组合与自己年期是否匹配。",
+   "en": "Cooling but still-high inflation means rate expectations may swing, so a lump sum may be phased in to spread timing risk, while checking that the portfolio matches your time horizon."
+  },
+  "bond": {
+   "zh": "美国通胀与利率路径会影响全球债券收益率,也可能通过美元影响令吉。国家银行的OPR仍取决于本地通胀与增长,债券基金的息收与价格可能同时受到影响。",
+   "en": "The US inflation and rate path can influence global bond yields and, via the dollar, the ringgit. Bank Negara's OPR still depends on local inflation and growth, so both income and prices of bond funds may be affected."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+  }
+ },
+ {
+  "id": "2026-12-11-m3",
+  "time": "2026-12-11T09:00:00+08:00",
+  "tags": [
+   "commodities",
+   "fed"
+  ],
+  "title": {
+   "zh": "现货黄金单日大跌:联储加息展望与强势美元压低金价",
+   "en": "Spot gold tumbles in a day as the Fed outlook and a firm dollar weigh"
+  },
+  "analysis": {
+   "zh": "周四现货金价在下午2时17分(美东时间)下跌3.3%至每盎司3,709.57美元,有望成为10月30日以来最大单日跌幅;周三金价曾触及3,853.67美元,为11月18日以来高位。美国期金收低1.5%至3,745.80美元。道明证券的Bart Melek表示,通胀压力虽然减弱,但仍远高于2%目标,市场预期还有两次加息;他同时认为,若利率环境缓和,明年底金价可能回升。黄金像一把不生息的伞,利率升高时,人们更愿意把钱放在能生息的地方。",
+   "en": "Spot gold fell 3.3% to $3,709.57 an ounce at 2:17 p.m. ET on Thursday, on track for its biggest daily drop since October 30; on Wednesday it had touched $3,853.67, its highest since November 18. US gold futures settled 1.5% lower at $3,745.80. TD Securities' Bart Melek said inflationary pressure is easing but remains well above the 2% target, with markets pricing two more hikes, and added that gold could recover by the end of next year if the rate environment eases. Gold is like an umbrella that pays no interest: when rates rise, people prefer to keep money where it earns something."
+  },
+  "dda": {
+   "zh": "黄金短线波动大,提醒我们没有任何资产会一直单边上涨。定期定额(DDA)分散投资于不同资产类别,可能有助于缓和单一资产波动的影响。",
+   "en": "Sharp swings in gold remind us that no asset moves in one direction forever. DDA spread across different asset classes may help soften the impact of any single asset's volatility."
+  },
+  "prs": {
+   "zh": "退休组合通常注重分散,黄金等实物资产只是其中一部分。可以定期检视各类资产的比重是否仍符合退休年限,PRS每年最高RM3,000的税务减免也别忘了。",
+   "en": "Retirement portfolios generally rely on diversification, and gold-type assets are only one part. Review from time to time whether asset mix still fits your retirement horizon, and remember the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "金价大起大落时,单笔资金可以考虑分阶段投入,以分散入市时间风险,并避免因一时热度而让组合过度集中在单一资产。",
+   "en": "When gold swings widely, a lump sum may be phased in to spread timing risk, and chasing short-term excitement can leave a portfolio too concentrated in one asset."
+  },
+  "bond": {
+   "zh": "黄金下跌与美元走强、利率预期上升同时出现,这些因素也与马来西亚债券基金相关:美元强可能影响令吉与外资流向。债券通常仍是组合的平衡者。",
+   "en": "Gold's fall came alongside a firmer dollar and higher rate expectations, factors that also touch Malaysian bond funds: a strong dollar may affect the ringgit and foreign flows. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html"
+  }
+ },
+ {
+  "id": "2026-12-11-m4",
+  "time": "2026-12-11T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "Nscale暂停数据中心工程,黄仁勋闭门作证,英伟达跌约5%",
+   "en": "Nscale pauses a data center and Jensen Huang testifies behind closed doors; Nvidia falls about 5%"
+  },
+  "analysis": {
+   "zh": "英伟达支持的Nscale因融资成本暂停西弗吉尼亚州数据中心工程,令Anthropic的450亿美元承诺受到质疑,同业CoreWeave和Nebius周四下跌。同一天,黄仁勋第三次在十天内出席国会,并向众议院情报委员会作闭门秘密作证,议员对结果并不满意。英伟达股价收跌约5%,接近今年低位。当利率升高,烧钱建设AI基础设施的公司最先感受到压力,就像贷款买房的人遇到加息。",
+   "en": "Nvidia-backed Nscale said it is pausing work at a West Virginia data center site because of financing costs, putting Anthropic's $45 billion commitment to the company in question; public rivals CoreWeave and Nebius fell on Thursday. The same day Jensen Huang gave closed-door, classified testimony to the House Intelligence Committee, his third congressional appearance in 10 days, and lawmakers said they were not happy with what they heard. Nvidia shares dropped about 5%, near this year's lows. When rates rise, firms spending heavily to build AI infrastructure feel it first, like homebuyers facing a higher mortgage rate."
+  },
+  "dda": {
+   "zh": "单一主题或公司的消息可能让市场情绪大起大落。定期定额(DDA)按月投入,不必押注某家公司,有助于分散单一主题的风险。",
+   "en": "News about one theme or company can swing sentiment widely. DDA invests monthly, so you need not bet on one company, which can help spread single-theme risk."
+  },
+  "prs": {
+   "zh": "许多信托基金的科技与AI占比会随市场上升。退休储蓄者可以定期检视行业分布是否与年限和风险承受度相符,PRS每年最高RM3,000税务减免也值得善用。",
+   "en": "Many unit trusts' tech and AI weight can grow as markets rise. Retirement savers may review sector spread from time to time against their horizon and risk tolerance, and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "AI题材震荡时,单笔资金可以考虑分阶段投入,以分散入市时间风险,同时检查组合是否过度集中于科技与芯片股。",
+   "en": "When the AI theme is volatile, a lump sum may be phased in to spread timing risk, while checking whether the portfolio is overly concentrated in tech and chips."
+  },
+  "bond": {
+   "zh": "英伟达与AI基建的消息对马来西亚债券基金(MGS、企业债与伊斯兰债券)没有直接冲击,更相关的是利率与令吉走势。股市波动较大时,债券通常发挥平衡组合的作用。",
+   "en": "Nvidia and AI infrastructure news has no direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk); rates and the ringgit matter more. When equities are volatile, bonds generally play a balancing role."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+  }
+ },
+ {
+  "id": "2026-12-11-m5",
+  "time": "2026-12-11T09:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台积电11月营收年增63.5%,创同月新高",
+   "en": "TSMC November revenue up 63.5% year on year, a record for the month"
+  },
+  "analysis": {
+   "zh": "台积电公布11月合并营收5,619.07亿新台币(约170亿美元),年增63.5%,较10月的纪录高位5,868.9亿新台币下降4.3%。前11个月累计营收5.0475万亿新台币,年增45.3%。公司预计第四季营收523亿至543亿美元,分析师认为10月和11月合计的表现让公司有望达标。11月19日美国商务部新的出口管制规则可能延迟部分客户订单,但分析师预计影响有限。台积电像是全球AI芯片的\"总厨房\",订单依旧排得满满。",
+   "en": "TSMC reported November consolidated revenue of NT$561.907 billion (about US$17 billion), up 63.5% year on year and 4.3% below October's record NT$586.89 billion. Revenue for the first 11 months was NT$5,047.524 billion, up 45.3%. The company guides fourth-quarter revenue of US$52.3 billion to US$54.3 billion, and analysts say October and November combined keep it on track. New US export control rules issued on November 19 could delay some customer orders, though analysts expect limited impact. TSMC is like the world's AI chip kitchen, with orders still stacked high."
+  },
+  "dda": {
+   "zh": "台积电的强劲业绩说明AI需求仍在,但科技股估值波动大。定期定额(DDA)可以让你在不同价位持续参与,有助于分散入市时机的风险。",
+   "en": "TSMC's strong results show AI demand is still there, but tech valuations can swing. DDA lets you take part at different price levels, which can help spread timing risk."
+  },
+  "prs": {
+   "zh": "许多信托基金持有台湾与亚洲科技股。退休储蓄着眼长远,可以定期检视组合的地区与行业分布,PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "Many unit trusts hold Taiwanese and Asian tech stocks. Retirement saving is a long game, so review regional and sector spread from time to time, and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "面对强劲业绩,单笔资金可以考虑分阶段投入,以分散入市时间风险,并留意组合在亚洲科技与芯片上是否已经过度集中。",
+   "en": "With strong results in the headlines, a lump sum may be phased in to spread timing risk, while checking whether the portfolio is already concentrated in Asian tech and chips."
+  },
+  "bond": {
+   "zh": "台积电的业绩对马来西亚债券基金没有直接影响;不过马来西亚的半导体与出口也受全球芯片周期影响,可能间接关系到令吉与外资流向。债券通常仍是组合的平衡者。",
+   "en": "TSMC's results have no direct effect on Malaysian bond funds, though Malaysia's semiconductor exports follow the global chip cycle, which may indirectly touch the ringgit and foreign flows. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612100011"
+  }
+ },
+ {
+  "id": "2026-12-11-m6",
+  "time": "2026-12-11T09:00:00+08:00",
+  "tags": [
+   "my",
+   "fed"
+  ],
+  "title": {
+   "zh": "联储鹰派展望拖累马股:富时隆综指早盘续跌至1,534.62点",
+   "en": "Bursa Malaysia extends its slide after the Fed's hawkish projections; FBM KLCI at 1,534.62 in early trade"
+  },
+  "analysis": {
+   "zh": "The Star报道,美联储把利率加25个基点至4%-4.25%并暗示2027年继续加息后,富时隆综指周四早盘再跌4.17点至1,534.62点(上午9时25分左右)。前一天综指已收跌0.55%至1,538.79点。Apex Securities预计,在外围不确定性持续下,指数短期仍将保持谨慎,投资者可能更挑剔,偏好盈利可见度较高的公司。这就像外面的天气不稳,大家出门都会多带一把伞。",
+   "en": "The Star reported that after the Fed raised rates 25 basis points to 4%-4.25% and signalled further hikes in 2027, the FBM KLCI fell another 4.17 points to 1,534.62 in early Thursday trade (around 9:25 a.m.). The index had closed down 0.55% at 1,538.79 the day before. Apex Securities expects the market to stay cautious in the near term amid persistent external uncertainties, with investors likely to be selective and favour companies with resilient earnings visibility. It is like unsettled weather: everyone leaves home with an umbrella."
+  },
+  "dda": {
+   "zh": "本地股市受外围拖累时,定期定额(DDA)按月投入的纪律更显重要,有助于分散入市时机的风险。",
+   "en": "When the local market is pulled down by external factors, the discipline of monthly DDA matters more and can help spread timing risk."
+  },
+  "prs": {
+   "zh": "综指回落对长期退休目标的影响通常有限,关键是保持稳定供款。PRS每年最高RM3,000的税务减免,是为退休储蓄加分的方式。",
+   "en": "A dip in the KLCI generally has limited effect on long-term retirement goals; steady contributions are what count. The PRS tax relief of up to RM3,000 a year is a helpful boost to retirement saving."
+  },
+  "lump": {
+   "zh": "本地市场情绪偏弱时,单笔资金可以考虑分阶段投入,以分散入市时间风险,并检查组合是否过度集中于单一市场或行业。",
+   "en": "With local sentiment soft, a lump sum may be phased in to spread timing risk, while checking that the portfolio is not overly concentrated in one market or sector."
+  },
+  "bond": {
+   "zh": "美国利率走高可能影响马来西亚国债(MGS)、企业债与伊斯兰债券的收益率,也会通过令吉与外资流向间接影响。国家银行的OPR仍取决于本地通胀与增长。债券通常仍是组合的平衡者。",
+   "en": "Higher US rates may influence Malaysian MGS, corporate bond and sukuk yields, and indirectly the ringgit and foreign flows. Bank Negara's OPR still depends on local inflation and growth. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/10/bursa-malaysia-extends-slide-following-fed039s-hawkish-projections"
+  }
+ },
+ {
+  "id": "2026-12-11-m7",
+  "time": "2026-12-11T09:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "恒指小跌0.08%至22,424点,科技指数涨0.74%,新世界发展飙升约15%",
+   "en": "Hang Seng slips 0.08% to 22,424 as the tech index rises 0.74% and New World Development leaps about 15%"
+  },
+  "analysis": {
+   "zh": "The Standard报道,恒生指数周四收跌18点(0.08%)至22,424点,全日成交额1,810亿港元;恒生科技指数则上涨0.74%至3,549点。内地方面,上证指数涨17点(0.49%)至3,652点,深证综指涨1.2%至10,795点。个股中新世界发展(0017)大涨约15%,为当日涨幅最大,腾讯涨0.52%,阿里巴巴跌0.58%,小米跌1.54%。港股表现相对稳定,就像大风中的一棵树,摇晃不大。",
+   "en": "The Standard reported that the Hang Seng Index fell 18 points (0.08%) to 22,424 on Thursday with turnover of HK$181 billion, while the Hang Seng Tech Index rose 0.74% to 3,549. On the mainland the Shanghai Composite gained 17 points (0.49%) to 3,652 and the Shenzhen Composite rose 1.2% to 10,795. New World Development (0017) jumped about 15%, the day's biggest gainer; Tencent rose 0.52%, Alibaba fell 0.58% and Xiaomi dropped 1.54%. Hong Kong held up relatively well, like a tree swaying only a little in a strong wind."
+  },
+  "dda": {
+   "zh": "区域市场表现各异,说明分散投资的价值。定期定额(DDA)若涵盖不同地区的信托基金,可能有助于缓和单一市场的波动。",
+   "en": "Different regional markets behave differently, which shows the value of diversification. DDA across funds covering different regions may help soften single-market swings."
+  },
+  "prs": {
+   "zh": "退休组合通常会兼顾多个地区。可以定期检视中国与香港股票在整体组合中的比重是否合适,PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "Retirement portfolios generally mix several regions. Review from time to time whether China and Hong Kong exposure suits the overall mix, and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单日升跌不足以决定方向,单笔资金可以考虑分阶段投入,以分散入市时间风险,并留意中国与香港股票占比是否过度集中。",
+   "en": "One day's moves do not set a direction; a lump sum may be phased in to spread timing risk, while checking that China and Hong Kong exposure is not overly concentrated."
+  },
+  "bond": {
+   "zh": "港股的日常波动对马来西亚债券基金(MGS、企业债与伊斯兰债券)没有直接影响,更相关的是利率与令吉走势。债券通常仍是组合的平衡者。",
+   "en": "Daily moves in Hong Kong stocks have no direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk); rates and the ringgit matter more. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/351006/HK-stock-market-closes-low-on-Thursday"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-10-m0",
   "kind": "summary",
   "time": "2026-12-10T09:00:00+08:00",
