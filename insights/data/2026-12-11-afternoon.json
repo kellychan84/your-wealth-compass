@@ -1,0 +1,179 @@
+[
+ {
+  "id": "2026-12-11-a1",
+  "time": "2026-12-11T17:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台股大跌5.31%:美国科技股抛售波及台积电与联发科",
+   "en": "Taiex plunges 5.31% as the US tech sell-off hits TSMC and MediaTek"
+  },
+  "analysis": {
+   "zh": "中央社报道,台湾加权指数周五下跌2,065.73点,收报36,814.39点,跌5.31%,为史上第六大单日点数跌幅,成交额5,761.7亿新台币。台积电跌4.74%至2,010新台币,联发科跌8.17%,台达电跌8.61%,电子类股指数跌5.74%。分析师简伯儀指出,反弹时成交量偏低反映投资者谨慎,要持续复苏需要美国科技股回升。这像是一场连锁反应:美国AI股打喷嚏,供应链上的台湾公司就感冒。",
+   "en": "Focus Taiwan reported that the Taiex fell 2,065.73 points on Friday to close at 36,814.39, down 5.31%, its sixth-largest daily point loss, on turnover of NT$576.17 billion. TSMC lost 4.74% to NT$2,010, MediaTek fell 8.17% and Delta Electronics 8.61%, while the electronics subindex dropped 5.74%. Analyst Boryi Chien said subdued volume during rebounds reflects investor caution and that a lasting recovery would need US tech stocks to rebound. It is a chain reaction: when US AI stocks sneeze, Taiwanese suppliers catch a cold."
+  },
+  "dda": {
+   "zh": "单日大跌提醒我们科技股波动可以很大。定期定额(DDA)按月投入,不必预测底部,有助于分散入市时机的风险。",
+   "en": "A one-day plunge reminds us how volatile tech can be. Monthly DDA does not require predicting the bottom and may help spread timing risk."
+  },
+  "prs": {
+   "zh": "许多亚洲与科技类信托基金持有台积电等股票。退休储蓄着眼长远,可以定期检视组合的行业与地区分布,PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "Many Asia and technology unit trusts hold stocks such as TSMC. Retirement saving is a long game, so review sector and regional spread from time to time, and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "急跌之后想一次投入很自然,但单笔资金可以考虑分阶段投入,以分散入市时间风险,并检查组合是否过度集中于芯片与科技股。",
+   "en": "It is natural to want to invest everything after a sharp fall, but a lump sum may be phased in to spread timing risk, while checking the portfolio is not overly concentrated in chips and tech."
+  },
+  "bond": {
+   "zh": "台股下跌对马来西亚债券基金(MGS、企业债与伊斯兰债券)没有直接冲击;资金避险时可能转向债券,但令吉与外资流向仍受美国利率影响。债券通常仍是组合的平衡者。",
+   "en": "The Taiwan sell-off has no direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk); risk aversion may support bonds, but the ringgit and foreign flows still follow US rates. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612110012"
+  }
+ },
+ {
+  "id": "2026-12-11-a2",
+  "time": "2026-12-11T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "恒指收跌230点至22,194点,美团逆势涨6%,汇控跌3.21%",
+   "en": "Hang Seng closes down 230 points at 22,194; Meituan rises 6% while HSBC falls 3.21%"
+  },
+  "analysis": {
+   "zh": "The Standard报道,恒生指数周五收跌230点至22,194点,全日成交额1,960亿港元;恒生科技指数收报3,554点。个股方面,美团涨6.05%,阿里巴巴跌1.23%,腾讯跌0.69%,汇丰跌3.21%,港交所跌2.09%。内地上证指数跌0.65%至3,629点,深证成指跌1.03%至10,684点。周四恒指收在22,424点,周五的跌幅说明外围情绪并未平静。",
+   "en": "The Standard reported the Hang Seng Index closed down 230 points at 22,194 on Friday with turnover of HK$196 billion, while the tech gauge ended at 3,554. Meituan rose 6.05%, Alibaba fell 1.23%, Tencent 0.69%, HSBC 3.21% and HKEX 2.09%. On the mainland the Shanghai Composite fell 0.65% to 3,629 and the Shenzhen Component 1.03% to 10,684. Thursday's close was around 22,400, so Friday's drop shows global nerves have not settled."
+  },
+  "dda": {
+   "zh": "区域市场各有表现,说明分散投资的价值。定期定额(DDA)若涵盖不同地区的信托基金,可能有助于缓和单一市场的波动。",
+   "en": "Regional markets move differently, which shows the value of diversification. DDA across funds covering different regions may help soften single-market swings."
+  },
+  "prs": {
+   "zh": "退休组合通常会兼顾多个地区。可以定期检视中国与香港股票占整体组合的比重,PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "Retirement portfolios generally mix several regions. Review from time to time how much China and Hong Kong exposure sits in the overall mix, and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单日升跌不足以决定方向,单笔资金可以考虑分阶段投入,以分散入市时间风险,并留意中国与香港股票占比是否过度集中。",
+   "en": "One day's moves do not set a direction; a lump sum may be phased in to spread timing risk, while checking that China and Hong Kong exposure is not overly concentrated."
+  },
+  "bond": {
+   "zh": "港股的日常波动对马来西亚债券基金(MGS、企业债与伊斯兰债券)没有直接影响,更相关的是利率与令吉走势。债券通常仍是组合的平衡者。",
+   "en": "Daily moves in Hong Kong stocks have no direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk); rates and the ringgit matter more. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/351096/HK-stocks-see-general-downwards-performance-as-HSI-close-low-on-Friday"
+  }
+ },
+ {
+  "id": "2026-12-11-a3",
+  "time": "2026-12-11T17:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指午间报1,531.97点:华尔街暴跌拖累,马股早盘一度跌至1,520.82点",
+   "en": "FBM KLCI at 1,531.97 at midday as the Wall Street rout weighs; early low of 1,520.82"
+  },
+  "analysis": {
+   "zh": "The Star报道,富时隆综指午休时(12时56分)下跌4.51点或0.29%,报1,531.97点,早盘波动区间1,520.82至1,533.27点;跌股592只,涨股238只,成交16.1亿股、价值8.0486亿令吉。Apex Securities预计指数短期保持谨慎,提到联储加息忧虑与AI投资可持续性的疑问,并建议选择基本面稳健、股息吸引的公司;TA Securities则将1,527点列为即时支撑位。这就像台风外围的雨带扫过,本地虽然风雨较小,也要留意脚下。",
+   "en": "The Star reported that at the midday break (12:56 p.m.) the FBM KLCI was down 4.51 points, or 0.29%, at 1,531.97, after a morning range of 1,520.82 to 1,533.27; decliners beat gainers 592 to 238, on 1.61 billion shares worth RM804.86 million. Apex Securities expects the index to stay cautious, citing Fed rate worries and doubts over AI investment sustainability, and favours fundamentally sound, dividend-paying companies; TA Securities flagged 1,527 as immediate support. It is like the outer rain bands of a typhoon: lighter locally, but still worth watching your step."
+  },
+  "dda": {
+   "zh": "本地股市受外围拖累时,定期定额(DDA)按月投入的纪律更显重要,有助于分散入市时机的风险。",
+   "en": "When the local market is pulled down by external factors, the discipline of monthly DDA matters more and can help spread timing risk."
+  },
+  "prs": {
+   "zh": "综指的短期波动对长期退休目标的影响通常有限,关键是保持稳定供款。PRS每年最高RM3,000的税务减免,是为退休储蓄加分的方式。",
+   "en": "Short-term KLCI moves generally have limited effect on long-term retirement goals; steady contributions are what count. The PRS tax relief of up to RM3,000 a year is a helpful boost."
+  },
+  "lump": {
+   "zh": "本地市场情绪偏弱时,单笔资金可以考虑分阶段投入,以分散入市时间风险,并检查组合是否过度集中于单一市场或行业。",
+   "en": "With local sentiment soft, a lump sum may be phased in to spread timing risk, while checking the portfolio is not overly concentrated in one market or sector."
+  },
+  "bond": {
+   "zh": "美国加息预期与美元偏强可能影响马来西亚国债(MGS)、企业债与伊斯兰债券的收益率,也会通过令吉与外资流向间接影响。债券通常仍是组合的平衡者。",
+   "en": "Expectations of US hikes and a firmer dollar may influence Malaysian MGS, corporate bond and sukuk yields, and indirectly the ringgit and foreign flows. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/11/bursa-malaysia-lower-at-midday-amid-us-rate-ai-concerns"
+  }
+ },
+ {
+  "id": "2026-12-11-a4",
+  "time": "2026-12-11T17:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "油价下滑:美国众议院通过限制伊朗战事决议,以色列换首相",
+   "en": "Oil slides after the US House vote to curb the Iran war and Israel's change of prime minister"
+  },
+  "analysis": {
+   "zh": "据路透社经CNBC转载,布伦特原油期货周五早段下跌1.16美元或1.29%至每桶89.02美元,西德州中质油下跌至80.73美元,两者本周均有望下跌近3%。美国众议院周四以微弱优势通过决议,要求在国会授权前停止对伊朗的军事行动;以色列方面,埃森科特取代内塔尼亚胡出任总理。Phillip Nova的Priyanka Sachdeva提醒:\"市场计入的是和平的可能性,而不是和平本身\",霍尔木兹海峡的油运也尚未恢复正常。油价就像对消息很敏感的天秤,希望和失望都会让它摇摆。",
+   "en": "Reuters, via CNBC, reported Brent futures fell $1.16, or 1.29%, to $89.02 a barrel in early Friday trade and WTI to $80.73, with both on track for weekly losses of nearly 3%. The US House on Thursday narrowly passed a resolution to halt military action against Iran without congressional authorization, and in Israel Gadi Eisenkot replaced Benjamin Netanyahu as prime minister. Phillip Nova's Priyanka Sachdeva cautioned that \"markets are pricing in the possibility of peace, not peace itself\", and Hormuz oil flows have not normalised. Oil is a scale sensitive to news: hope and disappointment both make it swing."
+  },
+  "dda": {
+   "zh": "油价波动会影响通胀预期与企业成本。定期定额(DDA)长期投资不必每天追逐新闻,有助于分散入市时机的风险。",
+   "en": "Oil swings feed into inflation expectations and company costs. Long-term DDA does not need to chase the news daily and may help spread timing risk."
+  },
+  "prs": {
+   "zh": "油价与通胀关系到退休金的实际购买力。规划退休目标时要把物价上涨算进去,PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "Oil prices and inflation bear on the real purchasing power of retirement savings, so retirement goals should allow for rising prices; the PRS tax relief of up to RM3,000 a year is worth using."
+  },
+  "lump": {
+   "zh": "地缘消息容易让能源股与油价大起大落,单笔资金可以考虑分阶段投入,以分散入市时间风险,并检查组合是否过度集中于能源相关资产。",
+   "en": "Geopolitical news can swing energy stocks and oil sharply; a lump sum may be phased in to spread timing risk, while checking the portfolio is not overly concentrated in energy-related assets."
+  },
+  "bond": {
+   "zh": "油价下跌可能缓和通胀压力,对马来西亚国债(MGS)、企业债与伊斯兰债券的利率预期通常有正面作用;但马来西亚是油气出口国,油价变化也可能影响令吉与财政收入。债券通常仍是组合的平衡者。",
+   "en": "Lower oil may ease inflation pressure and generally helps rate expectations for Malaysian MGS, corporate bonds and sukuk; but Malaysia exports oil and gas, so oil moves may also affect the ringgit and government revenue. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+  }
+ },
+ {
+  "id": "2026-12-11-a5",
+  "time": "2026-12-11T17:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "瑞银财富管理预计联储2027年1月与3月各加息一次",
+   "en": "UBS Global Wealth Management expects Fed hikes in January and March 2027"
+  },
+  "analysis": {
+   "zh": "据路透社经The Standard转载,瑞银财富管理周五表示,现在预期美联储将在2027年1月和3月各加息25个基点,理由是通胀持续,以及政策展望更偏鹰派。这与周三联储加息25个基点并暗示明年再加两次的信号一致。同一版面也报道,亚洲债券资金流入在11月因联储加息押注升温而明显放缓。利率像是水龙头,拧紧了,流向各处的资金都会改变。",
+   "en": "Reuters, via The Standard, reported that UBS Global Wealth Management said on Friday it now expects the Fed to deliver two 25-basis-point hikes, in January and March 2027, citing persistent inflation and a more hawkish policy outlook. That matches the Fed's quarter-point hike on Wednesday and its signal of two more next year. The same page said Asian bond inflows slowed sharply in November on higher Fed rate bets. Interest rates are like a tap: tighten it and money flows differently everywhere."
+  },
+  "dda": {
+   "zh": "利率走高阶段市场容易波动。定期定额(DDA)按月投入,不必预测利率,有助于分散入市时机的风险。",
+   "en": "Markets can be volatile in a rising-rate phase. Monthly DDA does not require predicting rates and may help spread timing risk."
+  },
+  "prs": {
+   "zh": "利率上升时,退休储蓄中的固定收益部分也可能出现价格波动。可以定期检视组合是否与退休年限匹配,PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "In a rising-rate phase, the fixed-income part of retirement savings may see price swings too. Review whether the mix still fits your retirement horizon, and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "加息预期令市场情绪反复,单笔资金可以考虑分阶段投入,以分散入市时间风险,并核对组合与自己的目标和风险承受度是否匹配。",
+   "en": "Hike expectations make sentiment swing; a lump sum may be phased in to spread timing risk, while checking that the portfolio matches your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国加息会推高全球债券收益率,马来西亚国债(MGS)、企业债与伊斯兰债券的价格可能受到影响,令吉与外资流向也可能变化;国家银行的OPR仍取决于本地通胀与增长。债券通常仍是组合的平衡者。",
+   "en": "US hikes can lift global bond yields, so prices of Malaysian MGS, corporate bonds and sukuk may be affected, along with the ringgit and foreign flows; Bank Negara's OPR still depends on local inflation and growth. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/351103/UBS-Global-Wealth-Management-sees-two-more-Fed-rate-hikes-in-2027"
+  }
+ }
+]
