@@ -297,6 +297,225 @@ window.INSIGHTS = [].concat(
  }
 ],
 [
+ {
+  "id": "2026-12-14-a1",
+  "time": "2026-12-14T17:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "亚洲股市周一反弹:日经225涨1.9%至58,683.56,Kospi涨1.3%,恒指涨0.5%",
+   "en": "Asian stocks rebound Monday: Nikkei 225 +1.9% to 58,683.56, Kospi +1.3%, Hang Seng +0.5%"
+  },
+  "analysis": {
+   "zh": "据法新社报道,约0815 GMT,日经225涨1.9%至58,683.56点,首尔Kospi涨1.3%至5,131.24点,恒指涨0.5%至22,332.37点,上证综指涨0.1%至3,632.59点。分析师形容亚洲买家在AI相关抛售后趁低吸纳半导体股,但市场对AI估值与巨额投资回报时间的疑虑仍在。另外,Nscale因资金不足暂停美国一个大型数据中心项目。就像退潮后有人捡贝壳,但海面是否平静还要再看。",
+   "en": "AFP reports that at about 0815 GMT the Nikkei 225 rose 1.9% to 58,683.56, Seoul's Kospi gained 1.3% to 5,131.24, the Hang Seng rose 0.5% to 22,332.37 and the Shanghai Composite added 0.1% to 3,632.59. An analyst described Asian buyers picking up discounted chip stocks after the AI selloff, though doubts over AI valuations and the timing of returns on heavy spending linger, and London-based Nscale said it will pause a large US data centre project for lack of funding. It is a bit like people picking up shells as the tide goes out, while the sea is not yet calm."
+  },
+  "dda": {
+   "zh": "反弹不改变定期定额的做法。DDA按计划每月投入,可能在高低不同的价位累积单位,有助于分散入市时机的风险。",
+   "en": "A rebound does not change how DDA works. Investing on a set schedule each month may accumulate units at both higher and lower prices and helps spread timing risk."
+  },
+  "prs": {
+   "zh": "亚洲科技股一天内可以大涨大跌,提醒退休投资者长期持有时要预期波动。保持稳定供款,并可善用PRS每年最高RM3,000的税务减免。",
+   "en": "Asian tech can swing sharply within a day, a reminder that long-term retirement holders should expect volatility. Steady contributions and the PRS tax relief of up to RM3,000 a year are worth using."
+  },
+  "lump": {
+   "zh": "反弹日容易让人想追涨。单笔资金可以考虑分阶段投入,并检查组合是否过度集中在半导体或AI主题,再对照自己的目标与风险承受度。",
+   "en": "Rebound days can tempt people to chase. A lump sum may be phased in, with a check on concentration in chips or AI themes, matched to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "股市回升时避险需求可能减弱,对马来西亚国债(MGS)与企业债的直接影响通常有限;国家银行的OPR、通胀与令吉走势仍是主要考量。",
+   "en": "When equities recover, safe-haven demand may ease, so the direct effect on Malaysian MGS and corporate bonds is usually limited; Bank Negara's OPR, inflation and the ringgit remain the main considerations."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-024301271.html"
+  }
+ },
+ {
+  "id": "2026-12-14-a2",
+  "time": "2026-12-14T17:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台股周一收涨0.58%至37,028.17点,成交额6,153.7亿新台币",
+   "en": "Taiwan shares close up 0.58% at 37,028.17 on Monday, turnover NT$615.37 billion"
+  },
+  "analysis": {
+   "zh": "据中央社,台湾加权指数周一收盘上涨213.78点或0.58%,报37,028.17点,成交额6,153.7亿新台币(约186.1亿美元)。这是在周五暴跌5.31%之后的反弹,幅度相对温和,说明市场仍在消化上周的大幅波动。",
+   "en": "Focus Taiwan reports the Taiex closed up 213.78 points, or 0.58%, at 37,028.17 on Monday, with turnover of NT$615.37 billion (US$18.61 billion). It follows Friday's 5.31% plunge, and the modest size of the bounce suggests the market is still digesting last week's sharp swings."
+  },
+  "dda": {
+   "zh": "大跌后只小幅反弹,提醒我们单日走势很难预测。DDA按月投入的纪律,可以避免因为情绪而频繁改变计划。",
+   "en": "A modest bounce after a big fall shows how hard single days are to predict. The monthly discipline of DDA can help avoid changing plans out of emotion."
+  },
+  "prs": {
+   "zh": "退休基金可能含有台湾和亚洲科技敞口。长期看企业盈利更重要,稳定供款通常比频繁调整更适合退休目标。",
+   "en": "Retirement funds may hold Taiwan and Asian tech exposure. Over the long run earnings matter more, and steady contributions generally suit retirement goals better than frequent changes."
+  },
+  "lump": {
+   "zh": "这类震荡市中,单笔资金可以考虑分阶段投入,并检查是否过度集中在单一市场或半导体行业。",
+   "en": "In choppy markets like this, a lump sum may be phased in, with a check on concentration in a single market or the semiconductor sector."
+  },
+  "bond": {
+   "zh": "台股波动对马来西亚债券基金的直接影响有限。若资金转向较稳健资产,国债与伊斯兰债券可能得到一定支撑,债券通常仍是组合的平衡者。",
+   "en": "Taiwan equity swings have limited direct effect on Malaysian bond funds. If money moves to steadier assets, MGS and sukuk may get some support, and bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612140008"
+  }
+ },
+ {
+  "id": "2026-12-14-a3",
+  "time": "2026-12-14T17:00:00+08:00",
+  "tags": [
+   "fed",
+   "cn"
+  ],
+  "title": {
+   "zh": "台湾央行周四开会:经济学家预期加息12.5个基点,联储上周已加息至4%–4.25%",
+   "en": "Taiwan central bank meets Thursday: economist expects a 12.5bp hike after the Fed lifted rates to 4%–4.25%"
+  },
+  "analysis": {
+   "zh": "据中央社,国立中央大学经济学家吴大任预期台湾央行将加息12.5个基点以稳定汇市。联储12月10日把联邦基金利率目标区间升至4%–4.25%,并暗示明年可能再加息两三次;截至上周五,新台币今年已贬值约5.01%,台湾11月CPI年增2.53%。他也提醒,AI投资放缓可能冲击出口和消费。",
+   "en": "Focus Taiwan reports that economist Dachrahn Wu of National Central University expects Taiwan's central bank to raise rates by 12.5 basis points to stabilise the currency. The Fed lifted its target range to 4%–4.25% on Dec. 10 and hinted at two or three more hikes next year; the Taiwan dollar was down about 5.01% this year as of Friday, and November CPI rose 2.53% year on year. He also warns that a slowdown in AI investment could hurt exports and consumption."
+  },
+  "dda": {
+   "zh": "利率环境变化时市场常有波动。DDA不需要预测央行每一步,持续投入有助于分散不同利率环境下的时机风险。",
+   "en": "Markets often swing as rate settings change. DDA does not require predicting every central bank move; continuing to invest may help spread timing risk across rate environments."
+  },
+  "prs": {
+   "zh": "利率上升时,退休储蓄的收益型部分回报可能改善,但股票部分波动可能加大。可检视PRS资产配置是否符合退休年期,并善用每年最高RM3,000的税务减免。",
+   "en": "When rates rise, the income portion of retirement savings may earn more while equities may be more volatile. Review whether your PRS mix suits your horizon and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "央行会议前后市场可能波动。单笔资金可以考虑分阶段投入,并确认金额符合自己的目标与风险承受度。",
+   "en": "Markets may be choppy around central bank meetings. A lump sum may be phased in, and the amount should fit your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "联储与亚洲央行的加息步伐,可能使美元保持强势,影响令吉与外资流向,进而影响马来西亚国债与企业债;国家银行的OPR与国内通胀仍是主要驱动力。",
+   "en": "Rate hikes by the Fed and Asian central banks may keep the US dollar firm, affecting the ringgit and foreign flows and so Malaysian MGS and corporate bonds; Bank Negara's OPR and domestic inflation remain the main drivers."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612140013"
+  }
+ },
+ {
+  "id": "2026-12-14-a4",
+  "time": "2026-12-14T17:00:00+08:00",
+  "tags": [
+   "my",
+   "fed"
+  ],
+  "title": {
+   "zh": "令吉周一早盘兑美元微跌至4.1705,市场关注联储2027年政策方向",
+   "en": "Ringgit eases to 4.1705 against the dollar at Monday's open as traders eye Fed policy for 2027"
+  },
+  "analysis": {
+   "zh": "据马新社经星报报道,上午8时令吉报4.1705/1750,上周五收市为4.1700/1750;兑欧元、日元、英镑和新加坡元则走强,欧元兑令吉由4.5190/5244降至4.4979/5027。Bank Muamalat首席经济师Mohd Afzanizam Abdul Rashid表示,2027年预期的联储加息将使美元需求保持坚挺,并引述Kashkari称「通胀太高」。",
+   "en": "Bernama, via The Star, reports the ringgit was at 4.1705/1750 against the US dollar at 8am versus Friday's close of 4.1700/1750, while strengthening against the euro, yen, pound and Singapore dollar; the euro slipped to 4.4979/5027 from 4.5190/5244. Bank Muamalat chief economist Mohd Afzanizam Abdul Rashid said expected Fed hikes in 2027 would keep demand for the greenback firm, citing Minneapolis Fed's Kashkari saying inflation is way too high."
+  },
+  "dda": {
+   "zh": "令吉短期波动不改变DDA的节奏。持续投入有助于分散汇率与市场时机的风险,重点是每月金额在预算之内。",
+   "en": "Short-term ringgit moves do not change the rhythm of DDA. Steady investing may help spread currency and timing risk, as long as the monthly amount fits your budget."
+  },
+  "prs": {
+   "zh": "退休储蓄的时间跨度很长,汇率的短期起伏影响有限。如持有海外资产的基金,可了解汇率对回报的可能影响,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement saving has a long horizon, so short-term currency moves matter little. If a fund holds overseas assets, it helps to understand how currency may affect returns, and to use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "投资海外资产的单笔资金,汇率也是风险之一。可以考虑分阶段投入,并对照自己的目标与风险承受度。",
+   "en": "For a lump sum going into overseas assets, currency is one of the risks. It may be phased in and matched to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "联储2027年可能继续加息的预期,可能令美元保持坚挺、令吉与外资流入承压,对马来西亚国债(MGS)与企业债形成影响;国家银行的OPR与通胀仍是关键。",
+   "en": "Expectations of further Fed hikes in 2027 may keep the dollar firm and weigh on the ringgit and foreign inflows, which can affect Malaysian MGS and corporate bonds; Bank Negara's OPR and inflation remain key."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/14/ringgit-opens-higher-against-major-currencies-slips-marginally-against-greenback"
+  }
+ },
+ {
+  "id": "2026-12-14-a5",
+  "time": "2026-12-14T17:00:00+08:00",
+  "tags": [
+   "commodities",
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "美股期货周日夜升约0.5%,布伦特油价升至85.51美元,2年期与5年期美债收益率出现倒挂",
+   "en": "US futures rise about 0.5% Sunday night as Brent climbs to $85.51 and the 2-year Treasury yield moves above the 5-year"
+  },
+  "analysis": {
+   "zh": "据雅虎财经,周日晚道指期货升0.51%、标普500期货升0.52%、纳指100期货升0.33%;布伦特原油升0.87%至85.51美元,WTI升0.71%至77.75美元。10年期美债收益率为4.903%,2年期4.76%高于5年期4.75%。联储上周一致加息25个基点至4%–4.25%,周二公布11月PPI,市场预期月率下降0.1%–0.2%。上周五油价曾大跌约6%。",
+   "en": "Yahoo Finance reports Dow futures rose 0.51%, S&P 500 futures 0.52% and Nasdaq-100 futures 0.33% on Sunday night, while Brent crude rose 0.87% to $85.51 and WTI 0.71% to $77.75. The 10-year Treasury yield was 4.903%, with the 2-year at 4.76% above the 5-year at 4.75%. The Fed unanimously raised rates a quarter point to 4%–4.25% last week, and November PPI is due Tuesday with consensus for a 0.1%–0.2% monthly decline."
+  },
+  "dda": {
+   "zh": "油价和利率的波动会影响市场情绪,但DDA的重点是长期持续投入,不需要每天判断方向。",
+   "en": "Oil and rate swings affect sentiment, but DDA is about steady long-term investing and does not need a daily call on direction."
+  },
+  "prs": {
+   "zh": "较高的收益率可能改善退休储蓄中收益型资产的回报,但股票波动也可能加大。可检视PRS组合是否符合退休年期,并善用每年最高RM3,000的税务减免。",
+   "en": "Higher yields may improve returns on the income portion of retirement savings, though equities may be more volatile. Review whether your PRS mix suits your horizon and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "数据公布前后市场容易波动。单笔资金可以考虑分阶段投入,并检查组合在能源或单一行业上是否过于集中。",
+   "en": "Markets can be choppy around data releases. A lump sum may be phased in, with a check on concentration in energy or a single sector."
+  },
+  "bond": {
+   "zh": "美债收益率高企可能令令吉与外资流向承压;油价波动也会影响通胀预期,进而关系到国家银行的OPR路径。债券通常仍是组合的平衡者。",
+   "en": "High US yields may weigh on the ringgit and foreign flows, and oil swings affect inflation expectations and so the path of Bank Negara's OPR. Bonds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032456981.html"
+  }
+ },
+ {
+  "id": "2026-12-14-a6",
+  "time": "2026-12-14T17:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "本周看点:甲骨文今晚财报、美光周四公布,商务部长Lutnick周四就出口管制作证",
+   "en": "Week ahead: Oracle reports tonight, Micron Thursday, and Commerce Secretary Lutnick testifies on export controls"
+  },
+  "analysis": {
+   "zh": "据Investing.com,甲骨文周一收市后公布财报,焦点是云业务增长、资本开支与融资;上季剩余履约义务为6,640亿美元,自由现金流为负50亿美元。美光周四公布,公司此前预期季度营收615亿美元(上下1.5亿美元浮动),市场关注高带宽内存需求与毛利率。周四商务部长Lutnick就出口管制作证,可能成为英伟达的催化因素;耐克同日收市后也公布财报。",
+   "en": "Investing.com says Oracle reports after Monday's close, with cloud growth, capital spending and financing in focus; last quarter's remaining performance obligations were $664 billion and free cash flow was negative $5 billion. Micron reports Thursday, with management previously guiding to quarterly revenue of $61.5 billion plus or minus $1.5 billion, and focus on high-bandwidth memory demand and margins. Commerce Secretary Lutnick testifies on export controls Thursday, a potential catalyst for Nvidia, and Nike reports after Thursday's close."
+  },
+  "dda": {
+   "zh": "财报周可能带来较大的单日波动。DDA通过信托基金分散投资,不必押注某一家公司的结果,持续投入更重要。",
+   "en": "Earnings week may bring bigger daily swings. DDA through diversified unit trusts does not rely on any one company's result, and staying consistent matters more."
+  },
+  "prs": {
+   "zh": "退休组合通常含有全球科技敞口。了解大型科技股的财报与监管消息如何影响基金波动,有助于保持定期供款,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement portfolios often hold global tech exposure. Knowing how earnings and regulatory news may affect fund volatility helps you keep contributing regularly and use the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "财报与听证前后波动可能放大。单笔资金可以考虑分阶段投入,并检查AI与半导体主题是否过于集中。",
+   "en": "Volatility may be larger around earnings and hearings. A lump sum may be phased in, with a check on concentration in AI and semiconductor themes."
+  },
+  "bond": {
+   "zh": "科技公司融资与发债规模若上升,可能影响全球信贷情绪;对马来西亚债券基金的直接影响有限,但利率与令吉走势值得留意。",
+   "en": "Rising financing and debt issuance by tech firms may affect global credit sentiment. The direct effect on Malaysian bond funds is limited, but rates and the ringgit are worth watching."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
+  }
+ }
+],
+[
   {
     "id": "2026-12-12-w0",
     "kind": "summary",
