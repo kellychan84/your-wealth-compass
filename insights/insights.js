@@ -297,6 +297,185 @@ window.INSIGHTS = [].concat(
 ],
 [
  {
+  "id": "2026-12-15-a1",
+  "time": "2026-12-15T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "恒指收跌206点至22,126点,科技指数跌1%,MiniMax重挫12%",
+   "en": "Hang Seng closes 206 points lower at 22,126; tech index down 1% as MiniMax drops 12%"
+  },
+  "analysis": {
+   "zh": "周二港股收市,恒生指数跌206点或0.9%,报22,126点,成交额1,658亿港元;恒生科技指数跌1%至3,596点。AI概念股波动较大,MiniMax跌12%,Z.AI跌5%。内地方面,上证指数跌0.14%至3,627点,深证成指升0.2%至10,771点。就像一场球赛,下半场球队追回一些分数,但上半场落后的差距还在。",
+   "en": "The Hang Seng Index closed Tuesday 206 points, or 0.9%, lower at 22,126 on turnover of HK$165.8 billion, while the Hang Seng Tech Index fell 1% to 3,596. AI-linked names swung hard, with MiniMax down 12% and Z.AI down 5%. On the mainland the Shanghai Composite slipped 0.14% to 3,627 and the Shenzhen Component rose 0.2% to 10,771. Think of a match where the team won back some ground in the second half, but the first-half deficit has not fully closed."
+  },
+  "dda": {
+   "zh": "单日的港股波动不应左右定期定额的节奏。DDA每月分批投入,可能在不同价位累积单位,有助于平滑进场时机;选择区域或中国基金时,留意单一主题的集中程度。",
+   "en": "One day of Hong Kong volatility need not change a DDA rhythm. Investing monthly may accumulate units at different price levels and smooth entry timing; with regional or China funds, it helps to watch concentration in a single theme."
+  },
+  "prs": {
+   "zh": "退休规划以十年计,港股的短期起伏影响有限。持续供款PRS,并善用每年最高RM3,000的税务减免,让分散配置的长期纪律继续运作。",
+   "en": "Retirement planning is measured in decades, so short-term Hong Kong swings matter little. Keep contributing to PRS and use the tax relief of up to RM3,000 a year, letting diversified long-term discipline keep working."
+  },
+  "lump": {
+   "zh": "波动较大的主题板块里,单笔资金可以考虑分阶段投入以分散时机风险,并检查是否过度集中在AI或科技单一主题,同时对照自己的目标与风险承受度。",
+   "en": "With a volatile theme sector, a lump sum may be phased in to spread timing risk, while checking for over-concentration in AI or tech and matching the amount to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股股市对马来西亚债券基金的直接影响有限,但区域风险情绪转弱时,资金可能更偏向较稳健的资产;国家银行的OPR走向、通胀与令吉仍是MGS、企业债与伊斯兰债券的重点。",
+   "en": "Hong Kong equities have limited direct effect on Malaysian bond funds, but when regional risk appetite weakens, money may lean towards steadier assets; Bank Negara's OPR path, inflation and the ringgit remain the key drivers for MGS, corporate bonds and sukuk."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/351427/Hang-Seng-Index-narrows-losses-in-afternoon-on-Tuesday-MiniMax-down-12-percent"
+  }
+ },
+ {
+  "id": "2026-12-15-a2",
+  "time": "2026-12-15T17:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台股收跌2.5%至36,102点,AI忧虑拖累科技股",
+   "en": "Taiwan shares close down 2.5% at 36,102 as AI worries weigh on tech"
+  },
+  "analysis": {
+   "zh": "台湾加权指数周二收盘下跌926.11点或2.5%,报36,102.06点,成交额6,019.8亿新台币。同日中央社另一则报道指出,在美股隔夜重挫后,市场对全球AI前景的忧虑持续,科技股承压。台股权重高度集中于芯片与电子供应链,所以AI情绪一转弱,指数反应往往较大。",
+   "en": "Taiwan's main index closed Tuesday down 926.11 points, or 2.5%, at 36,102.06 on turnover of NT$601.98 billion. A separate Focus Taiwan report the same day said lingering worries about the global AI outlook, after heavy overnight losses in the US, weighed on tech shares. Because Taiwan's index is heavily weighted towards chips and the electronics supply chain, a shift in AI sentiment often moves it more than other markets."
+  },
+  "dda": {
+   "zh": "科技主题波动时,定期定额的优势在于不必预测低点:每月固定投入,可能在较低价位累积更多单位。同时留意基金的行业集中度。",
+   "en": "When a tech theme turns volatile, the strength of DDA is that you need not predict the low: investing a fixed amount monthly may accumulate more units at lower prices. It also helps to check a fund's sector concentration."
+  },
+  "prs": {
+   "zh": "退休储蓄的时间跨度很长,亚洲科技股的单日大跌只是长路上的一段颠簸。保持稳定供款PRS,并可善用每年最高RM3,000的税务减免。",
+   "en": "Retirement saving has a long horizon, and one big down day in Asian tech is a bump on a long road. Keep contributing to PRS and consider the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "若手上有一笔资金,可以考虑分阶段投入以分散时机风险,并检查现有组合中科技与半导体的占比是否已经偏高,是否仍符合自己的风险承受度。",
+   "en": "If you hold a lump sum, it may be phased in to spread timing risk, while checking whether tech and semiconductor exposure in your portfolio has grown too high for your risk tolerance."
+  },
+  "bond": {
+   "zh": "股市下挫时,资金可能转向较稳健的资产。对马来西亚债券基金而言,影响主要通过区域风险情绪与外资流向传导;债券通常在股市波动时发挥平衡组合的作用。",
+   "en": "When equities fall, money may shift towards steadier assets. For Malaysian bond funds the effect mainly comes through regional risk sentiment and foreign flows; bonds generally help balance a portfolio when equities are volatile."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612150007"
+  }
+ },
+ {
+  "id": "2026-12-15-a3",
+  "time": "2026-12-15T17:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指午盘微升0.93点至1,524.6点,AI抛售是否见底仍存疑",
+   "en": "FBM KLCI edges up 0.93 points to 1,524.6 at midday as investors question whether the AI sell-off has bottomed"
+  },
+  "analysis": {
+   "zh": "周二中午,富时隆综指升0.93点至1,524.6点,盘中区间为1,521.65至1,529.46点,成交约15亿股、RM9.13亿。亚洲股市普遍走低:日经跌1.14%,韩国综指跌4.37%,新加坡海峡时报指数跌1.27%至九个月低位。科技板块跌0.84%,房地产跌0.89%,能源升0.46%。乐天证券认为,基本面稳健、以内需为主的公司在大跌后吸引力渐增,但指数成分股扩容在即,可能加剧波动。(此为午盘报道。)",
+   "en": "At midday Tuesday the FBM KLCI rose 0.93 points to 1,524.6, within a range of 1,521.65 to 1,529.46, on about 1.5 billion shares worth RM913.17 million. Asia was broadly lower: Japan's Nikkei fell 1.14%, South Korea's Kospi 4.37% and Singapore's Straits Times 1.27% to a nine-month low. Technology slipped 0.84%, property 0.89%, while energy gained 0.46%. Rakuten Trade said fundamentally sound, domestically driven companies look increasingly attractive after the sharp losses, but the coming index expansion may add volatility. (This is a midday report.)"
+  },
+  "dda": {
+   "zh": "本地市场连跌之后,更要提醒自己:定期定额的价值在于纪律。每月投入,可能在较低价位累积更多单位,不需要猜测市场何时见底。",
+   "en": "After a long local losing streak, it is worth remembering that the value of DDA lies in discipline. Investing monthly may accumulate more units at lower prices without having to guess when the market bottoms."
+  },
+  "prs": {
+   "zh": "马来西亚股市的短期走弱不改变退休规划的长期方向。持续供款PRS,并善用每年最高RM3,000的税务减免。",
+   "en": "A short-term weak spell in Malaysian equities does not change the long-term direction of retirement planning. Keep contributing to PRS and use the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "本地股市走弱时,单笔资金可以考虑分阶段投入以分散时机风险,并检查本地与海外配置是否符合自己的目标与风险承受度。",
+   "en": "When local equities weaken, a lump sum may be phased in to spread timing risk, while checking that your local and overseas mix suits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "区域股市下跌时,资金可能转向较稳健的资产,对马来西亚国债(MGS)、企业债与伊斯兰债券通常是温和的支持;国家银行的OPR走向与通胀仍是关键。",
+   "en": "When regional equities fall, money may lean towards steadier assets, which is generally a mild support for MGS, corporate bonds and sukuk; Bank Negara's OPR path and inflation remain the key."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/15/fbm-klci-erases-gains-as-bearish-mood-continues"
+  }
+ },
+ {
+  "id": "2026-12-15-a4",
+  "time": "2026-12-15T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "中国11月零售销售仅增0.5%、工业产出增4.6%,固定资产投资同比降8.9%",
+   "en": "China November retail sales rise just 0.5%, industrial output 4.6%, while fixed-asset investment is down 8.9%"
+  },
+  "analysis": {
+   "zh": "中国国家统计局数据显示,11月零售销售同比增0.5%,低于预期的0.7%;工业产出增4.6%,低于预期的5%。1至11月固定资产投资同比降8.9%,为2020年4月以来最大降幅;房地产投资降22.1%。城镇失业率为5.1%,与上月持平。出口则保持强劲,货物出口增18.1%。简单说,外面的订单很旺,但国内的消费和投资仍然偏弱。",
+   "en": "Data released Monday night showed China's November retail sales up 0.5% year on year, below the 0.7% forecast, and industrial output up 4.6%, below the 5% forecast. Fixed-asset investment fell 8.9% in January to November, the sharpest contraction since April 2020, and real estate investment fell 22.1%. Urban unemployment was 5.1%, unchanged, while goods exports rose 18.1%. Put simply, orders from abroad are strong but domestic spending and investment remain soft."
+  },
+  "dda": {
+   "zh": "中国与区域基金近期受数据拖累而波动。定期定额分批投入,有助于在情绪反复时平滑成本;也可以留意基金在不同地区的分散程度。",
+   "en": "China and regional funds have been swinging on the data. Investing in regular instalments may help smooth costs when sentiment keeps shifting, and it is worth checking how diversified a fund is across regions."
+  },
+  "prs": {
+   "zh": "退休规划需要的是长期、跨地区分散的耐心。持续供款PRS,并善用每年最高RM3,000的税务减免,不需要因单月数据而改变计划。",
+   "en": "Retirement planning calls for patience and diversification across regions. Keep contributing to PRS and use the tax relief of up to RM3,000 a year; there is no need to change the plan over one month's data."
+  },
+  "lump": {
+   "zh": "面对增长偏弱的经济体,单笔资金可以分阶段投入以分散时机风险,并检查对单一市场的集中程度是否合适,与自己的目标和风险承受度相符。",
+   "en": "With a slower-growing economy, a lump sum may be phased in to spread timing risk, checking whether concentration in a single market is appropriate for your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "中国需求偏弱可能影响大宗商品与区域贸易情绪,间接影响令吉与外资流向;对马来西亚债券基金而言,直接影响有限,国家银行的OPR与国内通胀仍是主要变量,债券也能在波动时平衡组合。",
+   "en": "Weak Chinese demand may touch commodities and regional trade sentiment, indirectly affecting the ringgit and foreign flows. The direct effect on Malaysian bond funds is limited; Bank Negara's OPR and domestic inflation remain the main variables, and bonds help balance a portfolio in volatile periods."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+  }
+ },
+ {
+  "id": "2026-12-15-a5",
+  "time": "2026-12-15T17:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "美债收益率持平,CME FedWatch显示1月加息概率达85%,市场等待11月PPI",
+   "en": "Treasury yields flat as CME FedWatch shows 85% chance of a January hike; traders await November PPI"
+  },
+  "analysis": {
+   "zh": "周二早盘,10年期美债收益率持平于约4.86%,30年期约5.25%,2年期降1个基点至约4.73%。CME FedWatch显示联储局1月加息25个基点的概率为85%。周一股市(银行与科技股下挫)的抛售把资金推向债市,2、10、30年期收益率当天各降3个基点。市场接下来关注预计按月下降0.2%的11月生产者物价指数,以及周三的零售销售。",
+   "en": "In early Tuesday trade the 10-year Treasury yield was flat at about 4.86%, the 30-year at about 5.25% and the 2-year down 1 basis point to about 4.73%. CME FedWatch shows an 85% chance of a 25-basis-point Fed hike in January. Monday's equity sell-off, led by banks and tech, pushed investors into bonds, with the 2-, 10- and 30-year yields each falling 3 basis points. Attention now turns to November producer prices, expected down 0.2% on the month, and Wednesday's retail sales."
+  },
+  "dda": {
+   "zh": "利率预期高企时市场可能更波动。定期定额不依赖预测利率,每月投入,可能在不同价位累积单位,是长期投资者常用的纪律。",
+   "en": "When rate expectations are high, markets may be more volatile. DDA does not depend on forecasting rates; investing monthly may accumulate units at different prices, a discipline long-term investors commonly use."
+  },
+  "prs": {
+   "zh": "高利率环境有时也让储蓄与固定收益的回报更受关注。对于退休规划,重点仍是长期持续供款PRS,并可善用每年最高RM3,000的税务减免。",
+   "en": "Higher rates can draw more attention to the returns on savings and fixed income. For retirement, the focus remains steady long-term PRS contributions and the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "利率与通胀数据公布前后市场可能波动,单笔资金可以考虑分阶段投入以分散时机风险,并确认自己的期限与风险承受度。",
+   "en": "Markets may swing around rate and inflation data, so a lump sum may be phased in to spread timing risk, while confirming your time horizon and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国收益率高企与进一步加息的预期,可能影响令吉与外资对马来西亚国债(MGS)的兴趣;一般而言,债券价格与收益率反向变动,国家银行的OPR走向与国内通胀仍是马来西亚债券基金的核心。",
+   "en": "High US yields and further expected hikes may affect the ringgit and foreign appetite for MGS. Bond prices generally move inversely to yields, and Bank Negara's OPR path and domestic inflation remain central to Malaysian bond funds."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-14-m0",
   "kind": "summary",
   "time": "2026-12-14T09:00:00+08:00",
