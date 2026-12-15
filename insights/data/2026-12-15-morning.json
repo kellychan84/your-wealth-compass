@@ -1,0 +1,295 @@
+[
+ {
+  "id": "2026-12-15-m0",
+  "kind": "summary",
+  "time": "2026-12-15T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股周一回落约1%,甲骨文财报后市场聚焦AI投资回报;富时隆综指连跌十天",
+   "en": "Wall Street slips about 1% Monday ahead of Oracle's results; the FBM KLCI falls for a tenth straight session"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "≈6,985",
+    "change": "-1.15%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "≈23,309",
+    "change": "-1.18%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,523.67",
+    "change": "-0.53%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "布伦特原油",
+     "en": "Brent crude"
+    },
+    "value": "$85.49",
+    "change": "+0.85%",
+    "dir": "up"
+   }
+  ],
+  "points": [
+   {
+    "zh": "周一标普500跌约1.15%、纳指跌约1.18%,道指跌约1%;10年期美债收益率回落约5个基点至约4.88%。",
+    "en": "On Monday the S&P 500 fell about 1.15%, the Nasdaq about 1.18% and the Dow about 1%; the 10-year Treasury yield eased roughly 5 basis points to about 4.88%."
+   },
+   {
+    "zh": "甲骨文收市后公布财报:云基础设施收入增长146%,但自由现金流为负244亿美元,市场关注AI投入的回报。",
+    "en": "Oracle reported after the close: cloud infrastructure revenue rose 146%, yet free cash flow was negative $24.4 billion, keeping the focus on returns from AI spending."
+   },
+   {
+    "zh": "富时隆综指收1,523.67点,连续第十个交易日下跌;令吉兑美元报4.1751。",
+    "en": "The FBM KLCI closed at 1,523.67, a tenth straight losing session; the ringgit was at 4.1751 per dollar."
+   }
+  ],
+  "takeaway": {
+   "zh": "市场一边担心AI投资的融资压力,一边预期联储局继续加息。信托基金顾问提醒:波动期间,先回头确认自己的目标、年期和风险承受度,比追着每日涨跌更重要。",
+   "en": "Markets are weighing funding pressure on AI spending against expectations of more Fed hikes. Your unit trust consultant would remind you that in volatile weeks, revisiting your goals, time horizon and risk tolerance matters more than chasing daily moves."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-14-221423836.html"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-14-215750560.html"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/14/selling-pressure-keeps-fbm-klci-in-the-red-for-10th-straight-day"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-m1",
+  "time": "2026-12-15T09:00:00+08:00",
+  "tags": [
+   "us"
+  ],
+  "title": {
+   "zh": "美股周一回落:标普500与纳指跌约1.2%,道指跌约1%,美债收益率回落至约4.88%",
+   "en": "Wall Street retreats Monday: S&P 500 and Nasdaq down about 1.2%, Dow down about 1%, 10-year yield eases to about 4.88%"
+  },
+  "analysis": {
+   "zh": "周一收盘,标普500跌约1.1%至约6,988点,纳指跌约1.2%至约23,309点,道指跌约1.0%至约48,500点,早盘的涨幅在尾盘消失。特斯拉因中国扩大FSD功能涨约3.8%,波音因777X发动机修正方案未通过验证测试跌约5.4%。10年期美债收益率回落约5个基点至约4.88%,现货黄金跌约1.6%至约3,684美元。就像一场马拉松的中段,选手没有倒下,只是步伐放慢了。",
+   "en": "At Monday's close the S&P 500 fell about 1.1% to near 6,988, the Nasdaq about 1.2% to near 23,309 and the Dow about 1.0% to near 48,500, erasing an early gain. Tesla rose about 3.8% on reports of expanded Full Self-Driving in China, while Boeing fell about 5.4% after a proposed 777X engine fix failed validation testing. The 10-year Treasury yield fell about five basis points to roughly 4.88% and gold dropped about 1.6% to about $3,684. It is like the middle of a marathon: runners have not fallen, they have simply slowed."
+  },
+  "dda": {
+   "zh": "单日回落不改变定期定额的节奏。DDA每月投入,可能在不同价位买到单位,有助于平滑入市时机的风险。",
+   "en": "One day's pullback does not change the rhythm of DDA. Investing every month may buy units at different price levels and helps smooth timing risk."
+  },
+  "prs": {
+   "zh": "退休储蓄通常以数十年计,周一的跌幅影响有限。保持稳定供款,并可善用PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement saving usually spans decades, so Monday's dip matters little. Steady contributions and the PRS tax relief of up to RM3,000 a year are worth using."
+  },
+  "lump": {
+   "zh": "连续回落的市场里,单笔资金可以考虑分阶段投入以分散时机风险,同时检查组合是否过度集中在单一主题,并对照目标与风险承受度。",
+   "en": "In a choppy market, a lump sum may be phased in to spread timing risk, while checking concentration in any single theme and matching the amount to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美债收益率回落可能稍微缓解令吉与外资流向的压力,对马来西亚国债(MGS)与企业债、伊斯兰债券通常是温和的利好;债券仍是组合的平衡者。",
+   "en": "Easing US yields may slightly relieve pressure on the ringgit and foreign flows, which is generally a mild positive for Malaysian MGS, corporate bonds and sukuk; bonds remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-14-221423836.html"
+  }
+ },
+ {
+  "id": "2026-12-15-m2",
+  "time": "2026-12-15T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "甲骨文财报:云基础设施收入增长146%,但自由现金流为负244亿美元",
+   "en": "Oracle results: cloud infrastructure revenue up 146%, but free cash flow negative $24.4 billion"
+  },
+  "analysis": {
+   "zh": "甲骨文公布财年第二季度:收入增长38%至221亿美元,比公司指引高出近10亿美元;云基础设施收入增长146%至100亿美元;新增云合约420亿美元,在手合约收入达6,380亿美元。不过自由现金流为负244亿美元,公司已通过股票与债券融资200亿美元,并计划2027财年资本开支900亿至950亿美元。订单像是满手的预订单,但厨房扩建要花很多钱,市场要看的是何时赚回来。",
+   "en": "Oracle reported fiscal Q2 revenue up 38% to $22.1 billion, nearly $1 billion above guidance; cloud infrastructure revenue rose 146% to $10 billion; new cloud contracts totaled $42 billion and contracted backlog reached $638 billion. Free cash flow, however, was negative $24.4 billion, the company raised $20 billion through stock and bond offerings and plans fiscal 2027 capital spending of $90 billion to $95 billion. It is like a restaurant with a full book of reservations that is paying heavily to expand the kitchen: the market wants to see when it pays back."
+  },
+  "dda": {
+   "zh": "科技龙头的财报提醒我们:好故事不等于没有波动。DDA分批投入,可能让你在情绪起伏中不必猜测时机。",
+   "en": "Big-tech earnings are a reminder that a good story does not mean no volatility. Regular DDA investing may spare you from guessing the timing amid shifting sentiment."
+  },
+  "prs": {
+   "zh": "许多退休基金组合都会间接持有大型科技股。从退休规划角度,可以留意自己的信托基金是否过度依赖单一主题,并保持稳定供款。",
+   "en": "Many retirement portfolios hold large tech stocks indirectly. From a retirement angle, check whether your unit trusts depend heavily on one theme, and keep contributions steady."
+  },
+  "lump": {
+   "zh": "AI主题近期波动较大。单笔投资可以先检查自己在科技与AI上的集中程度,再决定是否分阶段进场,并以目标与风险承受度为准。",
+   "en": "The AI theme has been volatile lately. For a lump sum, first check how concentrated you are in tech and AI, then consider phasing in, guided by your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "甲骨文大举发债融资,显示企业债市场对AI基建融资的需求。马来西亚债券基金受影响较间接,主要还是看美债收益率与国家银行OPR。",
+   "en": "Oracle's heavy debt and equity raising shows how much AI build-out is leaning on capital markets. The effect on Malaysian bond funds is indirect; US yields and Bank Negara's OPR matter more."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-14-215750560.html"
+  }
+ },
+ {
+  "id": "2026-12-15-m3",
+  "time": "2026-12-15T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "数据中心概念股承压:IREN披露60亿美元资金缺口,股价跌4.31%",
+   "en": "Data-centre stocks under pressure: IREN discloses a $6 billion funding gap and falls 4.31%"
+  },
+  "analysis": {
+   "zh": "IREN周一收于11.54美元,跌4.31%,成交量约8,380万股,比三个月均量高约31%。公司在财季业绩中披露60亿美元资金缺口,并把年化收入超过40亿美元的目标由2026年底推迟到2027年1月。同业Core Scientific跌4.91%、Applied Digital跌3.05%。文章指出联储局本月加息,令数据中心建设的融资更昂贵。",
+   "en": "IREN closed at $11.54, down 4.31%, on volume of 83.8 million shares, about 31% above its three-month average. In its quarterly results it disclosed a $6 billion funding gap and pushed its target of more than $4 billion in annualized run-rate revenue from the end of 2026 to January 2027. Peers Core Scientific fell 4.91% and Applied Digital 3.05%. The article notes the Fed's rate hike this month makes data-centre debt more expensive."
+  },
+  "dda": {
+   "zh": "个股风险高的主题,正是信托基金分散投资的价值所在。DDA定期投入也让你不必为单一公司的消息做决定。",
+   "en": "Single-stock themes like this show the value of diversification inside a unit trust. DDA also means you do not need to react to one company's news."
+  },
+  "prs": {
+   "zh": "退休资金的重点是长期稳健。留意所持基金的主题集中度,避免把退休目标押在单一热门概念上,同时可使用PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement money is about long-term steadiness. Watch the theme concentration of your funds and avoid tying retirement goals to one hot concept; the PRS tax relief of up to RM3,000 a year also remains available."
+  },
+  "lump": {
+   "zh": "资金成本上升时,高杠杆的成长主题往往更敏感。单笔资金可以分阶段投入,并先确认这笔钱的用途与可承受的波动。",
+   "en": "When funding costs rise, highly leveraged growth themes are usually more sensitive. A lump sum may be phased in, after confirming what the money is for and how much volatility you can accept."
+  },
+  "bond": {
+   "zh": "融资成本上升的叙事,与联储局加息有关。对马来西亚债券基金而言,美国利率走势通常会通过令吉与外资流向间接影响MGS和企业债。",
+   "en": "The rising funding cost story ties back to Fed hikes. For Malaysian bond funds, US rate moves usually reach MGS and corporate bonds indirectly through the ringgit and foreign flows."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-14-230543502.html"
+  }
+ },
+ {
+  "id": "2026-12-15-m4",
+  "time": "2026-12-15T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "油价进入熊市:WTI收77.20美元,较10月30日高位跌约25.9%",
+   "en": "Oil enters a bear market: WTI settles at $77.20, about 25.9% below its Oct. 30 close"
+  },
+  "analysis": {
+   "zh": "周五WTI收于77.20美元,单日跌5.75%,布伦特收84.77美元,跌6.0%;WTI已比10月30日收盘的104.12美元低约25.9%。文章列出的原因包括对AI热潮的疑虑、联储局进一步收紧的预期、供应前景充足,以及假期前交投清淡;霍尔木兹海峡的船只受袭传闻则被多数交易员忽略。周日重开时WTI报77.55美元。油价像一个不断下滑的指针,告诉我们市场正在担心需求。",
+   "en": "On Friday WTI settled at $77.20, down 5.75%, and Brent at $84.77, down 6.0%; WTI is about 25.9% below its Oct. 30 close of $104.12. The article cites doubts about the AI boom, expectations of further Fed tightening, a robust supply outlook and thin pre-holiday trading, while traders largely ignored reports of tankers hit in the Strait of Hormuz. WTI traded at $77.55 when it reopened Sunday. A falling oil price is like a gauge showing the market worrying about demand."
+  },
+  "dda": {
+   "zh": "油价下跌有助于降低运输与生产成本,长期可能缓解通胀。定期定额不需要因油价波动而改变节奏。",
+   "en": "Lower oil can reduce transport and production costs and may ease inflation over time. DDA does not need to change its rhythm because of oil swings."
+  },
+  "prs": {
+   "zh": "较低的通胀有利于保护退休储蓄的购买力。退休规划仍应以长期为主,稳定供款并善用PRS税务减免。",
+   "en": "Lower inflation helps protect the purchasing power of retirement savings. Planning should stay long-term, with steady contributions and the PRS tax relief."
+  },
+  "lump": {
+   "zh": "能源相关板块波动较大。单笔投资可检查组合里能源或周期性行业的占比,并分阶段投入以分散时机风险。",
+   "en": "Energy-related sectors can be volatile. For a lump sum, check exposure to energy or cyclical sectors and consider phasing in to spread timing risk."
+  },
+  "bond": {
+   "zh": "油价走低可能降低通胀压力,对国家银行OPR与马来西亚债券基金通常偏正面;不过马来西亚是产油国,油价下跌也可能影响财政收入。",
+   "en": "Lower oil may reduce inflation pressure, which is generally mildly positive for Bank Negara's OPR outlook and Malaysian bond funds; but Malaysia is an oil producer, so lower prices may also affect fiscal revenue."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-now-bear-market-120209155.html"
+  }
+ },
+ {
+  "id": "2026-12-15-m5",
+  "time": "2026-12-15T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "联储局加息预期升温:CME FedWatch显示1月再加息概率升至85%",
+   "en": "Fed hike expectations build: CME FedWatch puts the chance of another January hike at 85%"
+  },
+  "analysis": {
+   "zh": "FxPro分析师指出,包括理事沃勒在内的联储局官员已暗示1月和3月都可能加息,9月和12月已经加息。CME FedWatch工具显示1月底再加息的概率为85%,一周前为69%。美元指数约105.5,10年期美债收益率约4.90%。这就像天气预报把下雨概率从七成调高到近九成,出门带伞的人会更多。",
+   "en": "FxPro analyst Alexander Kuptsikevich notes that Fed officials, including Governor Christopher Waller, signalled hikes in both January and March, after hikes in September and December. The CME FedWatch Tool puts the chance of another hike at the end of January at 85%, up from 69% a week earlier. The Dollar Index is around 105.5 and the 10-year Treasury yield about 4.90%. It is like a forecast raising the chance of rain from about 70% to almost 90%: more people bring an umbrella."
+  },
+  "dda": {
+   "zh": "利率预期变化会带来市场波动,但定期定额的纪律不变。DDA每月投入,可能在高低价位都买到单位。",
+   "en": "Shifts in rate expectations bring volatility, but DDA discipline stays the same. Monthly investing may buy units at both higher and lower prices."
+  },
+  "prs": {
+   "zh": "加息环境下,退休储蓄的实际回报要看长期。持续供款,并可使用PRS每年最高RM3,000的税务减免。",
+   "en": "In a hiking environment, what matters for retirement savings is the long run. Keep contributing and consider the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "利率上升时,成长型股票往往更敏感。单笔资金可以分阶段投入,并核对自己的风险承受度与资金用途。",
+   "en": "When rates rise, growth stocks are usually more sensitive. A lump sum may be phased in, after checking your risk tolerance and what the money is for."
+  },
+  "bond": {
+   "zh": "美元走强与美国加息可能令令吉承压、外资流向变化,进而影响马来西亚国债与企业债;债券基金仍可在组合中扮演平衡角色,但要留意利率风险。",
+   "en": "A stronger dollar and US hikes may pressure the ringgit and shift foreign flows, affecting Malaysian MGS and corporate bonds; bond funds can still balance a portfolio, but interest-rate risk deserves attention."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/analysis/the-fed-is-doing-the-dollars-heavy-lifting-200693533"
+  }
+ },
+ {
+  "id": "2026-12-15-m6",
+  "time": "2026-12-15T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指连跌十天:收1,523.67点,错过亚洲股市反弹",
+   "en": "FBM KLCI falls for a tenth straight day to 1,523.67, missing Asia's rebound"
+  },
+  "analysis": {
+   "zh": "周一富时隆综指下跌8.17点或0.53%,收1,523.67点,盘中高低位为1,535.42与1,520.51点;成交量22.3亿股、价值17.3亿令吉,下跌股473只、上涨385只。MSCI亚洲(日本除外)指数同日升0.73%,美元接近21个月高位。令吉兑美元报4.1751,年初至今下跌2.94%。大马股市连续十天下跌,像一位只顾低头赶路的人,没跟上同行者的节奏。",
+   "en": "On Monday the FBM KLCI fell 8.17 points, or 0.53%, to 1,523.67, ranging between 1,535.42 and 1,520.51; volume was 2.23 billion shares worth RM1.73 billion, with 473 decliners and 385 gainers. MSCI's Asia ex-Japan index rose 0.73% and the dollar was near a 21-month high. The ringgit was at 4.1751 per dollar, down 2.94% year-to-date. Ten straight losing sessions leave Bursa like a walker who kept their head down and missed the group's pace."
+  },
+  "dda": {
+   "zh": "连续下跌的市场里,DDA每月定额投入,可能在较低的价位累积更多单位,这是长期投资者常用的纪律。",
+   "en": "In a falling market, monthly DDA may accumulate more units at lower prices, a discipline long-term investors commonly use."
+  },
+  "prs": {
+   "zh": "退休规划以十年计,短期的连跌不应改变长期计划。持续供款PRS,并善用每年最高RM3,000的税务减免。",
+   "en": "Retirement planning is measured in decades, so a short losing streak should not change the long-term plan. Keep contributing to PRS and use the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "本地市场走弱时,单笔资金可以分阶段投入以分散时机风险,同时检查本地与海外配置是否符合自己的目标与风险承受度。",
+   "en": "When the local market weakens, a lump sum may be phased in to spread timing risk, while checking that your local and overseas mix suits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "令吉走弱与美元强势可能影响外资对马来西亚国债(MGS)的兴趣;国家银行的OPR走向与通胀仍是债券基金的重点,债券通常能在股市下跌时发挥平衡作用。",
+   "en": "A weaker ringgit and strong dollar may affect foreign appetite for MGS; Bank Negara's OPR path and inflation remain key for bond funds, which generally help balance a portfolio when equities fall."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/14/selling-pressure-keeps-fbm-klci-in-the-red-for-10th-straight-day"
+  }
+ }
+]
