@@ -2,6 +2,305 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-12-17-m0",
+  "kind": "summary",
+  "time": "2026-12-17T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股周三反弹,芯片股领涨;台股盘中暴跌后收涨2.12%,金价受加息预期压制",
+   "en": "Wall Street rebounds on chips; Taiex closes up 2.12% after an intraday plunge; gold pressured by hike bets"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "道琼斯",
+     "en": "Dow Jones"
+    },
+    "value": "47,916.42",
+    "change": "+0.43%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq"
+    },
+    "value": "23,448.50",
+    "change": "+1.48%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "台湾加权指数",
+     "en": "Taiex"
+    },
+    "value": "36,866.52",
+    "change": "+2.12%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "现货黄金",
+     "en": "Spot gold"
+    },
+    "value": "$3,658.73",
+    "change": "-1.2%",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "周三美股反弹,道指涨约0.4%、纳指涨约1.5%;美中据称同意在芯片领域合作,美光涨逾7%,将于周四收市后公布财报。",
+    "en": "US stocks rebounded Wednesday, with the Dow up about 0.4% and the Nasdaq about 1.5%; the US and China reportedly agreed to cooperate on chips and Micron jumped over 7% ahead of earnings after the bell Thursday."
+   },
+   {
+    "zh": "美元升至2025年3月以来高位,加息预期压低现货金价;伊朗攻击商船与美国库存下降推动WTI升至78.83美元。",
+    "en": "The dollar hit its highest since March 2025 and hike bets pushed spot gold lower; Iranian ship attacks and a US inventory draw lifted WTI to $78.83."
+   },
+   {
+    "zh": "台股盘中重挫逾1,250点后收涨2.12%;马股连跌11天,外资周二净流出约3.945亿令吉。",
+    "en": "The Taiex closed up 2.12% after plunging over 1,250 points intraday; the KLCI has fallen 11 sessions in a row, with Tuesday's foreign net outflow about RM394.5 million."
+   }
+  ],
+  "takeaway": {
+   "zh": "一天的反弹不等于风向改变,联储局加息预期、AI估值和地缘消息仍在。信托基金顾问提醒:先回头确认自己的目标、年期和风险承受度,再谈进出,会比追着每天的涨跌更踏实。",
+   "en": "One day's rebound does not mean the wind has changed: Fed hike expectations, AI valuations and geopolitical headlines remain. Your 信托基金顾问 suggests first re-checking your goals, time horizon and risk tolerance before thinking about moves; that is steadier than chasing daily swings."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202612160015"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/16/bleeding-continues-on-bursa-as-foreign-funds-exit"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-m1",
+  "time": "2026-12-17T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "美股周三反弹:芯片股领涨,美光涨逾7%,美中同意在芯片领域合作",
+   "en": "Wall Street rebounds Wednesday: chip stocks lead, Micron jumps over 7% as US and China agree to cooperate on chips"
+  },
+  "analysis": {
+   "zh": "周三道指涨约0.4%、纳指涨约1.5%,标普500涨约1.1%至1.2%。中国官媒称美中领导人晚宴后同意在芯片领域合作,但细节不多,芯片股随即领涨;美光涨逾7%,将于周四收市后公布财报。不过英伟达仍较10月高点低约50%,联储局上周加息25个基点、预测明年还有加息,美元升至2025年3月以来高位。好比雨后放晴一两天,天气是否真的转好,还要再观察。",
+   "en": "On Wednesday the Dow rose about 0.4%, the Nasdaq about 1.5% and the S&P 500 about 1.1% to 1.2%. After Chinese state media said the US and China agreed to cooperate in the chip sector following a leaders' dinner, chip stocks led the rally, though details were thin; Micron jumped more than 7% ahead of earnings due Thursday after the bell. Nvidia is still roughly 50% below its October peak, the Fed raised rates 25 basis points last week with more hikes projected next year, and the dollar hit its highest since March 2025. It is like a sunny day or two after heavy rain: too early to say the weather has truly changed."
+  },
+  "dda": {
+   "zh": "单日反弹不代表趋势转向。DDA每月固定投入的好处,是不必猜测哪一天是低点,可能在不同价位累积单位。",
+   "en": "One day's rebound does not mean the trend has turned. The benefit of monthly DDA is that you do not need to guess the low, and it may accumulate units at different prices."
+  },
+  "prs": {
+   "zh": "退休规划以数十年计,近几周的大幅波动通常只是长路上的一段。可以检视供款是否按时,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning runs over decades, so recent big swings are usually one stretch of a long road. Check contributions are on schedule and make use of the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "反弹之后手上有单笔资金,可以了解分阶段投入如何分散时机风险,同时检查组合是否过度集中在AI或美国科技单一主题,并对照目标与风险承受度。",
+   "en": "If you hold a lump sum after a rebound, it helps to understand how phasing in may spread timing risk, while checking whether the portfolio is concentrated in AI or US tech and matching it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国加息预期与强势美元可能影响令吉和外资流向,进而影响马来西亚国债(MGS)、企业债与伊斯兰债券的价格;股市大起大落时,债券基金通常仍是组合的平衡者。",
+   "en": "US rate-hike expectations and a strong dollar may affect the ringgit and foreign flows, and in turn prices of Malaysian MGS, corporate bonds and sukuk; when equities swing, bond funds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+  }
+ },
+ {
+  "id": "2026-12-17-m2",
+  "time": "2026-12-17T09:00:00+08:00",
+  "tags": [
+   "commodities",
+   "fed"
+  ],
+  "title": {
+   "zh": "美联储加息预期加美元走强,现货金价周三跌至约每盎司3,659美元",
+   "en": "Fed hike bets and a stronger dollar push spot gold down to about $3,659 an ounce on Wednesday"
+  },
+  "analysis": {
+   "zh": "美元指数升0.8%至106.58,为2025年3月初以来高位,11月零售销售核心项目增0.7%、高于预期的0.4%,强化了联储局继续加息的预期。现货金价一度跌1.2%至每盎司3,658.73美元。联储局今年已加息两次,并预测2027年至少再加息两次;纽约联储主席威廉斯说,要让通胀回到2%目标,可能还需要加息。黄金不生息,利率越高,持有它的机会成本就越高。",
+   "en": "The dollar index rose 0.8% to 106.58, its highest since early March 2025, and November retail sales control group rose 0.7% versus a 0.4% forecast, reinforcing expectations of more Fed hikes. Spot gold fell as much as 1.2% to $3,658.73 an ounce. The Fed has hiked twice this year and projects at least two more in 2027; New York Fed President John Williams said further hikes would likely be needed to return inflation to 2%. Gold pays no interest, so the higher rates go, the higher the opportunity cost of holding it."
+  },
+  "dda": {
+   "zh": "黄金价格短期受利率和美元左右,波动不小。DDA定期投入的做法,可以让不同资产的波动在长期中互相平衡,而不必押注某一天的价格。",
+   "en": "Gold prices swing with rates and the dollar in the short run. Regular DDA investing lets the ups and downs of different assets balance out over time, without betting on any single day's price."
+  },
+  "prs": {
+   "zh": "退休储蓄追求的是长期稳健,而非追逐单一资产的短期涨跌。可以趁机检视退休组合的资产配置是否仍符合年期与目标,并留意PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement saving aims for long-term steadiness rather than chasing one asset's short-term moves. It is a good moment to check that your retirement mix still fits your horizon and goals, and to note the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "看到金价回落想一次性入场前,可以先了解分阶段投入如何分散时机风险,并检查组合里黄金等单一主题的比重是否过高,对照自己的目标与风险承受度。",
+   "en": "Before putting in a lump sum after a gold pullback, it helps to understand how phasing in may spread timing risk, check whether gold or any single theme weighs too much in the portfolio, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "联储局继续加息的预期可能推高美债收益率,并影响令吉与外资流向;国家银行的OPR走向和通胀数据,是观察马来西亚国债(MGS)与伊斯兰债券价格的关键。",
+   "en": "Expectations of further Fed hikes may lift Treasury yields and affect the ringgit and foreign flows; Bank Negara's OPR path and inflation data are key to how Malaysian MGS and sukuk prices may move."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837"
+  }
+ },
+ {
+  "id": "2026-12-17-m3",
+  "time": "2026-12-17T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "伊朗攻击商船、美国原油库存意外下降,WTI周四亚洲早盘升0.6%至78.83美元",
+   "en": "Iranian ship attacks and a surprise US crude draw lift WTI 0.6% to $78.83 in Thursday Asian trade"
+  },
+  "analysis": {
+   "zh": "伊朗扩大对中东商船的攻击,至少四艘船向英国海事贸易组织通报遭袭;美国能源信息署称,截至12月11日当周原油库存减少210万桶,而分析师原本预期增加210万桶。WTI周三收涨3%,周四亚洲早盘再涨0.6%至每桶78.83美元,此前周二才触及四个月低点。不过中东出口流量已接近战前水平,国际能源署也预计2027年全球供应仍有过剩,涨幅可能受限。",
+   "en": "Iran has broadened attacks on commercial vessels in the Middle East, with at least four ships reporting attacks to the UK Maritime Trade Operations agency. The EIA said US crude stocks fell 2.1 million barrels in the week to December 11, against a forecast 2.1 million barrel rise. WTI settled 3% higher Wednesday and rose another 0.6% to $78.83 a barrel in Asian trade Thursday, after touching four-month lows on Tuesday. Still, Middle East export flows are close to pre-war levels and the IEA expects a 2027 supply surplus, which may cap gains."
+  },
+  "dda": {
+   "zh": "油价大幅波动时,更能体会DDA纪律的价值:每月固定投入,可能在不同价位累积单位,而不必猜测能源价格的方向。",
+   "en": "When oil swings sharply, the value of DDA discipline shows: investing a fixed amount monthly may accumulate units at different prices without guessing the direction of energy prices."
+  },
+  "prs": {
+   "zh": "油价影响通胀,通胀影响退休后的生活成本。规划退休目标时,可以把物价上涨的因素考虑进去,并善用PRS每年最高RM3,000的税务减免。",
+   "en": "Oil affects inflation, and inflation affects living costs in retirement. When planning retirement goals, allow for rising prices, and make use of the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "能源价格受地缘风险推动时消息多变,单笔资金可以先了解分阶段投入如何分散时机风险,并检查组合是否过度集中在能源或单一主题。",
+   "en": "When energy prices are driven by geopolitical headlines, a lump sum may benefit from understanding how phasing in spreads timing risk, and from checking whether the portfolio is over-concentrated in energy or any one theme."
+  },
+  "bond": {
+   "zh": "油价上升可能推高通胀预期,进而影响马来西亚国债(MGS)与企业债的收益率和国家银行对OPR的判断;对马来西亚这个产油国,油价也牵涉国家收入与令吉。债券基金在组合中通常扮演稳定的角色。",
+   "en": "Higher oil may lift inflation expectations, affecting Malaysian MGS and corporate bond yields and Bank Negara's view on the OPR; as an oil producer, Malaysia also sees effects on national revenue and the ringgit. Bond funds generally play a steadying role in a portfolio."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350"
+  }
+ },
+ {
+  "id": "2026-12-17-m4",
+  "time": "2026-12-17T09:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台股盘中暴跌逾1,250点后收涨2.12%至36,866.52,台积电收2,020新台币",
+   "en": "Taiex closes up 2.12% at 36,866.52 after plunging over 1,250 points intraday; TSMC ends at NT$2,020"
+  },
+  "analysis": {
+   "zh": "受前一晚美股下跌和AI发展疑虑拖累,台股周三一度重挫逾1,250点,最低见34,847.88点,随后大幅反弹,收涨764.46点或2.12%至36,866.52点,成交额8,646.2亿新台币。台积电盘中低见1,960新台币,收2,020新台币、涨1.00%,占台股总市值逾四成。交易商推测是国家金融稳定基金入场护盘。当日盘中的剧烈摆动,也提醒我们单一行业占比高的市场,波动会比较大。",
+   "en": "Dragged by Wall Street losses overnight and worries over AI development, the Taiex plunged more than 1,250 points at one stage on Wednesday, hitting 34,847.88, before rebounding to close up 764.46 points, or 2.12%, at 36,866.52 on turnover of NT$864.62 billion. TSMC dipped to NT$1,960 intraday and closed at NT$2,020, up 1.00%; it makes up over 40 percent of the market's value. Dealers suspect the National Financial Stabilization Fund stepped in. The wild intraday swing is a reminder that markets dominated by one sector can be more volatile."
+  },
+  "dda": {
+   "zh": "单一公司占比很高的市场,波动往往更大。DDA定期投入配合分散的基金,可能有助降低对单一主题的依赖。",
+   "en": "Markets dominated by a single company tend to swing more. Regular DDA investing through diversified funds may help reduce reliance on any one theme."
+  },
+  "prs": {
+   "zh": "退休组合是长跑,看到科技股一日大起大落时,可以回头确认自己的基金是否分散于不同地区和行业,并留意PRS每年最高RM3,000的税务减免。",
+   "en": "A retirement portfolio is a long run. When tech swings wildly in a day, check whether your funds are spread across regions and sectors, and note the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "对单笔资金而言,这类盘中剧烈波动说明时机很难预测;可以了解分阶段投入的原理,并检查组合在芯片与AI主题上的集中度是否与自己的风险承受度相符。",
+   "en": "For a lump sum, an intraday swing like this shows timing is hard to predict; understand how phasing in works, and check whether your exposure to chips and AI matches your risk tolerance."
+  },
+  "bond": {
+   "zh": "亚洲科技股波动对马来西亚债券的直接影响有限,但若引发外资避险,可能影响令吉和马来西亚国债(MGS)与伊斯兰债券的资金流向;债券基金通常是股市波动时的平衡者。",
+   "en": "The direct effect of Asian tech swings on Malaysian bonds is limited, but if they trigger risk aversion by foreign investors, they may affect the ringgit and flows into MGS and sukuk; bond funds are generally a balancer when equities swing."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612160015"
+  }
+ },
+ {
+  "id": "2026-12-17-m5",
+  "time": "2026-12-17T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指连跌11天后外资持续撤出,周二净流出约3.945亿令吉,分析师倾向防御型股票",
+   "en": "FBM KLCI's 11-session losing run meets continued foreign selling: Tuesday net outflow about RM394.5 million, analysts favour defensives"
+  },
+  "analysis": {
+   "zh": "马股在周三早盘一度跌6.42点至1,516.18点,此前指数已连续11个交易日收跌。Apex证券指周二外资净流出3.945亿令吉,并预期外资仍会继续撤出,不过本地机构的买盘起到缓冲作用。美国11月核心生产者物价上涨0.4%、高于预期的0.2%,加剧通胀忧虑;英伟达也跌至今年新低。Apex表示将继续保持选择性,偏好盈利可见度较高的防御型股票。这是早盘报道,并非收盘价。",
+   "en": "Bursa fell 6.42 points to 1,516.18 in early trade on Wednesday, after 11 straight negative closes. Apex Securities put Tuesday's foreign net outflow at RM394.5 million and expects foreign funds to keep exiting, with local institutional buying cushioning the index. US core producer prices rose 0.4% in November versus a 0.2% forecast, fuelling inflation fears, and Nvidia fell to a new 2026 low. Apex said it will stay selective, favouring defensive names with earnings visibility. This is an early-trade report, not a closing price."
+  },
+  "dda": {
+   "zh": "连跌之时,更需要纪律。DDA每月固定投入马来西亚或区域基金,可能在较低价位累积更多单位,而不必猜测何时见底。",
+   "en": "A long losing run is when discipline matters most. Monthly DDA into Malaysian or regional funds may accumulate more units at lower prices without guessing the bottom."
+  },
+  "prs": {
+   "zh": "退休规划着眼十年、二十年之后,本地市场短期的外资进出只是其中一个因素。可以确认PRS供款是否按时,并善用每年最高RM3,000的税务减免。",
+   "en": "Retirement planning looks ten or twenty years ahead, and short-term foreign flows are only one factor. Check your PRS contributions are on schedule and make use of the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "手上有单笔资金时,可以了解分阶段投入如何分散时机风险,并检查是否过度集中在单一市场或行业,与自己的目标和风险承受度对照。",
+   "en": "If you hold a lump sum, understand how phasing in may spread timing risk, check you are not over-concentrated in one market or sector, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "外资持续流出可能令令吉承压,并影响马来西亚国债(MGS)与伊斯兰债券的外资持有;不过本地机构资金通常提供一定支撑。股市承压时,债券基金一般发挥平衡组合的作用。",
+   "en": "Continued foreign outflows may pressure the ringgit and foreign holdings of MGS and sukuk, though local institutional money generally provides some support. When equities are under pressure, bond funds usually help balance a portfolio."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/16/bleeding-continues-on-bursa-as-foreign-funds-exit"
+  }
+ },
+ {
+  "id": "2026-12-17-m6",
+  "time": "2026-12-17T09:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "港股周三回落0.8%,投资者聚焦特朗普与习近平会面;内地光通信、机器人板块上涨",
+   "en": "Hong Kong dips 0.8% Wednesday as investors watch the Trump–Xi meeting; mainland optical, robot and chip sub-indexes rise"
+  },
+  "analysis": {
+   "zh": "恒指周三波动回落0.8%。特朗普与习近平在迈阿密G20峰会会面,背景是美国收紧对华先进芯片出口,新华社称双方同意在芯片领域合作,但没有给出细节。内地方面,沪深300升0.1%、上证综指跌0.15%、创业板指涨1.29%;光通信、机器人和芯片制造分板块涨1.9%至2.9%,中际旭创涨逾6%。市场正在观察贸易休战是否延长。",
+   "en": "The Hang Seng dipped 0.8% in a choppy Wednesday session. Trump and Xi met at the G20 summit in Miami amid tighter US curbs on advanced chip exports to China, and Xinhua said the two sides agreed to cooperate in the chip sector, without details. On the mainland, the CSI300 rose 0.1%, the Shanghai Composite fell 0.15% and the ChiNext rose 1.29%; optical transceiver, robot and chipmaking sub-indexes gained 1.9% to 2.9%, with Zhongji Innolight up over 6%. Markets are watching whether the trade truce is extended."
+  },
+  "dda": {
+   "zh": "政策消息反复时,不必频繁调整。DDA定期投入涵盖不同地区的基金,可能有助于分散单一市场的消息风险。",
+   "en": "When policy headlines flip-flop, there is no need to adjust often. Regular DDA into funds covering different regions may help spread single-market headline risk."
+  },
+  "prs": {
+   "zh": "退休储蓄的时间跨度很长,中美关系的起伏只是长期环境的一部分。可以检视组合的地区分布是否合理,并留意PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement saving has a long horizon, and US–China swings are one part of the long-term backdrop. Check that your regional spread is reasonable, and note the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "对于想了解中国或港股的单笔资金,可以先认识分阶段投入如何分散时机风险,并检查组合是否过度集中在单一市场,对照自己的目标与风险承受度。",
+   "en": "For a lump sum aimed at China or Hong Kong, first understand how phasing in may spread timing risk, check the portfolio is not over-concentrated in one market, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股和内地的波动对马来西亚债券的直接影响通常有限;中美关系若缓和,可能有利于区域情绪与令吉。债券基金通常是组合中的稳定部分。",
+   "en": "The direct effect of Hong Kong and mainland swings on Malaysian bonds is usually limited; easing US–China tensions may help regional sentiment and the ringgit. Bond funds are generally the steadier part of a portfolio."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/351570/China-stocks-wobble-HK-dips-as-investors-focus-on-US-China-talks"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-16-m0",
   "kind": "summary",
   "time": "2026-12-16T09:00:00+08:00",
