@@ -1,0 +1,215 @@
+[
+ {
+  "id": "2026-12-18-a1",
+  "time": "2026-12-18T17:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "美光财报超预期,但盘后股价仍跌逾7%",
+   "en": "Micron beats on earnings, yet shares still fall more than 7% after hours"
+  },
+  "analysis": {
+   "zh": "美光周四收市后公布财年第一季:营收636.1亿美元,调整后每股盈利39.93美元,均高于市场预期;下季营收指引约680亿美元。不过股价盘后跌超7%,分析指股价此前已大涨,好消息可能已反映在价格里。这像一场大家都期待满分的考试,考到95分也可能有人失望。",
+   "en": "After Thursday's close Micron reported fiscal Q1 revenue of $63.61 billion and adjusted EPS of $39.93, both above expectations, and guided next-quarter revenue to about $68 billion. Shares still fell more than 7% after hours, following a big run-up into the release, so much of the good news may already have been priced in. It is like an exam where everyone expected full marks: a 95 can still disappoint."
+  },
+  "dda": {
+   "zh": "单一公司的财报反应很难预测,这正是DDA的意义:每月定额投入,不必猜哪一天是高点或低点,可能在不同价位累积单位。",
+   "en": "How the market reacts to one company's results is hard to predict, which is the point of DDA: investing a fixed amount each month means you do not have to guess highs or lows, and may accumulate units at different prices."
+  },
+  "prs": {
+   "zh": "退休基金的时间跨度以数十年计,一家芯片公司的单日反应不必改变长期安排。可以趁机看看PRS基金持有多少科技股,并记得每年最高RM3,000的税务减免。",
+   "en": "Retirement money works over decades, so one chip maker's one-day reaction need not change the long-term plan. It is a good time to see how much technology your PRS funds hold, and to remember the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "AI与存储芯片股涨幅大时,波动也会放大。单笔资金可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在少数科技股,同时对照自己的目标与风险承受度。",
+   "en": "When AI and memory-chip stocks have run hard, swings are often larger too. With a lump sum, it helps to understand how phasing in may spread timing risk, check whether the portfolio leans on a few tech names, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "单家美国芯片公司的财报,对马来西亚国债(MGS)、企业债与伊斯兰债券的直接影响有限;债券价格主要看利率、通胀和令吉。科技股波动时,债券基金通常仍是组合的平衡者。",
+   "en": "One US chip maker's results have limited direct effect on Malaysian MGS, corporate bonds and sukuk, whose prices mainly follow interest rates, inflation and the ringgit. When tech stocks swing, bond funds generally remain a portfolio balancer."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+  }
+ },
+ {
+  "id": "2026-12-18-a2",
+  "time": "2026-12-18T17:00:00+08:00",
+  "tags": [
+   "us",
+   "fed"
+  ],
+  "title": {
+   "zh": "美股期货周五早段下滑,美光资本开支与加息忧虑拖累科技股",
+   "en": "US futures slip early Friday as Micron's spending plans and rate-hike worries weigh on tech"
+  },
+  "analysis": {
+   "zh": "据Investing.com报道,周五早段纳指100期货跌约1%,标普500期货跌约0.5%。美光预计2027财年上半年资本开支约240亿美元,接近其2026财年全年的273.7亿美元,令市场担忧AI投入的回报。报道同时提到,市场普遍预期联储局未来数月可能进一步加息(2026年已加息两次)。",
+   "en": "Investing.com reported Nasdaq 100 futures down about 1% and S&P 500 futures down about 0.5% in early Friday trade. Micron's forecast of about $24 billion in capital spending for the first half of fiscal 2027, close to its $27.37 billion for all of fiscal 2026, raised worries about returns on AI spending. The report also noted that markets widely expect further Fed hikes in the coming months, after two in 2026."
+  },
+  "dda": {
+   "zh": "周四大涨、周五期货又回落,正好说明短期涨跌难以预测。DDA每月固定投入,让你把注意力放在长期目标,而不是每天的指数。",
+   "en": "A big rally on Thursday followed by lower futures on Friday shows how hard short-term moves are to predict. Regular DDA lets you focus on long-term goals rather than the daily index."
+  },
+  "prs": {
+   "zh": "利率可能上升的环境下,可以了解自己的PRS基金里股票与债券的搭配是否仍符合退休年限与风险承受度。PRS每年最高RM3,000的税务减免也值得善用。",
+   "en": "If rates may keep rising, it helps to check whether the mix of equities and bonds in your PRS funds still fits your retirement horizon and risk tolerance. The PRS tax relief of up to RM3,000 a year is also worth using."
+  },
+  "lump": {
+   "zh": "利率预期变化时,成长型科技股往往更敏感。单笔投资者可以了解分阶段投入的原理、检查组合集中度,并确认资金用途与时间长短是否匹配。",
+   "en": "Growth-heavy tech stocks are often more sensitive when rate expectations shift. Lump-sum investors can understand how phasing in works, check portfolio concentration, and confirm the money's purpose and time horizon match."
+  },
+  "bond": {
+   "zh": "美国若继续加息,可能影响令吉和外资流向,进而牵动马来西亚国债与伊斯兰债券的收益率;国家银行的OPR走向也同样重要。债券基金在利率波动期通常仍有平衡组合的作用。",
+   "en": "If US rates keep rising, the ringgit and foreign flows may be affected, which can move Malaysian government bond and sukuk yields, alongside Bank Negara's OPR path. Bond funds generally still help balance a portfolio when rates are volatile."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970"
+  }
+ },
+ {
+  "id": "2026-12-18-a3",
+  "time": "2026-12-18T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "恒指周五跌0.6%收报22,006点,成交2,135亿港元",
+   "en": "Hang Seng falls 0.6% to close at 22,006 on Friday, turnover HK$213.5 billion"
+  },
+  "analysis": {
+   "zh": "The Standard报道,恒生指数周五收报22,006点,下跌133点或0.6%,成交额2,135亿港元。恒生科技指数持平于3,552点;上证指数涨0.1%至3,619点,深证成指跌0.8%至10,722点。恒指收市小幅下跌,而上证指数微升,内地与香港走势略有分歧。",
+   "en": "The Standard reported the Hang Seng Index closed at 22,006 on Friday, down 133 points or 0.6%, on turnover of HK$213.5 billion. The Hang Seng Tech Index was flat at 3,552, the Shanghai Composite rose 0.1% to 3,619 and the Shenzhen Component fell 0.8% to 10,722. Hong Kong ended lower while the Shanghai index edged up, a slight split between the two markets."
+  },
+  "dda": {
+   "zh": "港股与中国资产的波动通常比较大。DDA每月分批投入,可能帮助你在不同价位累积单位,减少押注某一天的压力。",
+   "en": "Hong Kong and China assets can be quite volatile. Regular DDA may help you accumulate units at different prices and reduces the pressure of picking one day."
+  },
+  "prs": {
+   "zh": "检视PRS基金的地区分布,看看亚洲与中国占多少,避免过度依赖单一市场,同时善用每年最高RM3,000的税务减免。",
+   "en": "Look at the regional spread of your PRS funds, including how much sits in Asia and China, to avoid relying on a single market, and use the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔投资者若持有较多中国或港股,可以了解分阶段投入如何分散时机风险,并留意地区集中度是否与风险承受度相符。",
+   "en": "A lump-sum investor with sizeable China or Hong Kong holdings can learn how phasing in may spread timing risk, and watch whether regional concentration fits their risk tolerance."
+  },
+  "bond": {
+   "zh": "港股单日小幅波动对马来西亚债市的直接影响有限,债券价格主要看利率、通胀与令吉。债券基金通常仍是分散股市风险的一环。",
+   "en": "A small one-day move in Hong Kong has limited direct effect on Malaysian bonds, whose prices mainly follow rates, inflation and the ringgit. Bond funds generally remain part of spreading equity risk."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/351753/Hang-Seng-Index-closes-above-22000-points-on-Friday"
+  }
+ },
+ {
+  "id": "2026-12-18-a4",
+  "time": "2026-12-18T17:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "中国存储芯片商Rayson Hi-Tech港股首日大涨44%",
+   "en": "China memory-chip maker Rayson Hi-Tech jumps 44% in Hong Kong debut"
+  },
+  "analysis": {
+   "zh": "Rayson Hi-Tech(6800)以每股218港元发行约464万股,筹资约10亿港元,首日收报313港元,涨44%。公司为中国存储芯片制造商,上市日正值美光财报引发全球存储芯片股受关注。新股首日涨幅较大,不代表日后走势。",
+   "en": "Rayson Hi-Tech (6800) sold about 4.64 million shares at HK$218 to raise about HK$1 billion, and closed its first day at HK$313, up 44%. The company is a Chinese memory-chip maker, listing as Micron's results put the global memory sector in focus. A big first-day gain does not say where a stock goes next."
+  },
+  "dda": {
+   "zh": "新股首日的热度很难持续预测。DDA的好处是不必追逐热门题材,而是按计划持续投入,让时间帮你平均成本。",
+   "en": "Debut-day excitement is hard to extrapolate. DDA means you do not have to chase hot themes, and can keep to a plan so time helps average your cost."
+  },
+  "prs": {
+   "zh": "退休规划不宜被单只新股的热潮牵动。可以检视PRS基金的行业分布,并记得每年最高RM3,000的税务减免。",
+   "en": "Retirement planning should not be swayed by one hot new listing. Review the sector spread of your PRS funds and remember the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "新股首日涨幅大,价格波动往往也大。单笔资金可以了解分阶段投入的原理,并检查是否过度集中在单一题材或行业,同时对照自己的目标与风险承受度。",
+   "en": "Large first-day gains often come with large price swings. With a lump sum, understand how phasing in works and check you are not over-concentrated in one theme or sector, matching it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股新股热潮与马来西亚国债(MGS)、企业债和伊斯兰债券的直接关联不大。债券基金着眼于利息收入与稳定性,通常在组合中扮演平衡者。",
+   "en": "A Hong Kong IPO rush has little direct link to Malaysian MGS, corporate bonds or sukuk. Bond funds focus on income and stability, and generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/351721/Rayson-jumps-44-percent-in-Hong-Kong-debut-after-HK1-billion-IPO"
+  }
+ },
+ {
+  "id": "2026-12-18-a5",
+  "time": "2026-12-18T17:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "台股周五收涨0.44%至38,437点,成交约1.02万亿新台币",
+   "en": "Taiwan shares close up 0.44% at 38,437, turnover about NT$1.02 trillion"
+  },
+  "analysis": {
+   "zh": "据Focus Taiwan报道,台股加权指数周五涨170.15点或0.44%,收报38,437.38点,成交额约1.02万亿新台币。早盘一度高开763点至39,030点,收盘涨幅明显收窄。新台币兑美元收在33.105。",
+   "en": "Focus Taiwan reported the Taiwan main index gained 170.15 points, or 0.44%, to close at 38,437.38 on Friday, on turnover of about NT$1.02 trillion. It opened up 763 points at 39,030 and gave back much of that gain by the close. The US dollar closed at NT$33.105 in Taipei."
+  },
+  "dda": {
+   "zh": "台股权重高度集中在半导体,涨跌可能很快。DDA定期定额让你不必在高开或回落时做决定,可能在不同价位持续累积。",
+   "en": "Taiwan's index leans heavily on semiconductors, so moves can be quick. DDA means you do not have to decide on a high open or a fade, and may keep accumulating at different prices."
+  },
+  "prs": {
+   "zh": "检视PRS基金是否间接持有台湾或亚洲科技股,让退休组合不会过度集中在单一行业,并善用每年最高RM3,000的税务减免。",
+   "en": "Check whether your PRS funds indirectly hold Taiwanese or Asian tech so the retirement portfolio is not concentrated in one industry, and use the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "开盘大涨、收盘收窄,说明短线波动可能很大。单笔资金可以了解分阶段投入如何分散时机风险,并检查科技股比重是否合适。",
+   "en": "A big gain at the open that narrows by the close shows how large short-term swings can be. With a lump sum, understand how phasing in may spread timing risk and whether your tech weighting is suitable."
+  },
+  "bond": {
+   "zh": "台股的日内波动对马来西亚债市影响间接,主要透过全球风险情绪与资金流向。债券价格仍以利率、通胀和令吉为主要驱动。",
+   "en": "Taiwan's intraday swings affect Malaysian bonds only indirectly, through global risk sentiment and fund flows. Bond prices still mainly follow rates, inflation and the ringgit."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612180008"
+  }
+ },
+ {
+  "id": "2026-12-18-a6",
+  "time": "2026-12-18T17:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "马股早段再跌,富时综指报1,509点,外资净卖出2.545亿令吉",
+   "en": "Bursa Malaysia slips again in early trade as FBM KLCI hits 1,509; foreigners net sell RM254.5 million"
+  },
+  "analysis": {
+   "zh": "The Star周五早上9时24分报道,富时综指下跌2.07点至1,509.02点,未能跟随美股隔夜反弹,外资据Apex Research净卖出2.545亿令吉。Apex认为大市有追上区域同侪的空间,但在日本央行利率决议前交投可能反复。The Edge此前报道,综指周四收1,511.64点,已连续13个交易日下跌。以上为早段数据,收盘价可能不同。",
+   "en": "The Star reported at 9:24 AM on Friday that the FBM KLCI slid 2.07 points to 1,509.02, not following Wall Street's overnight rebound, with foreigners net sellers of RM254.5 million according to Apex Research. Apex sees scope for the KLCI to catch up with regional peers but expects choppy trade before the Bank of Japan's rate decision. The Edge earlier reported Thursday's close at 1,511.64, a 13th straight session lower. These are early-session figures and the close may differ."
+  },
+  "dda": {
+   "zh": "本地市场连跌时,情绪容易转差。DDA每月定额投入,让你不必判断何时见底,可能在较低价位累积更多单位。",
+   "en": "When the local market keeps falling, sentiment can sour. Monthly DDA means you do not need to call the bottom, and it may accumulate more units at lower prices."
+  },
+  "prs": {
+   "zh": "退休规划的时间很长,短期连跌不一定改变长期方向。可以检视PRS基金的本地与海外比重,并善用每年最高RM3,000的税务减免。",
+   "en": "Retirement planning has a long horizon, and a run of down days does not necessarily change the long-term direction. Review the local and overseas mix of your PRS funds and use the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "外资持续净卖出时,可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在本地市场,同时对照目标与风险承受度。",
+   "en": "When foreigners keep selling, it helps to understand how phasing in may spread timing risk, to check whether the portfolio is too concentrated in the local market, and to match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "外资流出股市时,令吉与马来西亚国债(MGS)、企业债和伊斯兰债券可能受到影响,国家银行的OPR与通胀数据也值得留意。债券基金通常在股市疲弱时扮演平衡者。",
+   "en": "When foreigners leave equities, the ringgit and Malaysian MGS, corporate bonds and sukuk may be affected, so Bank Negara's OPR and inflation data are worth watching. Bond funds generally act as a balancer when equities are weak."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bursa-malaysia-shrugs-off-wall-st-rally-headed-for-another-negative-day"
+  }
+ }
+]
