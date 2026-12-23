@@ -1,0 +1,337 @@
+[
+ {
+  "id": "2026-12-23-m0",
+  "kind": "summary",
+  "time": "2026-12-23T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股周二收跌、芯片股受出口管制法案拖累,英伟达遭标普下调评级;黄金跌至近三周低位;台股跌2.16%,港股微涨0.07%",
+   "en": "Wall Street ends lower as chip stocks sink on the export-control bill and S&P cuts Nvidia's rating; gold hits a near three-week low; Taiwan stocks fall 2.16% while the Hang Seng edges up 0.07%"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,318.07",
+    "change": "-0.42%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "现货黄金",
+     "en": "Spot gold"
+    },
+    "value": "$3,592.85",
+    "change": "-0.7%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "恒生指数",
+     "en": "Hang Seng Index"
+    },
+    "value": "22,230",
+    "change": "+0.07%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "台股加权指数",
+     "en": "Taiex"
+    },
+    "value": "38,667.49",
+    "change": "-2.16%",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "周二标普500跌0.42%至7,318.07,纳指跌1.08%,结束四连涨;国会通过限制先进AI芯片流向中国的出口管制法案,芯片股领跌。",
+    "en": "The S&P 500 fell 0.42% to 7,318.07 and the Nasdaq fell 1.08%, ending a four-day rally, as chip stocks led losses after Congress passed a bill to keep advanced AI chips out of China."
+   },
+   {
+    "zh": "标普把英伟达长期信用评级由AA下调至AA-,展望负面,理由是治理与内控问题;英伟达股价收跌约4.6%。",
+    "en": "S&P cut Nvidia's long-term credit rating to AA- from AA with a negative outlook, citing governance and internal-control concerns; the shares closed down about 4.6%."
+   },
+   {
+    "zh": "现货黄金跌0.7%至每盎司$3,592.85,CME FedWatch显示1月加息四分之一厘的机率为85%;周三将公布PCE通胀数据。",
+    "en": "Spot gold fell 0.7% to $3,592.85 an ounce; CME FedWatch shows an 85% chance of a quarter-point hike in January, with PCE inflation due Wednesday."
+   }
+  ],
+  "takeaway": {
+   "zh": "芯片、利率、通胀三股力量同时拉扯市场,单日的涨跌说明不了长期方向。信托基金顾问提醒:先回到自己的目标、投资期限和风险承受度,再看新闻。",
+   "en": "Chips, rates and inflation are pulling on markets at once, and one day's move says little about the long-term direction. As a unit trust consultant, I would suggest starting from your goals, time horizon and risk tolerance before reading the headlines."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html"
+   },
+   {
+    "name": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/352049/Hong-Kong-stocks-record-slight-gain-at-close-SMIC-down-6pc"
+   },
+   {
+    "name": "Focus Taiwan",
+    "url": "https://focustaiwan.tw/business/202612220015"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-m1",
+  "time": "2026-12-23T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "美股周二收跌:芯片出口管制法案拖累科技股,纳指结束四连涨",
+   "en": "Wall Street closes lower as the chip export bill drags tech, ending the Nasdaq's four-day run"
+  },
+  "analysis": {
+   "zh": "周二(12月22日)标普500收跌0.42%至7,318.07,纳指跌1.08%至24,745.98,道指几乎持平,收49,781.23。国会通过旨在限制先进AI芯片流向中国的出口管制法案,英特尔跌逾5%,美光跌4%,AMD跌7%。好比热闹的聚会里突然有人提高了门槛,热门的科技股先感到凉意。",
+   "en": "On Tuesday, Dec 22, the S&P 500 fell 0.42% to 7,318.07, the Nasdaq fell 1.08% to 24,745.98 and the Dow was nearly flat at 49,781.23. Congress passed a bill meant to keep advanced AI chips out of China; Intel sank over 5%, Micron fell 4% and AMD fell 7%. Like a raised entry bar at a lively party, the popular tech names felt the chill first."
+  },
+  "dda": {
+   "zh": "单日的科技股下跌很难预测后续走势。DDA每月定额投入不依赖择时,可能在不同价位累积单位,让情绪对计划的影响小一些。",
+   "en": "A one-day tech sell-off says little about what comes next. Monthly DDA does not rely on timing and may accumulate units at different prices, so emotions have less influence on the plan."
+  },
+  "prs": {
+   "zh": "退休规划着眼数十年,芯片股的短期波动影响是渐进的。年底前可以检查今年的PRS供款,并了解每年最高RM3,000的税务减免。",
+   "en": "Retirement planning spans decades, so short-term chip-stock swings matter only gradually. Before year-end, review this year's PRS contributions and the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "如有单笔资金,可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在少数科技或芯片大型股,对照自己的目标与风险承受度。",
+   "en": "If you hold a lump sum, learn how phasing in may spread timing risk, and check whether your portfolio is concentrated in a few tech or chip giants, against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "科技股下跌时资金有时流向较稳健的资产,美债收益率仍在约5%的高位。马来西亚政府债券(MGS)与国家银行OPR预期可能受外部利率影响,债券基金通常在组合里扮演平衡波动的角色。",
+   "en": "When tech falls, money sometimes moves to steadier assets, while the 10-year US yield stays high near 5%. Malaysian government securities (MGS) and expectations around Bank Negara's OPR may be influenced by external rates; bond funds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+  }
+ },
+ {
+  "id": "2026-12-23-m2",
+  "time": "2026-12-23T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "标普下调英伟达信用评级至AA-,理由是治理与内控问题",
+   "en": "S&P cuts Nvidia's credit rating to AA- on governance and internal-control concerns"
+  },
+  "analysis": {
+   "zh": "标普把英伟达长期信用评级由AA下调一级至AA-,展望负面,指出存在潜在出口管制违规与高管监督不足的风险。评级仍属高端投资级,英伟达股价周二收跌约4.6%,五年期信用违约掉期上升147个基点至126.852。这提醒我们:一家公司的财务强,不代表治理没有风险。",
+   "en": "S&P cut Nvidia's long-term rating one notch from AA to AA-, keeping a negative outlook and pointing to potential export-control violations and deficiencies in executive oversight. The rating is still high investment grade; the shares closed down about 4.6% on Tuesday and five-year credit default swaps rose 147 basis points to 126.852. A reminder that financial strength does not mean governance carries no risk."
+  },
+  "dda": {
+   "zh": "单一明星股的消息会放大情绪。通过信托基金投资,分散在许多公司,DDA持续投入可能减少对个别公司消息的依赖。",
+   "en": "News on a single star stock magnifies emotions. A unit trust spreads holdings over many companies, and continuing DDA may reduce reliance on any one company's headlines."
+  },
+  "prs": {
+   "zh": "PRS基金一般分散投资于多家公司与资产类别,长期而言个别公司的风波影响有限。可趁年底了解自己的PRS供款与每年最高RM3,000的税务减免。",
+   "en": "PRS funds generally spread holdings across many companies and asset classes, so a single company's trouble usually has limited long-term effect. Year-end is a good time to review PRS contributions and the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "这个例子说明集中持有少数热门股的风险。有单笔资金时,可以检查集中度,并了解分阶段投入如何分散时机风险,再对照自己的目标与风险承受度。",
+   "en": "This is a good example of the risk in holding a few popular stocks. With a lump sum, check concentration, learn how phasing in may spread timing risk, and match the plan to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "信用评级是债券投资的重要参考:评级越高,违约风险通常越低。债券基金通常会分散持有多个发行人,并关注信用风险,这也是债券在组合里平衡波动的原因之一。",
+   "en": "Credit ratings are a key reference in bond investing: higher ratings generally mean lower default risk. Bond funds usually hold many issuers and monitor credit risk, one reason bonds can help balance a portfolio."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+  }
+ },
+ {
+  "id": "2026-12-23-m3",
+  "time": "2026-12-23T09:00:00+08:00",
+  "tags": [
+   "commodities",
+   "fed"
+  ],
+  "title": {
+   "zh": "黄金跌至近三周低位,加息预期与油价上涨压制金价",
+   "en": "Gold falls to a near three-week low as hike bets and higher oil weigh"
+  },
+  "analysis": {
+   "zh": "现货黄金周二跌0.7%至$3,592.85,一度触及$3,567.71,为11月27日以来最低,连续第三个交易日下跌,今年累计下跌近17%。CME FedWatch显示1月加息四分之一厘的机率为85%,油价则因霍尔木兹海峡油轮遇袭上涨逾3%。分析师表示,对通胀升温的担忧持续压制金价。",
+   "en": "Spot gold fell 0.7% to $3,592.85 on Tuesday after touching $3,567.71, its lowest since Nov 27, its third straight daily loss and down nearly 17% this year. CME FedWatch shows an 85% chance of a quarter-point hike in January, while oil rose more than 3% after attacks on ships in the Strait of Hormuz. An analyst said concerns about higher inflation continue to weigh on gold."
+  },
+  "dda": {
+   "zh": "黄金与股票的走势经常不同步,但短期都难预测。DDA定期投入的重点是长期纪律,而不是猜哪一类资产先涨。",
+   "en": "Gold and equities often move differently, yet neither is easy to predict in the short run. The point of DDA is long-term discipline rather than guessing which asset moves first."
+  },
+  "prs": {
+   "zh": "油价与通胀上升会影响退休后的生活成本,这也是长期规划要把通胀考虑进去的原因。可趁年底了解PRS每年最高RM3,000的税务减免。",
+   "en": "Higher oil and inflation raise the cost of living in retirement, which is why long-term plans should allow for inflation. Year-end is a good time to review the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "黄金今年的大幅回落说明任何资产都可能出现较大波动。有单笔资金时,可以了解分阶段投入如何分散时机风险,并按目标与风险承受度检查资产配置是否过度集中。",
+   "en": "Gold's sharp fall this year shows any asset can swing widely. With a lump sum, learn how phasing in may spread timing risk and check, against your goals and risk tolerance, that nothing is overly concentrated."
+  },
+  "bond": {
+   "zh": "油价上涨可能推高通胀预期,并影响国家银行OPR与马来西亚政府债券(MGS)收益率的走向,令吉与外资流向也可能受影响。债券基金短期净值可能随利率起伏,但长期通常扮演平衡波动的角色。",
+   "en": "Higher oil may lift inflation expectations and influence the path of Bank Negara's OPR and MGS yields, with the ringgit and foreign flows possibly affected too. Bond fund NAV may move with rates in the short term, though over the long run bonds generally balance volatility."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html"
+  }
+ },
+ {
+  "id": "2026-12-23-m4",
+  "time": "2026-12-23T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "港股周二微涨0.07%:美国芯片限制拖累中芯国际与科技股",
+   "en": "Hong Kong stocks edge up 0.07% as US chip curbs hit SMIC and tech"
+  },
+  "analysis": {
+   "zh": "恒生指数周二收涨15点或0.07%至22,230点,成交HK$1,698亿;恒生科技指数跌2.66%至3,545点。新的美国对华芯片限制令中芯国际跌6.6%、华虹半导体跌8%,阿里巴巴跌3.5%、腾讯跌1.4%,金融股友邦涨2.3%、汇丰涨1.1%撑住大市。上证指数跌0.58%至3,603。",
+   "en": "The Hang Seng Index closed up 15 points, or 0.07%, at 22,230 on turnover of HK$169.8 billion, while the Hang Seng Tech Index fell 2.66% to 3,545. New US chip curbs on China sent SMIC down 6.6% and Hua Hong down 8%, with Alibaba off 3.5% and Tencent off 1.4%; financials such as AIA (+2.3%) and HSBC (+1.1%) held the market up. The Shanghai Composite fell 0.58% to 3,603."
+  },
+  "dda": {
+   "zh": "港股板块轮动明显,科技下跌、金融上涨。通过信托基金分散投资不同板块,DDA持续投入可能降低押注单一主题的风险。",
+   "en": "Hong Kong showed clear rotation, with tech down and financials up. A unit trust spreads across sectors, and continuing DDA may reduce the risk of betting on a single theme."
+  },
+  "prs": {
+   "zh": "退休规划应着眼长期。若PRS基金包含亚洲或中国股票部分,短期波动可能出现,但影响是渐进的;年底可了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning should stay long-term. If a PRS fund holds Asian or China equities, short-term swings may appear but the effect is gradual; year-end is a good time to review the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单日科技股重挫提醒我们检查组合是否过度集中于单一地区或主题。有单笔资金时,可了解分阶段投入如何分散时机风险,并对照目标与风险承受度。",
+   "en": "A sharp one-day tech fall is a prompt to check for concentration in one region or theme. With a lump sum, learn how phasing in may spread timing risk and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股的科技与芯片波动对马来西亚债券基金的直接影响通常有限,但全球风险情绪变化可能影响资金流向。债券一般在组合中扮演平衡股票波动的角色。",
+   "en": "Hong Kong tech and chip swings usually have limited direct effect on Malaysian bond funds, though shifts in global risk sentiment may influence fund flows. Bonds generally act as a balancer for equity volatility in a portfolio."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352049/Hong-Kong-stocks-record-slight-gain-at-close-SMIC-down-6pc"
+  }
+ },
+ {
+  "id": "2026-12-23-m5",
+  "time": "2026-12-23T09:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台股周二跌2.16%:美国众议院通过芯片出口管制法案,台积电跌2.28%",
+   "en": "Taiwan shares fall 2.16% as the US House passes the chip export bill; TSMC drops 2.28%"
+  },
+  "analysis": {
+   "zh": "加权指数周二下跌853.20点或2.16%,收38,667.49点,成交NT$7,071.9亿;台积电跌2.28%至NT$2,145,拖累指数约400点。法案要求美国盟友收紧自己的出口管制,否则面临美国对其设备的单方面限制。华南永昌证券分析师表示,投资人担心客户背景审查可能延误出货,台湾AI相关厂商也可能因更严格的执法而流失订单。外资净卖超NT$158.1亿。",
+   "en": "The Taiex fell 853.20 points, or 2.16%, to 38,667.49 on turnover of NT$707.19 billion; TSMC lost 2.28% to NT$2,145, accounting for about 400 points of the drop. The bill would require US allies to tighten their own export controls or face unilateral US restrictions on their equipment. A Hua Nan Securities analyst said investors worry about shipment delays from customer background checks and that Taiwanese AI-related makers could lose orders under tighter enforcement. Foreign investors sold a net NT$15.81 billion."
+  },
+  "dda": {
+   "zh": "单一市场集中在少数巨头(台积电占台股总市值逾四成)会放大波动。信托基金通常分散投资多个市场,DDA持续投入可能降低对单一市场的依赖。",
+   "en": "A market concentrated in a few giants (TSMC is over 40% of Taiwan's market value) magnifies swings. Unit trusts usually spread across many markets, and continuing DDA may lessen reliance on any single one."
+  },
+  "prs": {
+   "zh": "PRS基金的长期期限较长,个别市场的短期波动影响是渐进的。可趁年底了解PRS每年最高RM3,000的税务减免。",
+   "en": "PRS funds have long horizons, so short-term swings in one market matter only gradually. Year-end is a good time to review the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "有单笔资金时,可以检查是否过度集中在亚洲芯片或AI主题,并了解分阶段投入如何分散时机风险,再对照自己的目标与风险承受度。",
+   "en": "With a lump sum, check whether you are overly concentrated in Asian chips or AI, learn how phasing in may spread timing risk, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台股与芯片供应链的波动对马来西亚债券基金的直接影响通常有限,但马来西亚的半导体产业也与全球供应链相连,出口与外资流向变化可能间接影响令吉。债券通常扮演平衡波动的角色。",
+   "en": "Taiwan's chip-chain swings usually have limited direct effect on Malaysian bond funds, but Malaysia's semiconductor sector is tied to the same supply chains, so changes in exports and foreign flows may indirectly touch the ringgit. Bonds generally act as a balancer."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612220015"
+  }
+ },
+ {
+  "id": "2026-12-23-m6",
+  "time": "2026-12-23T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "马股周二早盘延续弱势:政治不确定性令外资观望,外资持股比重近纪录低位",
+   "en": "Bursa Malaysia stays weak in early trade as political uncertainty keeps foreign funds away"
+  },
+  "analysis": {
+   "zh": "周二(12月22日)上午9点15分,富时马来西亚综指下跌3.65点至1,506.02,尽管华尔街前一日反弹。外资持股占市值比重11月为17.8%,接近10月17.7%的纪录低位;外资机构今年首11个月净卖出RM71亿马股,去年同期为RM225亿。TA证券认为市场下行空间有限,「很少有边际卖家」,并预计政治消息「会压制而非扭转」大市。这是早盘报道,并非收盘数据。",
+   "en": "At 9.15am on Tuesday, Dec 22, the FBM KLCI fell 3.65 points to 1,506.02 even though Wall Street had rebounded. Foreign shareholding was 17.8% of market capitalisation in November, near October's record low of 17.7%, and foreign institutions net sold RM7.1bil of Malaysian equities in the first 11 months of 2026 against RM22.5bil in 2025. TA Securities said the decline was limited as \"few marginal sellers were left\" and expects political headlines to \"cap the market rather than derail it\". This is an early-trade report, not a closing figure."
+  },
+  "dda": {
+   "zh": "市场情绪低迷时,定期定额的纪律尤其重要:DDA每月投入可能在不同价位累积单位,不必猜测底部在哪里。",
+   "en": "When sentiment is low, discipline matters most: monthly DDA may accumulate units at different prices without trying to call the bottom."
+  },
+  "prs": {
+   "zh": "退休规划着眼十年、数十年,一时的市场情绪影响是渐进的。可趁年底了解PRS每年最高RM3,000的税务减免,检查今年的供款。",
+   "en": "Retirement planning runs over decades, so a spell of weak sentiment matters only gradually. Year-end is a good time to check this year's PRS contributions and the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "有单笔资金时,可以了解分阶段投入如何分散时机风险,并检查组合在本地与海外之间是否均衡,对照自己的目标与风险承受度。",
+   "en": "With a lump sum, learn how phasing in may spread timing risk and check whether your portfolio is balanced between local and overseas holdings, against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "外资流向、令吉走势与政治消息可能影响马来西亚政府债券(MGS)与企业债券/伊斯兰债券的收益率与资金流向,也会影响市场对国家银行OPR的看法。债券基金通常在组合里平衡股票波动。",
+   "en": "Foreign flows, the ringgit and political news may influence MGS and corporate bond/sukuk yields and fund flows, and shape views on Bank Negara's OPR. Bond funds generally help balance equity volatility."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/22/foreign-funds-skirt-bursa-malaysia-as-political-uncertainty-continues"
+  }
+ },
+ {
+  "id": "2026-12-23-m7",
+  "time": "2026-12-23T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "fed"
+  ],
+  "title": {
+   "zh": "中国10年期国债收益率跌至约1.5%的纪录低位,引发日本式停滞的讨论",
+   "en": "China's 10-year bond yield hits a record low near 1.5%, reviving Japan-style stagnation worries"
+  },
+  "analysis": {
+   "zh": "中国10年期国债收益率跌至约1.5%的纪录低位,部分预测明年可能降至1.2%。第三季GDP按年增长4.5%,但11月零售销售仅增0.5%;央行公开市场操作把资金成本由1.4%降至1.25%。CreditSights的Zerlina Zeng表示:「低收益率反映投资需求疲弱和长期增长预期偏低」;渣打的Becky Liu则认为中日情况「完全不同」。",
+   "en": "China's 10-year government bond yield has fallen to a record low of about 1.5%, with some forecasts seeing 1.2% in 2027. Q3 GDP grew 4.5% year on year, but November retail sales rose just 0.5%, and PBOC operations cut funding costs from 1.4% to 1.25%. CreditSights' Zerlina Zeng said \"lower yields signal subdued investment demand and weak long-term growth expectations\", while Standard Chartered's Becky Liu said the China and Japan stories are \"completely different\"."
+  },
+  "dda": {
+   "zh": "中国内需疲弱可能影响区域经济与出口链。信托基金分散投资多个市场,DDA持续投入可能降低对单一经济体的依赖。",
+   "en": "Weak demand in China may affect regional economies and export chains. Unit trusts spread across markets, and continuing DDA may lessen dependence on a single economy."
+  },
+  "prs": {
+   "zh": "这个故事提醒我们低利率环境下退休储蓄的挑战:收益率低,长期累积更依赖时间与纪律。可了解PRS每年最高RM3,000的税务减免。",
+   "en": "This is a reminder of retirement-saving challenges in a low-rate world: with low yields, long-term accumulation leans more on time and discipline. Do review the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "有单笔资金时,可以了解分阶段投入如何分散时机风险,检查是否过度集中于单一地区,并对照自己的目标与风险承受度。",
+   "en": "With a lump sum, learn how phasing in may spread timing risk, check for concentration in one region, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "中国收益率极低而美国10年期约5%,利差可能影响资金流向与亚洲货币,包括令吉。马来西亚政府债券(MGS)的表现也与国家银行OPR和外资流向相关;债券基金通常在组合里平衡波动。",
+   "en": "With Chinese yields very low and the US 10-year near 5%, the gap may influence capital flows and Asian currencies including the ringgit. MGS performance is also tied to Bank Negara's OPR and foreign flows; bond funds generally help balance volatility."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+  }
+ }
+]
