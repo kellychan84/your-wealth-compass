@@ -367,6 +367,185 @@ window.INSIGHTS = [].concat(
 ],
 [
  {
+  "id": "2026-12-24-a1",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "dda": {
+   "zh": "科技与芯片相关市场波动大,正是DDA定期定额的价值所在:不必猜高低,通常能让买入成本随时间平均,降低单日涨跌的影响。",
+   "en": "Tech and chip markets can swing sharply, which is where DDA helps: there is no need to guess highs and lows, and regular investing generally averages the entry cost over time, softening the effect of any single day."
+  },
+  "prs": {
+   "zh": "退休规划的时间跨度是几十年,短期的台股起伏不应改变长期计划。可以趁年底了解PRS基金的地区与行业分布,以及每年最高RM3,000的税务减免。",
+   "en": "Retirement planning spans decades, so short-term Taiwan swings need not change a long-term plan. Year-end is a good time to review the regional and sector mix of PRS funds and the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单日涨跌2%至3%的市场,有单笔资金时可以了解分阶段投入如何分散时机风险,并检查组合是否集中在芯片或AI主题,对照自己的目标与风险承受度。",
+   "en": "In a market moving 2–3% in a day, those with a lump sum can learn how phasing in may spread timing risk, and check whether the portfolio is concentrated in chips or AI themes, against their goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台股涨跌对马来西亚债券基金的直接影响通常有限。债券基金更受国家银行OPR、美国利率走向和令吉汇率影响;股市波动时,债券一般扮演平衡组合波动的角色。",
+   "en": "Taiwan equity moves generally have limited direct effect on Malaysian bond funds, which respond more to Bank Negara's OPR, US rate expectations and the ringgit. When equities swing, bonds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612240007"
+  },
+  "time": "2026-12-24T17:00:00+08:00",
+  "title": {
+   "zh": "台股周四反弹2.06%至38,040点,前一天暴跌后收复部分跌幅",
+   "en": "Taiwan shares rebound 2.06% to 38,040, recovering part of Wednesday's plunge"
+  },
+  "analysis": {
+   "zh": "台湾加权指数12月24日收涨768.89点或2.06%,报38,040.02点,成交额约新台币5,732.3亿元。周三台股曾因英伟达信用评级被调降和美国出口管制担忧重挫近1,400点,今天的反弹只是收复部分失地。就像坐过山车后喘口气:波动大的时候,看的是长期方向,不是一天的涨跌。",
+   "en": "Taiwan's main index closed up 768.89 points, or 2.06%, at 38,040.02 on Dec 24, with turnover of about NT$573.23 billion. On Wednesday it had dropped nearly 1,400 points on Nvidia's credit-rating downgrade and tighter US export-control worries, so today's bounce recovers only part of that. Like catching your breath after a roller coaster: when swings are large, look at the long-term direction rather than a single day."
+  }
+ },
+ {
+  "id": "2026-12-24-a2",
+  "tags": [
+   "cn"
+  ],
+  "dda": {
+   "zh": "贸易消息会让港股短线情绪起伏,但DDA定期定额的重点是长期坚持。持续投入通常能让你不必为每一条头条做判断。",
+   "en": "Trade headlines can swing Hong Kong sentiment in the short term, but the point of DDA is consistency. Regular investing generally means you do not have to react to every headline."
+  },
+  "prs": {
+   "zh": "中国与区域市场常是PRS基金地区配置的一部分。可以了解自己的基金在大中华的比重,以及每年最高RM3,000的税务减免如何配合退休目标。",
+   "en": "China and regional markets are often part of a PRS fund's geographic mix. Learn how much of your funds sits in Greater China, and how the tax relief of up to RM3,000 a year fits your retirement goal."
+  },
+  "lump": {
+   "zh": "贸易停火延长是好消息,但政策走向仍可能变化。有单笔资金时,可以了解分阶段投入如何分散时机风险,并留意单一市场或主题的集中度。",
+   "en": "The truce extension is welcome, but policy direction can still change. With a lump sum, learn how phasing in may spread timing risk, and watch concentration in any single market or theme."
+  },
+  "bond": {
+   "zh": "中美贸易关系缓和可能改善全球风险情绪,但对马来西亚债券基金的直接影响通常有限,更受OPR、通胀和令吉走势影响。债券基金一般扮演平衡波动的角色。",
+   "en": "Easing US–China trade tension may help global risk sentiment, but the direct effect on Malaysian bond funds is generally limited; OPR, inflation and the ringgit matter more. Bond funds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352237/Hong-Kong-stocks-close-higher-in-half-day-trading"
+  },
+  "time": "2026-12-24T17:00:00+08:00",
+  "title": {
+   "zh": "港股圣诞前夕半日市:午市恒指升0.46%至22,697点,中美贸易协议延长带来支撑",
+   "en": "Hong Kong half-day session: Hang Seng up 0.46% to 22,697 by noon on US–China truce extension"
+  },
+  "analysis": {
+   "zh": "圣诞前夕港股只开半天。截至中午,恒指升103点或0.46%至22,697点,恒生科技指数升0.81%至3,621点,半日成交额约934亿港元。美国与中国同意将釜山贸易协议延长六个月,带动情绪。个股方面联想升4.5%、MiniMax升7.4%、小米升2.4%,中芯国际跌0.9%。(以上为半日午市数字。)",
+   "en": "Hong Kong traded only a half-day session on Christmas Eve. By noon the Hang Seng gained 103 points, or 0.46%, to 22,697, the Hang Seng Tech Index rose 0.81% to 3,621, and half-day turnover was about HK$93.4 billion. The US and China agreed to extend the Busan trade agreement by six months, lifting sentiment. Lenovo rose 4.5%, MiniMax 7.4% and Xiaomi 2.4%, while SMIC slipped 0.9%. (Figures are the noon readings of the half-day session.)"
+  }
+ },
+ {
+  "id": "2026-12-24-a3",
+  "tags": [
+   "us",
+   "cn"
+  ],
+  "dda": {
+   "zh": "政策消息来来去去,DDA定期定额的好处是不需要押注某一个结果。长期投入全球分散的信托基金,通常能让单一事件的影响小一些。",
+   "en": "Policy headlines come and go; the benefit of DDA is that it does not require betting on any one outcome. Regular investing in globally diversified unit trust funds generally lets a single event matter less."
+  },
+  "prs": {
+   "zh": "贸易政策会影响全球企业盈利,进而影响长期基金表现。退休规划应着眼数十年,年底可检查PRS供款是否用足每年最高RM3,000的税务减免。",
+   "en": "Trade policy can influence global corporate earnings and therefore long-term fund performance. Retirement planning looks decades ahead; before year-end, check whether PRS contributions use the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "贸易停火是暂时安排,而非最终解决。有单笔资金时,可以了解分阶段投入如何分散时机风险,并检查是否过度集中在受出口管制影响的芯片股。",
+   "en": "A truce is a temporary arrangement, not a final settlement. With a lump sum, learn how phasing in may spread timing risk and check for over-concentration in chip stocks exposed to export controls."
+  },
+  "bond": {
+   "zh": "贸易紧张缓和可能降低避险需求,对债券基金的影响通常是间接的,经由美国利率预期和令吉汇率传导至MGS与企业债。债券基金一般扮演平衡波动的角色。",
+   "en": "Easing trade tension may reduce safe-haven demand; the effect on bond funds is generally indirect, via US rate expectations and the ringgit flowing through to MGS and corporate bonds. Bond funds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-030149069.html"
+  },
+  "time": "2026-12-24T17:00:00+08:00",
+  "title": {
+   "zh": "美中贸易停火延长六个月:釜山协议从1月10日延至7月10日",
+   "en": "US and China extend trade truce by six months, Busan Agreement now runs to July 10"
+  },
+  "analysis": {
+   "zh": "美国与中国将贸易停火延长六个月,原定1月10日到期的釜山协议现延至7月10日。周三美股道指涨0.65%至50,106.46,标普500涨0.82%至7,378.44,纳指涨1.14%至25,028.96;隔夜标普500期货约升0.94%。不过特朗普同时在考虑一项收紧先进AI芯片出口的两党法案,稀土股如USA Rare Earth、MP Materials隔夜下跌,因有人认为延期无助降低对中国稀土的依赖。美股周四1点提早收市,周五休市。",
+   "en": "The US and China extended their trade truce by six months: the Busan Agreement, due to lapse Jan. 10, now runs through July 10. On Wednesday the Dow rose 0.65% to 50,106.46, the S&P 500 0.82% to 7,378.44 and the Nasdaq 1.14% to 25,028.96; S&P 500 futures were up about 0.94% overnight. Trump is also weighing a bipartisan bill that would tighten export curbs on advanced AI chips, and rare-earth names such as USA Rare Earth and MP Materials fell overnight on views that the extension does little to cut reliance on China. US markets close at 1pm ET Thursday and are shut Friday."
+  }
+ },
+ {
+  "id": "2026-12-24-a4",
+  "tags": [
+   "commodities"
+  ],
+  "dda": {
+   "zh": "油价波动会影响通胀预期,进而影响各类资产。DDA定期定额不需要预测油价,通常能让投资者在波动中保持纪律。",
+   "en": "Oil swings can shift inflation expectations and in turn many asset classes. DDA does not require forecasting oil prices and generally helps investors stay disciplined through volatility."
+  },
+  "prs": {
+   "zh": "能源价格影响长期通胀,而通胀会侵蚀退休储蓄的购买力。这是长期规划要考虑的因素之一;也可了解PRS每年最高RM3,000的税务减免。",
+   "en": "Energy prices influence long-term inflation, which can erode the purchasing power of retirement savings, one factor in long-term planning. You may also read up on the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "地缘政治带来的油价波动可能很快反转。有单笔资金时,可以了解分阶段投入如何分散时机风险,并对照自己的目标与风险承受度。",
+   "en": "Geopolitical oil swings can reverse quickly. With a lump sum, learn how phasing in may spread timing risk, and compare it with your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "油价下跌通常有助缓解通胀压力,可能间接影响利率预期和MGS收益率;但国家银行OPR与美国利率走向是更直接的因素。债券基金一般扮演平衡波动的角色。",
+   "en": "Lower oil generally eases inflation pressure, which may indirectly influence rate expectations and MGS yields, though Bank Negara's OPR and US rate expectations are more direct drivers. Bond funds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
+  },
+  "time": "2026-12-24T17:00:00+08:00",
+  "title": {
+   "zh": "油价周四早盘再微跌:布伦特90.34美元,特朗普称无即时攻击伊朗计划",
+   "en": "Oil slips again Thursday: Brent at $90.34 after Trump rules out immediate Iran action"
+  },
+  "analysis": {
+   "zh": "周四早盘(格林尼治时间01:04)布伦特期货跌31美分或0.3%至每桶90.34美元,西德州中质油跌11美分至81.18美元,承接周三两者跌逾3%之后的走势。特朗普称美国没有对伊朗采取新行动的即时计划,缓解了近期冲突升级的忧虑,美国原油库存意外增加82.8万桶至4.233亿桶,利比亚恢复一条输油管,也压低油价。但胡塞武装继续攻击沙特能源设施,供应风险仍在。",
+   "en": "In early Thursday trading (0104 GMT) Brent futures fell 31 cents, or 0.3%, to $90.34 a barrel and WTI fell 11 cents to $81.18, following Wednesday's drop of more than 3% in both. Trump said the US has no immediate plan for new action on Iran, easing escalation fears; US crude stocks unexpectedly rose by 828,000 barrels to 423.3 million, and Libya reopened a pipeline, also weighing on prices. Still, Houthi attacks on Saudi energy facilities keep supply risks alive."
+  }
+ },
+ {
+  "id": "2026-12-24-a5",
+  "tags": [
+   "my"
+  ],
+  "dda": {
+   "zh": "汇率会影响海外基金换算回令吉的回报,但DDA定期定额通常能让不同汇率水平的买入成本随时间平均,不必押注汇率方向。",
+   "en": "Exchange rates can influence how overseas fund returns translate into ringgit, but DDA generally averages entry costs across different rate levels over time without betting on currency direction."
+  },
+  "prs": {
+   "zh": "退休规划的时间很长,汇率短期波动影响有限。可以了解PRS基金的资产来源地,以及每年最高RM3,000的税务减免。",
+   "en": "Retirement horizons are long, so short-term currency moves matter less. You can learn where your PRS fund's assets are invested, and about the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "汇率波动是海外投资的一部分。有单笔资金时,可以了解分阶段投入如何分散汇率与时机风险,并检查海外资产的集中度。",
+   "en": "Currency movement is part of overseas investing. With a lump sum, learn how phasing in may spread currency and timing risk, and check concentration in overseas assets."
+  },
+  "bond": {
+   "zh": "令吉走强和外资流向可能影响MGS与企业债的需求,而国家银行OPR和美国利率走向是更直接的因素。债券基金一般扮演平衡波动的角色。",
+   "en": "A firmer ringgit and foreign flows may influence demand for MGS and corporate bonds, while Bank Negara's OPR and US rate expectations are more direct drivers. Bond funds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://thestar.com.my/business/business-news/2026/12/24/ringgit-gets-early-christmas-boost-opens-higher-vs-us-dollar-major-currencies"
+  },
+  "time": "2026-12-24T17:00:00+08:00",
+  "title": {
+   "zh": "令吉圣诞前夕高开:报4.1650/1725,临近假期本地货币需求增加",
+   "en": "Ringgit opens higher on Christmas Eve at 4.1650/1725 on pre-holiday demand"
+  },
+  "analysis": {
+   "zh": "令吉周四早上8点开盘报4.1650/1725兑美元,前一日收盘为4.1660/1705,分析师指临近圣诞假期对本地货币的需求增加。吉隆坡综指周三收报1,536.77点,涨0.68%。这是开盘数字,不是全天收盘价。令吉走强对持有海外资产的投资者来说,换算回令吉的回报可能略受影响。",
+   "en": "The ringgit opened at 4.1650/1725 against the US dollar at 8am Thursday, versus 4.1660/1705 at the previous close, with analysts citing pre-holiday demand for the local currency. The FBM KLCI ended Wednesday up 0.68% at 1,536.77. These are opening figures, not a full-day close. A firmer ringgit may slightly affect how overseas returns translate back into ringgit."
+  }
+ }
+],
+[
+ {
   "id": "2026-12-23-m0",
   "kind": "summary",
   "time": "2026-12-23T09:00:00+08:00",
