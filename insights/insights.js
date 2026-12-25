@@ -306,6 +306,149 @@ window.INSIGHTS = [].concat(
 ],
 [
  {
+  "id": "2026-12-25-a1",
+  "time": "2026-12-25T17:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "圣诞前夕富时马交所综指升0.7%至1,547.52,全周累计涨2.05%",
+   "en": "FBM KLCI gains 0.7% to 1,547.52 on Christmas Eve, up 2.05% for the holiday-shortened week"
+  },
+  "analysis": {
+   "zh": "12月24日(周四)富时马交所综指收报1,547.52点,上涨10.75点或0.7%,接近盘中高位1,549.98;上涨股444只,下跌股388只。交易员把升势归功于美中贸易休战延长,以及年底的橱窗粉饰盘,但成交值是至少九个交易日以来最低。令吉同日升0.33%至4.1560,今年以来仍弱2.37%。全周综指累计上涨31.04点或2.05%。就像节前的半天班:气氛不错,但人不多。",
+   "en": "On Thursday, Dec 24, the FBM KLCI closed at 1,547.52, up 10.75 points or 0.7%, just under its intraday high of 1,549.98, with 444 gainers against 388 losers. Dealers credited the extended US-China trade truce and year-end window dressing, though trading value was the lowest in at least nine sessions. The ringgit gained 0.33% to 4.1560 per US dollar, still 2.37% weaker year to date. For the holiday-shortened week the index added 31.04 points, or 2.05%. It is like a half-day at the office before the holidays: the mood is good, but the room is quiet."
+  },
+  "dda": {
+   "zh": "成交清淡的日子,指数的小涨小跌参考价值有限。DDA每月定额的好处,是不需要挑日子入市,通常能让短期波动对长期计划的影响小一些。",
+   "en": "On quiet days, small index moves say little. The benefit of monthly DDA is that you do not have to pick the day, which generally lets short-term swings matter less to a long-term plan."
+  },
+  "prs": {
+   "zh": "年底是检查退休规划的好时机。可以看看今年的PRS供款是否已用足,了解每年最高RM3,000的税务减免,以及自己的退休目标是否需要调整。",
+   "en": "Year-end is a good moment to review retirement planning. Check whether this year's PRS contributions are complete, read up on the tax relief of up to RM3,000 a year, and see whether your retirement goal needs adjusting."
+  },
+  "lump": {
+   "zh": "橱窗粉饰带来的升势可能是短暂的。有单笔资金的朋友可以了解分阶段投入如何分散时机风险,并检查组合是否集中在少数股票或行业,是否符合自己的目标与风险承受度。",
+   "en": "A rise helped by window dressing may be short-lived. Those holding a lump sum can learn how phasing in may spread timing risk, and check whether the portfolio is concentrated in a few stocks or sectors and fits their goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "令吉走强通常对以令吉计价的马来西亚债券基金是温和的正面因素,外资资金流向也会影响MGS的需求。债券价格更主要受国家银行OPR走向和通胀预期左右,在组合里一般扮演平衡波动的角色。",
+   "en": "A firmer ringgit is generally a mild positive backdrop for ringgit-denominated Malaysian bond funds, and foreign flows can influence demand for MGS. Bond prices are driven more by Bank Negara's OPR path and inflation expectations, and bonds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/24/christmas-cheer-for-fbm-klci-ringgit-strengthens"
+  }
+ },
+ {
+  "id": "2026-12-25-a2",
+  "time": "2026-12-25T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "港股圣诞前夕半天市升0.46%至22,697,贸易休战延长助股市收复早段失地",
+   "en": "Hong Kong stocks rise 0.46% to 22,697 in Christmas Eve half-day as the extended trade truce erases early losses"
+  },
+  "analysis": {
+   "zh": "12月24日港股半天交易,截至中午恒生指数升103点或0.46%至22,697,恒生科技指数升0.81%至3,621,半天成交额为934亿港元。早段的跌幅在美中同意将釜山贸易协议延长六个月后全数收复。联想领涨蓝筹,升4.5%;小米升2.4%,中芯国际跌0.9%。这是中午的数字,而非全日收盘价。",
+   "en": "In Hong Kong's half-day session on Dec 24, the Hang Seng Index was up 103 points, or 0.46%, at 22,697 at noon, and the Hang Seng Tech Index rose 0.81% to 3,621, with half-day turnover of HK$93.4 billion. Early losses were erased after the US and China agreed to extend the Busan trade agreement by six months. Lenovo led blue chips with a 4.5% gain, Xiaomi rose 2.4% and SMIC fell 0.9%. These are midday figures, not a full-day close."
+  },
+  "dda": {
+   "zh": "单一事件带动的升势不一定持续。长期投资的重点是分散布局和定期投入,DDA可以让您不必猜测消息面的走向。",
+   "en": "A rally driven by one headline may not last. Long-term investing leans on diversification and regular contributions, and DDA means you do not have to guess how headlines will play out."
+  },
+  "prs": {
+   "zh": "退休规划着眼数十年,单日的港股起伏影响有限。可以趁年底检查PRS基金的地区与资产分布,并留意每年最高RM3,000的税务减免。",
+   "en": "Retirement planning spans decades, so one day in Hong Kong matters little. Year-end is a good time to check the regional and asset mix of a PRS fund and note the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔资金配置中国或香港市场时,可以了解分阶段投入如何分散时机风险,并留意单一地区的集中度,对照自己的风险承受度。",
+   "en": "When thinking about a lump sum for China or Hong Kong, it helps to learn how phasing in may spread timing risk, to watch concentration in a single region, and to compare it with your own risk tolerance."
+  },
+  "bond": {
+   "zh": "港股的短线波动对马来西亚债券基金的直接影响通常有限。MGS、企业债与伊斯兰债券更受OPR、通胀与令吉影响,债券在组合中一般扮演平衡股市波动的角色。",
+   "en": "Hong Kong's short-term swings generally have limited direct effect on Malaysian bond funds. MGS, corporate bonds and sukuk respond more to the OPR, inflation and the ringgit, and bonds generally balance equity volatility in a portfolio."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352237/Hong-Kong-stocks-close-higher-in-half-day-trading"
+  }
+ },
+ {
+  "id": "2026-12-25-a3",
+  "time": "2026-12-25T17:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "美国芯片出口限制引发贸易战忧虑,人民币周五走弱至6.6838",
+   "en": "Yuan weakens to 6.6838 on Friday as US chip export curbs spur trade-war fears"
+  },
+  "analysis": {
+   "zh": "据Investing.com周五(12月25日)报道,离岸美元兑人民币升0.1%至6.6838,人民币走弱,中国股市也走低。美国国会两院已通过更严格的先进半导体技术出口管制法案,特朗普周四向NBC表示会签署。中国外交部警告将采取「坚决的反制措施」,但未说明细节;此前也有报道称北京考虑对稀土出口增设限制。这个消息出现在美中刚延长六个月贸易休战之后,可见休战并不等于摩擦结束。",
+   "en": "Investing.com reported on Friday, Dec 25, that the offshore USD/CNY pair rose 0.1% to 6.6838, meaning a weaker yuan, and Chinese stocks also fell. Both chambers of Congress approved a bill tightening exports of advanced semiconductor technology, and Trump told NBC on Thursday he would sign it. China's foreign ministry warned of resolute countermeasures without detailing them, and earlier reports said Beijing was weighing new curbs on rare earth exports. The news comes right after the US and China extended their trade truce by six months, a reminder that a truce is not the end of friction."
+  },
+  "dda": {
+   "zh": "科技与半导体消息容易引起情绪化波动。DDA定期投入让您不必在头条新闻面前做决定,通常有助于降低追高或恐慌的倾向。",
+   "en": "Tech and semiconductor headlines can trigger emotional swings. Regular DDA investing means you do not have to decide in the face of a headline, which generally helps reduce chasing highs or panicking."
+  },
+  "prs": {
+   "zh": "退休规划需要长期视野,地缘政治消息带来的短期波动,通常不应左右十年二十年的计划。年底可以顺便检查PRS供款与基金的分散程度。",
+   "en": "Retirement planning needs a long horizon, and short-term geopolitical noise should generally not drive a ten- or twenty-year plan. Year-end is a good time to check PRS contributions and how diversified the fund is."
+  },
+  "lump": {
+   "zh": "贸易与科技政策的不确定性可能让相关行业波动加大。有单笔资金的朋友可以了解分阶段投入如何分散时机风险,并检查是否过度集中在半导体或单一主题。",
+   "en": "Trade and tech policy uncertainty may increase volatility in related sectors. Those holding a lump sum can learn how phasing in may spread timing risk and check whether the portfolio is overly concentrated in semiconductors or a single theme."
+  },
+  "bond": {
+   "zh": "人民币波动与贸易摩擦可能影响区域资金流向与令吉情绪,进而间接影响马来西亚债券基金。MGS与伊斯兰债券更直接受OPR与通胀左右,债券一般在这类不确定时期扮演稳定组合的角色。",
+   "en": "Yuan swings and trade friction may influence regional flows and ringgit sentiment, indirectly touching Malaysian bond funds. MGS and sukuk are more directly driven by the OPR and inflation, and bonds generally help steady a portfolio in uncertain periods."
+  },
+  "source": {
+   "name": "Yahoo Finance (Investing.com)",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/chinese-yuan-weakens-u-chip-083709479.html"
+  }
+ },
+ {
+  "id": "2026-12-25-a4",
+  "time": "2026-12-25T17:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "油价连跌两个交易日:美国库存增加、中东局势降温,布伦特约88美元",
+   "en": "Oil falls for a second session on a US inventory build and easing Middle East tension, with Brent near $88"
+  },
+  "analysis": {
+   "zh": "12月24日(周四)伦敦收市前后,布伦特原油报每桶88.09美元,跌0.41%;WTI报80.91美元,跌0.44%。美国能源信息署公布原油库存增加82.8万桶,市场原本预期减少30万桶;特朗普表示没有立即对伊朗采取新行动的计划,也推动风险溢价回落。油轮追踪数据显示经霍尔木兹海峡的运输正在回升。周三布伦特已下跌逾3%,假期成交偏淡也放大了波动。",
+   "en": "Around the London close on Thursday, Dec 24, Brent crude traded at $88.09 a barrel, down 0.41%, and WTI at $80.91, down 0.44%. The EIA reported a 0.828 million barrel rise in US crude stocks against expectations of a 0.3 million barrel draw, and Trump saying there was no immediate plan for new action against Iran helped ease the risk premium. Tanker tracking points to a rebound in flows through the Strait of Hormuz. Brent had already fallen more than 3% on Wednesday, and thin holiday volume amplified the moves."
+  },
+  "dda": {
+   "zh": "油价起伏会影响通胀预期和能源股情绪,但长期投资者通常不必为单周的油价调整计划。DDA每月定额投入可以让买入成本随时间平均。",
+   "en": "Oil swings affect inflation expectations and energy-stock sentiment, but long-term investors generally need not rework a plan around one week of oil prices. Monthly DDA lets purchase prices average out over time."
+  },
+  "prs": {
+   "zh": "油价影响通胀,而通胀会侵蚀退休储蓄的购买力。年底可以检查退休目标是否已把通胀考虑在内,并留意PRS每年最高RM3,000的税务减免。",
+   "en": "Oil influences inflation, and inflation erodes the purchasing power of retirement savings. Year-end is a good time to check that your retirement target allows for inflation, and to note the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "商品价格波动较大时,有单笔资金的朋友可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在能源或单一行业。",
+   "en": "When commodity prices swing, those holding a lump sum can learn how phasing in may spread timing risk and check whether the portfolio is overly concentrated in energy or a single sector."
+  },
+  "bond": {
+   "zh": "油价走低通常有助于缓和通胀压力,对债券可能是温和的支持因素,但马来西亚债券基金更直接受国家银行OPR走向、令吉与外资流向影响。债券一般在组合中扮演平衡波动的角色。",
+   "en": "Lower oil generally eases inflation pressure, which may be a mild support for bonds, but Malaysian bond funds are driven more directly by Bank Negara's OPR path, the ringgit and foreign flows. Bonds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/oil-falls-higher-u-inventories-175421387.html"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-24-m0",
   "kind": "summary",
   "time": "2026-12-24T09:00:00+08:00",
