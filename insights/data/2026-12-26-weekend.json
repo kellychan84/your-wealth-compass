@@ -1,0 +1,367 @@
+[
+ {
+  "id": "2026-12-26-w0",
+  "kind": "summary",
+  "time": "2026-12-26T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "周末回顾与下周前瞻:圣诞周美股连涨、中美延长贸易休战,但芯片出口法案令中国与台湾科技股承压;下周三公布联储会议纪要",
+   "en": "Weekend wrap and week ahead: Wall Street rose through Christmas week and the US-China truce was extended, but the chip export bill weighed on China and Taiwan tech; Fed minutes are due Wednesday"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,430.93",
+    "change": "+0.7% 周四",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "道琼斯",
+     "en": "Dow Jones"
+    },
+    "value": "50,539.15",
+    "change": "+0.9% 周四",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,547.52",
+    "change": "+2.05% 周",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "布伦特原油",
+     "en": "Brent crude"
+    },
+    "value": "$88.22",
+    "change": "-0.3% 周四",
+    "dir": "dn"
+   }
+  ],
+  "points": [
+   {
+    "zh": "美股圣诞前夕缩短交易日收高,标普500连续第二周上涨;美中同意把贸易休战延长六个月至7月10日。",
+    "en": "US stocks closed higher in the shortened Christmas Eve session, and the S&P 500 posted a second straight weekly gain; the US and China agreed to extend their trade truce six months to July 10."
+   },
+   {
+    "zh": "美国国会通过收紧对华AI芯片与设备出口的法案,特朗普称将签署;中国商务部警告反制,台湾与中国芯片股受压。",
+    "en": "Congress passed a bill tightening AI chip and equipment exports to China and Trump said he will sign it; China's Commerce Ministry warned of countermeasures, pressuring Taiwan and China chip stocks."
+   },
+   {
+    "zh": "马来西亚综指周涨2.05%至1,547.52点;下周三(12月30日)美联储公布12月会议纪要,日程清淡。",
+    "en": "Malaysia's FBM KLCI rose 2.05% on the week to 1,547.52; the Fed releases its December meeting minutes on Wednesday, Dec 30, in an otherwise light calendar."
+   }
+  ],
+  "takeaway": {
+   "zh": "圣诞周的市场表面平静,底下却有芯片法案、贸易休战和加息预期几股力量在拉扯。作为信托基金顾问,我提醒大家:假期里别被标题带着走,回头看看自己的目标、期限和风险承受度,比猜下一周的涨跌更重要。",
+   "en": "Christmas week looked calm on the surface, but the chip bill, the trade truce and rate-hike expectations were all pulling in different directions. As your unit trust consultant, my reminder is to avoid being led by headlines over the holidays; revisiting your goals, time horizon and risk tolerance matters more than guessing next week's moves."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-china-050347111.html"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/24/christmas-cheer-for-fbm-klci-ringgit-strengthens"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-w1",
+  "time": "2026-12-26T09:00:00+08:00",
+  "tags": [
+   "us"
+  ],
+  "title": {
+   "zh": "本周回顾:圣诞周美股连涨,道指首度站上50,000点,标普500连续第二周收高",
+   "en": "Week in review: Wall Street rose into Christmas, the Dow closed above 50,000 and the S&P 500 posted a second straight weekly gain"
+  },
+  "analysis": {
+   "zh": "美联社整理的数据显示,周四(圣诞前夕)缩短交易日,标普500收7,430.93点(+0.7%),道指收50,539.15点(+0.9%),纳斯达克收25,187.15点(+0.6%)。与上周五收盘相比,标普500约涨1.8%、道指约涨2.0%、纳指约涨1.2%(此为按两周收盘价自行计算)。AI芯片相关股走强,帮助市场从前一周接近12%的回撤中稳住。就像跑了一段下坡路后终于喘口气,但路还没走完。",
+   "en": "AP's tally shows the shortened Christmas Eve session closing with the S&P 500 at 7,430.93 (+0.7%), the Dow at 50,539.15 (+0.9%) and the Nasdaq Composite at 25,187.15 (+0.6%). Against last Friday's closes, that works out to roughly +1.8% for the S&P 500, +2.0% for the Dow and +1.2% for the Nasdaq (my own calculation from the two closes). AI chip stocks recovered, helping steady the market after the S&P 500 had fallen nearly 12% below its record the week before. It feels like catching your breath after a steep downhill stretch, with the road not yet finished."
+  },
+  "dda": {
+   "zh": "指数创新高或大涨之后,很容易让人想\"等回调再投\"。定期定额(DDA)的好处是不必猜时点,按计划每月投入,价格高低都参与,把情绪放一边。",
+   "en": "After indexes bounce or hit milestones it is tempting to wait for a pullback. Regular (DDA) investing removes the need to pick the timing: you invest on schedule through highs and lows and keep emotion out of it."
+  },
+  "prs": {
+   "zh": "年底是回顾退休目标的好时机。若尚未用足每年最高RM3,000的PRS税务减免额度,可以在年底前了解一下自己的缴款情况,但应以退休目标为先,而不是为了税务。",
+   "en": "Year-end is a good moment to review retirement goals. If you have not yet used the PRS tax relief of up to RM3,000 a year, it may be worth checking your contributions before the year closes, though the retirement goal should come first, not the tax break."
+  },
+  "lump": {
+   "zh": "市场在两周内由明显回撤转为反弹,说明短期波动可能很大。有单笔资金的人通常可考虑分批进场以分散时点风险,同时检查自己是否过度集中在少数科技股,并确保配置符合目标与风险承受度。",
+   "en": "The market swung from a notable drawdown to a rebound within two weeks, showing how large short-term moves can be. Those with a lump sum may consider phasing in to spread timing risk, check whether they are concentrated in a few tech names, and make sure the mix matches their goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国10年期国债收益率维持在约5.03%的高位,对大马债券基金而言,全球利率偏高可能让国家银行与外资流向更受关注。大马政府债券(MGS)与企业债/伊斯兰债券(sukuk)的表现,通常与利率预期和令吉走势相关;债券基金在组合中一般起平衡波动的作用。",
+   "en": "The US 10-year Treasury yield held near 5.03%. For Malaysian bond funds, elevated global yields may keep attention on Bank Negara's stance and on foreign flows. MGS and corporate bond/sukuk performance generally follows rate expectations and the ringgit, and bond funds usually play the role of balancing portfolio swings."
+  },
+  "source": {
+   "name": "Yahoo Finance (AP)",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-china-050347111.html"
+  }
+ },
+ {
+  "id": "2026-12-26-w2",
+  "time": "2026-12-26T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech",
+   "us"
+  ],
+  "title": {
+   "zh": "美国芯片出口法案进入签署阶段,北京考虑扩大稀土出口限制作为反制",
+   "en": "US chip export bill heads for signature as Beijing weighs broader rare earth export curbs in response"
+  },
+  "analysis": {
+   "zh": "据路透社报道、由The Standard转载:两名知情人士称,中国正考虑大幅扩大稀土出口限制,甚至包括全面禁令,以回应美国限制对华先进AI芯片与芯片设备的法案。目前中国管制涵盖17种稀土中的7种,而2025年10月宣布的更广泛限制因贸易休战而暂停,该暂停将于1月10日到期。路透社无法确认中国是否已决定采取行动。这像两个邻居在争论围墙的高度,谁先加高都会影响整条街。",
+   "en": "Reuters, carried by The Standard, reports that two people familiar with the matter say China is considering broad new rare earth export restrictions, including a possible outright ban, in response to US legislation restricting China's access to advanced AI chips and chipmaking equipment. Current Chinese controls cover seven of the 17 rare earth elements, and broader curbs announced in October 2025 were suspended under the trade truce, with that suspension expiring on January 10. Reuters could not determine whether Beijing has decided to act. It is like two neighbours arguing over the height of a fence: whoever raises it first affects the whole street."
+  },
+  "dda": {
+   "zh": "政策消息会让科技与半导体相关基金短期波动变大。定期定额(DDA)按月分批投入,不需要为每则新闻调整计划,时间会帮助平滑成本。",
+   "en": "Policy headlines can make technology and semiconductor-related funds more volatile in the short run. Regular (DDA) investing spreads purchases month by month, so there is no need to change the plan for each headline, and time helps smooth the average cost."
+  },
+  "prs": {
+   "zh": "退休投资的期限通常长达数十年,短期的地缘政治消息不太会改变长期目标。检视PRS基金的全球分散程度,了解自己持有多少科技相关敞口,是更实际的做法。",
+   "en": "Retirement investing usually runs over decades, so short-term geopolitical headlines rarely change the long-term goal. A practical step is to review how diversified your PRS fund is globally and how much technology exposure it holds."
+  },
+  "lump": {
+   "zh": "科技主题近期波动明显。单笔资金通常可考虑分批投入,同时留意是否过度集中在半导体或单一主题,并按自己的风险承受度来决定。",
+   "en": "Technology themes have been quite volatile lately. A lump sum may be phased in to spread timing risk, while checking for concentration in semiconductors or a single theme, in line with your own risk tolerance."
+  },
+  "bond": {
+   "zh": "供应链与贸易冲突升温可能推高通胀预期、影响利率走势,间接影响大马政府债券与企业债/sukuk。对债券基金的直接影响可能有限,但它们在组合中通常起到平衡股市波动的作用。",
+   "en": "Supply-chain and trade tensions can feed inflation expectations and rate paths, indirectly affecting MGS and corporate bonds/sukuk. The direct effect on bond funds may be limited, but they generally act as a balancer against equity swings."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352166/China-weighs-broader-rare-earth-export-curbs-in-showdown-over-US-chip-bill-sources-say"
+  }
+ },
+ {
+  "id": "2026-12-26-w3",
+  "time": "2026-12-26T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "中国蓝筹股本周料周跌2%、两个月来最差,芯片设备与材料股重挫",
+   "en": "China blue chips head for a 2% weekly loss, the worst in two months, as chip equipment and materials stocks slump"
+  },
+  "analysis": {
+   "zh": "据CNBC周五报道,沪深300指数午盘下跌0.5%,本周料累计下跌2%,为两个月来最差的一周;上证指数跌0.4%,香港市场因公共假期休市。受美国收紧芯片管制消息拖累,追踪中国芯片材料与设备制造商的指数下跌4%;稀土股则上涨。华泰证券称短期持谨慎态度,央行周四的声明也缺少具体的股市支持措施。",
+   "en": "CNBC reported on Friday that the CSI300 was down 0.5% at midday and heading for a 2% weekly loss, its worst week in two months, while the Shanghai Composite fell 0.4% and Hong Kong was shut for a public holiday. An index tracking China's chipmaking materials and equipment makers slumped 4% on the tighter US chip curbs, while rare earth stocks rose. Huatai Securities said it is cautious in the short term, and a central bank statement on Thursday lacked specific measures to support stocks."
+  },
+  "dda": {
+   "zh": "海外市场与中国相关的基金波动加大时,DDA的纪律更显重要:每月按计划投入,不因一周的跌幅而中断,也不需要预测政策走向。",
+   "en": "When funds linked to China see bigger swings, the discipline of DDA matters more: keep investing on schedule rather than stopping after one weak week, and without trying to predict policy."
+  },
+  "prs": {
+   "zh": "退休规划需要多元化。若PRS或其他长期基金包含中国与亚洲股票,可以了解其占比与风险水平,确保与自己的退休年限相符。",
+   "en": "Retirement planning benefits from diversification. If your PRS or other long-term funds include China and Asian equities, it helps to understand their weight and risk level and whether they suit your retirement horizon."
+  },
+  "lump": {
+   "zh": "单一市场连续下跌后,有人想趁低一次投入。原则上应先确认这笔钱的用途与期限,通常可分批进入,并避免过度集中于单一国家或行业。",
+   "en": "After a market falls for a stretch, some people feel like investing everything at once. In principle, first confirm what the money is for and its time frame, consider phasing in, and avoid concentrating in one country or sector."
+  },
+  "bond": {
+   "zh": "中国股市的下跌对大马债券基金的直接影响可能不大;但若引发区域资金流向变化与令吉波动,则可能间接影响外资持有的MGS。债券基金在组合中通常起稳定作用。",
+   "en": "A fall in China stocks may have limited direct effect on Malaysian bond funds, but a shift in regional flows and ringgit moves could indirectly affect foreign holdings of MGS. Bond funds generally serve as a stabiliser in a portfolio."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
+  }
+ },
+ {
+  "id": "2026-12-26-w4",
+  "time": "2026-12-26T09:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "台股周二因美国众议院通过芯片出口管制法案重挫2.16%,台积电跌2.28%",
+   "en": "Taiex fell 2.16% on Tuesday as the US House passed the chip export control bill, with TSMC down 2.28%"
+  },
+  "analysis": {
+   "zh": "Focus Taiwan报道,周二(12月22日)台湾加权指数收38,667.49点,下跌853.20点(2.16%);台积电跌2.28%至新台币2,145元,拖累指数约400点。美国众议院通过的法案旨在限制中国取得敏感技术,并会惩罚未收紧出口管制的美国盟友。分析师称,更严格的执法与客户背景审查可能延迟出货、推高成本;外资当天净卖出新台币158.1亿元。本周稍后台股在贸易休战消息下反弹。",
+   "en": "Focus Taiwan reported that on Tuesday, Dec 22, the Taiex closed at 38,667.49, down 853.20 points (2.16%), with TSMC falling 2.28% to NT$2,145 and accounting for about 400 points of the drop. The bill passed by the US House aims to limit China's access to sensitive technology and would penalise US allies that fail to tighten their own export controls. Analysts said stricter enforcement and customer background checks could delay shipments and raise costs, and foreign institutions were net sellers of NT$15.81 billion that day. Taiwan shares later rebounded on the trade truce news."
+  },
+  "dda": {
+   "zh": "台积电在许多全球科技与亚洲基金中占比不小,所以这类消息会影响基金净值。DDA不需预测单日涨跌,长期按月投入,通常可以平滑波动。",
+   "en": "TSMC carries a meaningful weight in many global tech and Asian funds, so news like this can move fund NAVs. DDA does not require predicting single-day moves, and investing monthly over the long run generally smooths out volatility."
+  },
+  "prs": {
+   "zh": "PRS基金若含亚洲科技股,单一公司占比较高时,指数下跌会更明显。了解基金的前十大持股,有助于判断集中度是否符合自己的退休目标。",
+   "en": "If a PRS fund holds Asian tech, a high weight in a single company makes index drops more noticeable. Checking a fund's top holdings helps judge whether the concentration fits your retirement goal."
+  },
+  "lump": {
+   "zh": "单笔资金进入科技主题基金时,通常可分批投入以分散时点风险,并留意是否过度集中在半导体,选择与目标和风险承受度相符的组合。",
+   "en": "When putting a lump sum into technology-themed funds, phasing in may spread timing risk, and it is worth watching concentration in semiconductors and choosing a mix that matches your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台股下跌对大马债券基金的直接影响有限。不过股市动荡时,债券基金通常较平稳,在组合中起到平衡作用;留意利率与令吉走势才是债券基金的主要变量。",
+   "en": "The Taiwan stock drop has limited direct effect on Malaysian bond funds. When equities are turbulent, bond funds are usually steadier and balance a portfolio; interest rates and the ringgit are the main drivers for them."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612220015"
+  }
+ },
+ {
+  "id": "2026-12-26-w5",
+  "time": "2026-12-26T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指圣诞前夕涨0.7%至1,547.52点,周涨2.05%;令吉升至4.1560",
+   "en": "FBM KLCI gains 0.7% to 1,547.52 on Christmas Eve, up 2.05% on the week; ringgit firms to 4.1560"
+  },
+  "analysis": {
+   "zh": "The Star报道,周四马股收1,547.52点,涨10.75点(0.7%),接近盘中高点;整周比上周五的1,516.48点上升31.04点(2.05%)。令吉兑美元升0.33%至4.1560,但今年迄今仍下跌2.37%。交易商指出,美中贸易休战延长提振区域情绪,年底的蓝筹股装饰橱窗(window dressing)也有帮助;外资周三仍净卖出1.48亿令吉,本地机构净买入1.63亿令吉。",
+   "en": "The Star reported that the FBM KLCI closed Thursday at 1,547.52, up 10.75 points (0.7%) and near its intraday high; over the week it gained 31.04 points (2.05%) from last Friday's 1,516.48. The ringgit firmed 0.33% to 4.1560 against the US dollar but is still down 2.37% year to date. Dealers said the extended US-China truce lifted regional sentiment and year-end window dressing in some blue chips helped, while foreign investors were net sellers of RM148 million on Wednesday against RM163 million of net buying by local institutions."
+  },
+  "dda": {
+   "zh": "马股经过连续下跌后反弹,提醒我们市场有起有落。DDA每月按计划投入,不必猜测谷底在哪里,长期下来通常能平均成本。",
+   "en": "The local market bounced after a long losing run, a reminder that markets go both ways. DDA means investing on schedule each month without guessing the bottom, which over time generally averages the cost."
+  },
+  "prs": {
+   "zh": "退休资金的时间很长,马股短期涨跌不应改变整体规划。可以用年底检视PRS基金的资产配置与费用,并确认每年最高RM3,000税务减免的使用情况。",
+   "en": "Retirement money has a long horizon, so short-term local moves should not rewrite the whole plan. Year-end is a good time to review your PRS fund's allocation and fees and check how much of the RM3,000 annual tax relief you have used."
+  },
+  "lump": {
+   "zh": "一周上涨2%不代表趋势已转向。若有单笔资金,通常可考虑分批投入、检查是否集中在少数本地蓝筹,并配合自己的目标与风险承受度。",
+   "en": "A 2% weekly gain does not mean the trend has turned. With a lump sum, phasing in, checking concentration in a few local blue chips and matching your goals and risk tolerance are sensible principles."
+  },
+  "bond": {
+   "zh": "令吉走强、外资流向与国家银行的利率立场,是大马债券基金(MGS、企业债与sukuk)的主要观察点。令吉回稳通常对外资持有的债券较有利,但仍可能随外围利率变化。",
+   "en": "A firmer ringgit, foreign flows and Bank Negara's rate stance are the key things to watch for Malaysian bond funds (MGS, corporate bonds and sukuk). A steadier ringgit is generally supportive of foreign holdings, though outside interest rates can still change the picture."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/24/christmas-cheer-for-fbm-klci-ringgit-strengthens"
+  }
+ },
+ {
+  "id": "2026-12-26-w6",
+  "time": "2026-12-26T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "现货黄金圣诞前夕报3,636.67美元,较一周前低约1.2%,较一年前低近19%",
+   "en": "Spot gold at $3,636.67 on Christmas Eve, about 1.2% below a week ago and nearly 19% below a year earlier"
+  },
+  "analysis": {
+   "zh": "雅虎财经的黄金价格页面显示,12月24日(美东下午4点)现货黄金报每盎司3,636.67美元,较前一收盘3,616.99美元上涨19.68美元(0.54%),较一年前的4,479.70美元低18.82%。当天早晨的同一系列报道曾显示约3,647美元,一周前为3,690.54美元,因此本周整体略低。投资者仍在平衡通胀、央行政策与美元走势。",
+   "en": "Yahoo Finance's gold price page shows spot gold at $3,636.67 an ounce as of 4 p.m. ET on Dec 24, up $19.68 (0.54%) from the previous close of $3,616.99 and 18.82% below $4,479.70 a year earlier. The same series showed about $3,647 that morning and $3,690.54 a week earlier, so the week as a whole was slightly lower. Investors continue to weigh inflation, central bank policy and the dollar."
+  },
+  "dda": {
+   "zh": "黄金价格受通胀与利率预期影响,波动可能不小。DDA的重点在于长期分批投入、保持纪律,而不是追逐某一资产的短期涨跌。",
+   "en": "Gold can swing on inflation and rate expectations. The point of DDA is steady, disciplined investing over time rather than chasing the short-term moves of any one asset."
+  },
+  "prs": {
+   "zh": "退休组合通常追求多元化,黄金只是其中一种可能的分散工具,不必因其短期涨跌而改变整体退休规划。",
+   "en": "Retirement portfolios generally aim for diversification, and gold is only one possible diversifier; short-term moves need not change the overall retirement plan."
+  },
+  "lump": {
+   "zh": "黄金较一年前低近两成,说明避险资产也会有大幅回撤。单笔资金通常应先确认目的与期限,分批进入以分散时点风险,并避免集中在单一资产上。",
+   "en": "Gold being nearly 20% below a year ago shows even defensive assets can have large drawdowns. For a lump sum, first confirm purpose and time frame, consider phasing in to spread timing risk, and avoid concentrating in a single asset."
+  },
+  "bond": {
+   "zh": "黄金与美元、实际利率关系密切。若全球利率持续偏高,大马债券基金可能面对估值压力,但同时票息也可能较有吸引力;债券基金在组合中通常起平衡作用。",
+   "en": "Gold is closely tied to the dollar and real interest rates. If global rates stay high, Malaysian bond fund valuations may face pressure while coupons may look more attractive; bond funds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-24-110915832.html"
+  }
+ },
+ {
+  "id": "2026-12-26-w7",
+  "time": "2026-12-26T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "核心PCE升至3.4%、10年期美债收益率逾5%,市场预期1月加息",
+   "en": "Core PCE at 3.4% and the 10-year Treasury yield above 5% as markets price a January Fed hike"
+  },
+  "analysis": {
+   "zh": "Investing.com的分析文章指出,美国年度核心PCE升至3.4%,为约三年高位;10年期美债收益率保持在5%以上。市场预计1月加息约22个基点,到2027年底再加约55个基点。其他数据显示,耐用品订单下降1.6%、新屋销售下跌11.1%、消费者信心降至92.2,第四季GDP追踪约2.2%(第三季为4.3%)。这像一杯水加热的同时容器却在变小:价格压力仍在,而增长在放缓。",
+   "en": "An Investing.com analysis piece notes annual core PCE inflation rose to 3.4%, its highest in roughly three years, while the 10-year Treasury yield held above 5%. Markets price about 22 basis points of tightening in January and about 55 more through the end of 2027. Other data showed durable goods orders down 1.6%, new home sales down 11.1%, consumer confidence at 92.2 and Q4 GDP tracking about 2.2% against 4.3% in Q3. It is like heating a pot while the pot itself shrinks: price pressure persists while growth slows."
+  },
+  "dda": {
+   "zh": "利率走高时股债都可能波动。DDA不需预测联储下一步,按月投入的纪律通常比押注利率方向更实际。",
+   "en": "When rates rise, both stocks and bonds can be volatile. DDA does not require forecasting the Fed's next move, and the discipline of monthly investing is usually more practical than betting on rate direction."
+  },
+  "prs": {
+   "zh": "较高的利率环境对退休储蓄是双面的:债券与存款收益较有吸引力,但通胀也会侵蚀购买力。检视退休目标所需的长期回报,比追逐利率更重要。",
+   "en": "A higher-rate environment cuts both ways for retirement savings: bond and deposit yields look more attractive, but inflation erodes purchasing power. Reviewing the long-term return your goal needs matters more than chasing rates."
+  },
+  "lump": {
+   "zh": "利率与通胀不确定时,单笔资金通常可分批投入以分散时点风险,检查是否过度集中于对利率敏感的板块,并符合自己的目标与风险承受度。",
+   "en": "When rates and inflation are uncertain, a lump sum may be phased in to spread timing risk, with a check on concentration in rate-sensitive sectors and fit with your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国利率走高可能影响国家银行的政策空间、令吉与外资流向,进而影响大马政府债券(MGS)与企业债/sukuk的价格。债券价格通常与收益率反向变动,但持有期间的票息也是回报来源。",
+   "en": "Higher US rates may affect Bank Negara's policy room, the ringgit and foreign flows, and in turn prices of MGS and corporate bonds/sukuk. Bond prices usually move opposite to yields, but coupons earned over the holding period are also a source of return."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/analysis/santa-rallies-trump-reverses-and-the-machines-keep-buying-200694240"
+  }
+ },
+ {
+  "id": "2026-12-26-w8",
+  "time": "2026-12-26T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "下周前瞻:12月30日公布联储会议纪要,日程清淡,元旦美股休市",
+   "en": "Week ahead: Fed minutes on Dec 30 in a light calendar, with US markets closed on New Year's Day"
+  },
+  "analysis": {
+   "zh": "CNBC的下周展望列出:周一(12/28)批发库存与达拉斯联储指数;周二(12/29)FHFA与Case-Shiller房价指数;周三(12/30)芝加哥PMI及下午2点(美东)联邦公开市场委员会(FOMC)会议纪要;周四(12/31)首次与连续申请失业金人数;周五(1/1)纽约证交所休市。市场预期联储最早1月再度加息。标普500的圣诞行情窗口为12月24日至1月5日,基金经理Justin Bergner认为行情\"可能已被提前\",并预计2027年上半年标普500在6,900至7,400点之间。",
+   "en": "CNBC's outlook for Dec 28 to Jan 1 lists: Monday (12/28) wholesale inventories and the Dallas Fed index; Tuesday (12/29) the FHFA and Case-Shiller home price indexes; Wednesday (12/30) Chicago PMI and, at 2 p.m. ET, the FOMC minutes; Thursday (12/31) initial and continuing jobless claims; and Friday (1/1) NYSE closed for New Year's Day. The Fed is expected to hike again as soon as January. The Santa Claus rally window runs Dec 24 to Jan 5, and Gabelli Funds' Justin Bergner said the rally \"could have been pulled forward\", expecting the S&P 500 to trade between 6,900 and 7,400 in the first half of 2027."
+  },
+  "dda": {
+   "zh": "节假日交易清淡,单日涨跌的参考价值有限。DDA不需要为一份会议纪要调整计划,按计划投入、新年再检视目标即可。",
+   "en": "Holiday trading is thin, so single-day moves tell us little. DDA does not need to change for one set of minutes: keep investing on plan and review your goals in the new year."
+  },
+  "prs": {
+   "zh": "新年是整理退休计划的好时机:确认PRS缴款、每年最高RM3,000的税务减免使用情况,以及退休目标是否需要调整。",
+   "en": "The new year is a good time to tidy up retirement plans: confirm PRS contributions, how much of the RM3,000 annual tax relief you have used, and whether your retirement goal needs adjusting."
+  },
+  "lump": {
+   "zh": "若有年终奖金或单笔资金,原则上先确认用途与期限,可考虑分批投入以分散时点风险,并检视是否过度集中,配合自己的风险承受度。",
+   "en": "If you have a year-end bonus or lump sum, the principle is to confirm its purpose and time frame first, consider phasing in to spread timing risk, check for over-concentration, and match your risk tolerance."
+  },
+  "bond": {
+   "zh": "联储会议纪要若释出更偏鹰派的信号,可能推高收益率、影响令吉与外资流向,对大马债券基金(MGS、企业债与sukuk)带来波动。债券基金在组合中通常起平衡作用,国家银行的OPR立场也值得留意。",
+   "en": "If the minutes sound more hawkish, yields may rise and affect the ringgit and foreign flows, bringing some volatility to Malaysian bond funds (MGS, corporate bonds and sukuk). Bond funds generally balance a portfolio, and Bank Negara's OPR stance is also worth watching."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html"
+  }
+ }
+]
