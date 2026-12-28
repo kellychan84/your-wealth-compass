@@ -2,6 +2,312 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-12-28-m0",
+  "kind": "summary",
+  "time": "2026-12-28T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股假期周收高但芯片出口新规压住科技股;美国期货小幅走低,今周看美联储会议纪要与12月底资金动向",
+   "en": "Wall Street ended the holiday week higher but chip export curbs weighed on tech; US futures edge lower ahead of Fed minutes"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500(12/24收市)",
+     "en": "S&P 500 (Dec 24 close)"
+    },
+    "value": "7,430.93",
+    "change": "+0.71%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "道琼斯(12/24收市)",
+     "en": "Dow Jones (Dec 24 close)"
+    },
+    "value": "50,539.15",
+    "change": "+0.86%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指(12/24收市)",
+     "en": "FBM KLCI (Dec 24 close)"
+    },
+    "value": "1,547.52",
+    "change": "+0.7%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "令吉兑美元(12/24)",
+     "en": "USD/MYR (Dec 24)"
+    },
+    "value": "4.1560",
+    "change": {
+     "zh": "令吉升0.33%",
+     "en": "ringgit +0.33%"
+    },
+    "dir": "up"
+   }
+  ],
+  "points": [
+   {
+    "zh": "假期周道指涨1.95%、标普500涨1.78%、纳指涨1.2%;周日晚美股期货小幅走低,韩股周一跌1.32%。",
+    "en": "In the holiday-shortened week the Dow gained 1.95%, S&P 500 1.78% and Nasdaq 1.2%; US futures slipped Sunday evening and Korea's Kospi fell 1.32% Monday."
+   },
+   {
+    "zh": "美国国会通过收紧先进芯片对华出口的法案,特朗普周日表示不会签署,但法案将在没有他签名下成为法律。",
+    "en": "Congress passed a bill tightening advanced-chip exports to China; Trump said Sunday he won't sign it but it will become law without his signature."
+   },
+   {
+    "zh": "美国自台湾进口34年来首次超过中国;富时隆综指假期周涨2.05%。",
+    "en": "US imports from Taiwan topped China's for the first time in 34 years; the FBM KLCI gained 2.05% in the holiday week."
+   }
+  ],
+  "takeaway": {
+   "zh": "年底成交清淡,单日数字不必看得太重。信托基金顾问更看重的是:让每月的定期定额继续稳稳进行,趁年底检查PRS供款,并留意科技股集中度。",
+   "en": "Year-end volumes are thin, so there is no need to over-read daily numbers. As a unit trust consultant, I care more about keeping monthly regular investing steady, checking PRS contributions before year-end and watching tech concentration."
+  },
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+   },
+   {
+    "name": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/352408/Week-Ahead-HK-exports-kick-off-holiday-thinned-week-China-PMI-Fed-minutes-and-US-chip-bill-deadline"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/24/christmas-cheer-for-fbm-klci-ringgit-strengthens"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-m1",
+  "time": "2026-12-28T09:00:00+08:00",
+  "tags": [
+   "us",
+   "fed"
+  ],
+  "title": {
+   "zh": "美股假期周收高:道指周涨1.95%,但11月PCE通胀3.8%、期货周日小幅走低",
+   "en": "Wall Street's holiday week ends higher: Dow +1.95%, but November PCE inflation is 3.8% and futures slip"
+  },
+  "analysis": {
+   "zh": "上周只有四个交易日,道指涨1.95%,标普500涨1.78%,纳指涨1.2%,是三大指数中最弱的。11月PCE物价指数按年升3.8%,扣除食品与能源后为3.4%;美联储本月已加息0.25个百分点至4%–4.25%。周日晚道指期货跌约0.1%,纳指100期货跌约0.26%,市场等待周三公布的联邦公开市场委员会会议纪要。就像年底的大扫除,先看清家里还剩什么,再决定明年怎么走。",
+   "en": "The holiday week had only four sessions: the Dow rose 1.95%, the S&P 500 1.78% and the Nasdaq 1.2%, the weakest of the three. The PCE price index rose 3.8% year on year in November, or 3.4% excluding food and energy, and the Fed raised rates by 0.25 percentage point to 4%-4.25% earlier this month. On Sunday evening Dow futures fell about 0.1% and Nasdaq-100 futures about 0.26% as investors wait for FOMC minutes due Wednesday. It is like a year-end spring clean: see what is left in the house before planning next year."
+  },
+  "dda": {
+   "zh": "通胀偏高、利率走高的环境里,市场波动可能变大。DDA每月定额投入通常能让你不必猜哪一天进场,把注意力放回长期目标。",
+   "en": "With inflation elevated and rates higher, markets can swing more. Monthly DDA generally means you do not have to guess the entry day and can keep focus on long-term goals."
+  },
+  "prs": {
+   "zh": "年底前可以顺便确认今年的PRS供款情况,了解每年最高RM3,000的税务减免。通胀较高时,退休所需的开销估算也值得重新检视。",
+   "en": "Before year-end, check this year's PRS contributions and read up on the tax relief of up to RM3,000 a year. When inflation runs higher, it is also worth revisiting your estimate of retirement spending."
+  },
+  "lump": {
+   "zh": "指数处于高位附近时,有单笔资金的朋友可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在少数科技股,是否符合自己的目标与风险承受度。",
+   "en": "With indices near highs, those holding a lump sum can learn how phasing in may spread timing risk, check whether the portfolio leans too heavily on a few tech names, and match it to their goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国通胀与加息预期可能推高全球利率预期,对马来西亚债券基金(MGS、企业债与伊斯兰债券)的影响主要透过国家银行OPR走向与令吉流向体现。债券在组合里一般扮演平衡波动的角色。",
+   "en": "US inflation and rate-hike expectations can lift global rate expectations. For Malaysian bond funds (MGS, corporate bonds and sukuk) the effect mainly comes through the path of Bank Negara's OPR and ringgit flows. Bonds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+  }
+ },
+ {
+  "id": "2026-12-28-m2",
+  "time": "2026-12-28T09:00:00+08:00",
+  "tags": [
+   "tech",
+   "us",
+   "cn"
+  ],
+  "title": {
+   "zh": "芯片出口新规压住科技股:芯片ETF单日跌4.7%,英伟达与超微回落",
+   "en": "Chip export curbs weigh on tech: semiconductor ETF falls 4.7% in a day, Nvidia and AMD slide"
+  },
+  "analysis": {
+   "zh": "美国国会通过进一步限制中国取得先进美国芯片技术的法案,可能要求盟友收紧本国供应链企业的出口管制。上周二VanEck半导体ETF单日跌4.7%,超微跌5.8%,英伟达跌4.6%,美光与博通各跌约3%;周三芯片股反弹,英伟达涨4.4%。分析师认为部分反应可能过度。像是邻居突然改了门禁规定,生意往来的人都得先重新确认流程。",
+   "en": "Congress passed legislation further restricting China's access to advanced US chip technology, which could require US allies to tighten export controls on their own supply-chain companies. Last Tuesday the VanEck Semiconductor ETF fell 4.7%, AMD 5.8%, Nvidia 4.6% and Micron and Broadcom about 3% each; chips rebounded Wednesday with Nvidia up 4.4%. Some analysts think part of the reaction may be overdone. It is like a neighbour suddenly changing the access rules: everyone who does business there must recheck the process first."
+  },
+  "dda": {
+   "zh": "单一主题的科技股可能出现较大波动。长期投资者可以通过DDA分批参与多元化的信托基金,让组合不必依赖某一家公司或某一个政策消息。",
+   "en": "Single-theme tech stocks can swing sharply. Long-term investors can use DDA into diversified unit trust funds so a portfolio does not depend on one company or one policy headline."
+  },
+  "prs": {
+   "zh": "许多退休组合通过基金间接持有大型科技股。借年底检查PRS,看看自己的基金组合集中度是否仍符合退休时间表。",
+   "en": "Many retirement portfolios hold large tech names indirectly through funds. Use the year-end PRS check to see whether concentration still fits your retirement timeline."
+  },
+  "lump": {
+   "zh": "热门主题短期大涨大跌时,有单笔资金的朋友可以了解分阶段投入的原则,同时检查是否已过度集中在芯片或AI概念。",
+   "en": "When a hot theme jumps and drops in the short term, those with a lump sum can learn the principle of phasing in and check for over-concentration in chips or AI."
+  },
+  "bond": {
+   "zh": "芯片政策对马来西亚债券基金的直接影响一般有限,但大马的半导体与数据中心行业可能受供应链调整影响,间接关系到经济增长与国家银行的利率判断。",
+   "en": "The direct effect on Malaysian bond funds is generally limited, but Malaysia's semiconductor and data-centre sectors may be touched by supply-chain adjustments, which indirectly relate to growth and Bank Negara's rate view."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+  }
+ },
+ {
+  "id": "2026-12-28-m3",
+  "time": "2026-12-28T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "us",
+   "fed"
+  ],
+  "title": {
+   "zh": "今周前瞻:美联储会议纪要、中国PMI与美国芯片法案1月1日期限",
+   "en": "Week ahead: Fed minutes, China PMI and the Jan 1 deadline on the US chip bills"
+  },
+  "analysis": {
+   "zh": "据英文虎报,香港11月出口数据周一公布,中国官方12月PMI周四公布(11月制造业49.4、非制造业49.7)。美联储在沃什领导下以12比0投票加息25个基点至4.00%–4.25%,会议纪要周四(港时)公布,下次议息1月26至27日。美国中国贸易休战已延长至2027年7月10日,但北京商务部12月25日誓言采取坚决反制,路透报道中国正考虑稀土出口限制。就像年底盘点行程表,未来几天有几个关键日子要圈起来。",
+   "en": "According to The Standard, Hong Kong's November trade data is due Monday and China's official December PMIs on Thursday (November: manufacturing 49.4, non-manufacturing 49.7). The Fed, under Chair Kevin Warsh, voted 12-0 to raise rates 25 basis points to 4.00%-4.25%, with minutes due Thursday HK time and the next meeting Jan 26-27. The US-China truce has been extended to July 10, 2027, but Beijing's Commerce Ministry vowed resolute countermeasures on Dec 25 and Reuters reported China is weighing rare earth export curbs. It is like marking a year-end calendar: a few key dates are coming in the days ahead."
+  },
+  "dda": {
+   "zh": "重要数据集中的一周,短期情绪可能摆动。DDA的做法是不预测数据结果,按计划定期投入,通常能降低择时的压力。",
+   "en": "A data-heavy week can swing short-term sentiment. DDA does not try to predict data outcomes; investing on schedule generally reduces the pressure of timing."
+  },
+  "prs": {
+   "zh": "中国PMI与美国利率路径会影响全球增长预期,而退休规划是长期的事。年底回顾PRS供款与目标进度,比追逐单周数据更有意义。",
+   "en": "China PMI and the US rate path shape global growth expectations, but retirement planning is long term. Reviewing PRS contributions and goal progress at year-end matters more than chasing one week's data."
+  },
+  "lump": {
+   "zh": "事件密集时,有单笔资金的朋友可以了解分阶段投入如何分散时机风险,并确认资金用途与时间表相符。",
+   "en": "When events cluster, those with a lump sum can learn how phasing in may spread timing risk and confirm that the money's purpose matches its timeline."
+  },
+  "bond": {
+   "zh": "美联储会议纪要若透露更高利率的取向,可能影响全球债券收益率与令吉走势,进而影响马来西亚债券基金的短期价格。持有至到期的收益来源一般仍是票息。",
+   "en": "If the Fed minutes point to higher rates, global bond yields and the ringgit may move, which can affect short-term prices of Malaysian bond funds. Coupon income generally remains the main source of return over the long run."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352408/Week-Ahead-HK-exports-kick-off-holiday-thinned-week-China-PMI-Fed-minutes-and-US-chip-bill-deadline"
+  }
+ },
+ {
+  "id": "2026-12-28-m4",
+  "time": "2026-12-28T09:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "美国自台湾进口34年来首次超过中国:AI芯片与电脑硬件是主因",
+   "en": "US imports from Taiwan overtake China for the first time in 34 years, driven by AI chips and computing hardware"
+  },
+  "analysis": {
+   "zh": "美国商务部数据显示,截至10月的12个月内,美国自台湾进口2,933亿美元,高于中国的2,895亿美元,台湾成为第三大进口来源。台湾进口额按年增66.8%,中国下降15.5%。台湾对美出口中约81.28%是资讯通信与影音产品;而中国对美出口有46%是消费品,台湾只有4%。这更像价值而非数量的转变。就像卖一个几万令吉的精密零件,比卖很多件小商品赚得多。",
+   "en": "US Census Bureau data show US imports from Taiwan reached US$293.3 billion in the 12 months through October, above China's US$289.5 billion, making Taiwan the third-largest source. Imports from Taiwan rose 66.8% while those from China fell 15.5%. About 81.28% of Taiwan's exports to the US were information, communication and audio-video products, while consumer goods made up 46% of US imports from China against 4% from Taiwan. It looks like a shift in value rather than volume, like selling a few high-priced precision parts instead of many small items."
+  },
+  "dda": {
+   "zh": "AI供应链集中在少数地区与公司,长期投资者通过DDA投资多元化信托基金,可以避免把所有希望放在单一主题上。",
+   "en": "The AI supply chain is concentrated in a few places and companies. Long-term investors using DDA into diversified unit trust funds avoid putting everything on one theme."
+  },
+  "prs": {
+   "zh": "退休资金的时间很长,贸易版图的改变会慢慢影响各国增长。PRS的多元配置概念,有助于分散单一地区的风险。",
+   "en": "Retirement money has a long horizon, and shifting trade patterns slowly affect growth across countries. The diversification idea in PRS funds may help spread single-region risk."
+  },
+  "lump": {
+   "zh": "科技与芯片主题近年涨幅较大,有单笔资金的朋友可以检查组合是否集中在亚洲芯片股,并了解分阶段投入的原则。",
+   "en": "Tech and chip themes have run up in recent years; those with a lump sum can check whether the portfolio is concentrated in Asian chip stocks and learn the principle of phasing in."
+  },
+  "bond": {
+   "zh": "这则新闻对马来西亚债券基金的直接影响有限。大马同属亚洲半导体供应链的一环,出口表现可能间接影响令吉与外资流向,债券一般扮演平衡组合波动的角色。",
+   "en": "The direct effect on Malaysian bond funds is limited. Malaysia is part of the Asian semiconductor supply chain, so exports may indirectly influence the ringgit and foreign flows; bonds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612270008"
+  }
+ },
+ {
+  "id": "2026-12-28-m5",
+  "time": "2026-12-28T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "地平线机器人拟向比亚迪旗下公司融资至多7.8亿港元,深化智驾合作",
+   "en": "Horizon Robotics to raise up to HK$780m from a BYD unit in a wider AI tie-up"
+  },
+  "analysis": {
+   "zh": "地平线机器人(9660)与比亚迪(1211)旗下Golden Link签约,以每股3.439港元发行约1.134亿股新股,筹资3.9亿港元,较12月24日收市价折让5%;另发行约9,286万份三年期认股权证,行使价4.20港元,全数行使可再筹3.9亿港元。双方签订五年框架,涵盖智能驾驶、智能座舱与车规级芯片。比亚迪持股将从0.02%升至0.73%。就像两家公司从买卖关系,升级为长期合伙。",
+   "en": "Horizon Robotics (9660) signed with Golden Link, a BYD (1211) unit, to issue about 113.4 million new shares at HK$3.439, a 5% discount to the Dec 24 close, raising HK$390 million; it will also issue about 92.86 million three-year warrants at HK$4.20, which could bring another HK$390 million if fully exercised. The five-year framework covers intelligent driving, smart cabins and automotive-grade chips, and BYD's stake would rise from 0.02% to 0.73%. It is like two firms moving from a buyer-seller relationship to a long-term partnership."
+  },
+  "dda": {
+   "zh": "单一公司的融资新闻,对长期投资者来说只是众多信息之一。DDA选择多元化信托基金,较不需要为个别公司的消息做判断。",
+   "en": "One company's financing is just one piece of information for long-term investors. DDA into diversified unit trust funds means you need not judge individual company headlines."
+  },
+  "prs": {
+   "zh": "退休资金通常不适合押注单一公司或单一主题。借此提醒自己检视PRS基金的资产配置是否与退休年限相符。",
+   "en": "Retirement money is generally not suited to a bet on one company or theme. Use this as a reminder to check whether your PRS fund mix fits your retirement horizon."
+  },
+  "lump": {
+   "zh": "新股与认股权证可能带来股权稀释等考量。有单笔资金的朋友在了解主题股时,可以先检查集中度,并对照自己的目标与风险承受度。",
+   "en": "New shares and warrants can bring considerations such as dilution. Those with a lump sum who read about theme stocks can first check concentration against their goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "这是企业融资新闻,对马来西亚债券基金没有直接影响。债券基金的表现一般更取决于利率、通胀与信用状况,在组合里扮演平衡角色。",
+   "en": "This is corporate financing news with no direct effect on Malaysian bond funds. Their performance generally depends more on rates, inflation and credit, and they act as a portfolio balancer."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352409/Horizon-Robotics-to-raise-up-to-780m-from-BYD-unit-in-wider-AI-tie-up"
+  }
+ },
+ {
+  "id": "2026-12-28-m6",
+  "time": "2026-12-28T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "圣诞前夕富时隆综指涨0.7%至1,547.52,令吉升至4.1560,假期周累涨2.05%",
+   "en": "FBM KLCI rises 0.7% to 1,547.52 on Christmas Eve, ringgit firms to 4.1560; week up 2.05%"
+  },
+  "analysis": {
+   "zh": "12月24日富时隆综指涨10.75点或0.7%,收1,547.52点,假期周累计涨31.04点或2.05%,连续三个交易日上扬。涨跌股比444对388,成交值是至少九个交易日以来最低。令吉兑美元升0.33%至4.1560,但今年以来仍下跌2.37%。交易员指美中休战延长与区域市场走强带来支持,预料年底前成交仍偏淡。就像商场节前人少,货价虽好看,但参考价值有限。",
+   "en": "On Dec 24 the FBM KLCI rose 10.75 points, or 0.7%, to 1,547.52, and gained 31.04 points, or 2.05%, over the holiday-shortened week, its third straight rise. Gainers beat losers 444 to 388 and trading value was the lowest in at least nine sessions. The ringgit strengthened 0.33% to 4.1560 against the US dollar but is still 2.37% lower year to date. Dealers credited the extended US-China truce and firmer regional markets, and expect trading to stay muted through year-end. It is like a mall before a holiday: prices look good but few people are shopping, so the signal is limited."
+  },
+  "dda": {
+   "zh": "本地市场在淡市里小幅反弹,不代表趋势已经改变。DDA每月定额投入,通常能帮助你不被短期情绪牵着走。",
+   "en": "A small rebound in a quiet market does not mean the trend has changed. Monthly DDA generally helps you avoid being led by short-term sentiment."
+  },
+  "prs": {
+   "zh": "年底是检查PRS供款的好时机,了解每年最高RM3,000的税务减免。令吉与本地股市波动,对退休这类长期目标的影响通常需要时间累积。",
+   "en": "Year-end is a good moment to check PRS contributions and the tax relief of up to RM3,000 a year. Ringgit and local-market swings generally take time to add up for long-term goals like retirement."
+  },
+  "lump": {
+   "zh": "成交清淡时价格波动可能被放大。有单笔资金的朋友可以了解分阶段投入的原则,并对照自己的目标与风险承受度。",
+   "en": "Prices can swing more in thin trading. Those with a lump sum can learn the principle of phasing in and match it with their goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "令吉走强与外资流向,可能影响马来西亚债券基金(MGS、企业债与伊斯兰债券)的情绪。债券价格主要受国家银行OPR与利率预期影响,在组合里一般扮演平衡波动的角色。",
+   "en": "A firmer ringgit and foreign flows may influence sentiment toward Malaysian bond funds (MGS, corporate bonds and sukuk). Bond prices are driven mainly by Bank Negara's OPR and rate expectations, and bonds generally act as a portfolio balancer."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/24/christmas-cheer-for-fbm-klci-ringgit-strengthens"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-26-w0",
   "kind": "summary",
   "time": "2026-12-26T09:00:00+08:00",
