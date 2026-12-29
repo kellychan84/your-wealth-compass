@@ -1,0 +1,336 @@
+[
+ {
+  "id": "2026-12-29-m0",
+  "kind": "summary",
+  "time": "2026-12-29T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股周一收低,芯片出口新规与美军打击古巴压住科技股;港股科技指数急跌3.48%,吉隆坡综指逆势升0.78%",
+   "en": "Wall Street slips on chip export curbs and the US strike on Cuba; Hang Seng Tech falls 3.48% while the FBM KLCI bucks the trend, up 0.78%"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,418.97",
+    "change": "-0.16%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq Composite"
+    },
+    "value": "25,090.63",
+    "change": "-0.38%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,559.61",
+    "change": "+0.78%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "美国10年期国债收益率",
+     "en": "US 10-year yield"
+    },
+    "value": "5.03%",
+    "change": "",
+    "dir": ""
+   }
+  ],
+  "points": [
+   {
+    "zh": "标普500跌0.16%,纳指跌0.38%;美国国会通过的芯片出口管制法案将不被总统阻挡,加上美军打击古巴,科技股承压。",
+    "en": "The S&P 500 fell 0.16% and the Nasdaq 0.38% as the president said he won't block the chip export bill and the US struck Cuba."
+   },
+   {
+    "zh": "恒生指数跌1.38%至22,383点,恒生科技指数跌3.48%,中芯国际跌5.63%。",
+    "en": "The Hang Seng fell 1.38% to 22,383 and the Hang Seng Tech index fell 3.48%, with SMIC down 5.63%."
+   },
+   {
+    "zh": "富时隆综指在年底窗饰盘推动下升0.78%至1,559.61点,令吉兑美元小幅走弱至4.1655。",
+    "en": "The FBM KLCI rose 0.78% to 1,559.61 on year-end window-dressing, while the ringgit eased to 4.1655 per US dollar."
+   }
+  ],
+  "takeaway": {
+   "zh": "年底成交清淡,加上地缘消息,市场容易出现情绪化的波动。作为信托基金顾问,我更想提醒大家:不必被单日涨跌牵着走,让每月的定期定额继续进行,同时留意科技股是否占比过高。",
+   "en": "Thin year-end trading plus geopolitical headlines can make markets jumpy. As a unit trust consultant, my reminder is not to be pulled around by one day's moves: keep monthly regular investing going and watch whether tech makes up too much of your portfolio."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+   },
+   {
+    "name": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/28/fbm-klci-starts-final-trading-week-on-a-strong-note"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-m1",
+  "time": "2026-12-29T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "美股周一收低:芯片出口新规与美军打击古巴压住科技股,纳指跌0.38%",
+   "en": "Wall Street slips Monday as chip export rules and the US strike on Cuba weigh on tech; Nasdaq -0.38%"
+  },
+  "analysis": {
+   "zh": "周一道指跌0.11%至50,481.92,标普500跌0.16%至7,418.97,纳指跌0.38%至25,090.63。总统表示不会阻挡《2026年出口管制现代化法案》,市场解读为对AI相关股偏负面;同时美军打击古巴也让风险偏好降温。波动指数VIX升4.12%至15.43。就像天气预报说有雨,出门前多带把伞,不代表一定会下大雨。",
+   "en": "The Dow fell 0.11% to 50,481.92, the S&P 500 0.16% to 7,418.97 and the Nasdaq 0.38% to 25,090.63. The president said he will not block the Export Controls Modernization Act of 2026, which markets read as negative for AI-related stocks, while the US strike on Cuba also dampened risk appetite. The VIX rose 4.12% to 15.43. It is like a rain forecast: carrying an umbrella does not mean a storm is certain."
+  },
+  "dda": {
+   "zh": "单日下跌在长期投资里很常见。每月定期定额(DDA)通常让你在高低点都有投入,不需要猜哪一天最好。",
+   "en": "One-day dips are common in long-term investing. Monthly DDA generally means you invest through highs and lows without guessing the best day."
+  },
+  "prs": {
+   "zh": "退休规划的时间跨度很长,短期的科技股波动通常不会改变目标。年底前可以顺便了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning spans decades, so a short-term tech wobble generally does not change the goal. Before year-end it is also a good time to read up on the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "如果手上有单笔资金,可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在少数科技股,是否符合自己的目标与风险承受度。",
+   "en": "If you hold a lump sum, you can learn how phasing in may spread timing risk, check whether the portfolio leans too heavily on a few tech names, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国科技股的短期波动对马来西亚债券基金(MGS、企业债与伊斯兰债券)的直接影响通常有限,更多取决于利率与令吉走势。债券在组合里一般扮演平衡股市波动的角色。",
+   "en": "Short-term swings in US tech usually have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk), which depend more on rates and the ringgit. Bonds generally act as a balancer when equities wobble."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html"
+  }
+ },
+ {
+  "id": "2026-12-29-m2",
+  "time": "2026-12-29T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "美债10年期收益率升至5.03%,市场押注1月再加息的概率约83%,周三公布联储会议纪要",
+   "en": "10-year Treasury yield at 5.03% with about 83% odds of a January Fed hike; FOMC minutes due Wednesday"
+  },
+  "analysis": {
+   "zh": "CNBC报道,美国10年期国债收益率为5.032%,2年期为4.854%。根据CME FedWatch,市场认为1月再加息一次四分之一个百分点的概率约83%。美联储12月会议纪要将于12月30日(周三)公布,市场会从中寻找明年加息节奏的线索。收益率就像水位,水位升高,各类资产的“估值”都会被重新衡量。",
+   "en": "CNBC reports the US 10-year yield at 5.032% and the 2-year at 4.854%. CME's FedWatch tool puts the probability of another quarter-point hike in January at about 83%. The minutes of the Fed's December meeting come out Wednesday, Dec 30, and investors will look in them for clues on next year's pace. Yields are like a water level: when they rise, the value of every asset gets re-measured."
+  },
+  "dda": {
+   "zh": "利率偏高时股市可能更敏感。DDA的好处是不依赖预测利率,持续投入能让成本随时间平均。",
+   "en": "Equities can be more sensitive when rates are high. DDA does not rely on forecasting rates; steady investing generally averages your cost over time."
+  },
+  "prs": {
+   "zh": "较高的利率环境下,退休储蓄的收益来源也在变化。可以趁年底检查PRS供款进度,并了解每年最高RM3,000的税务减免。",
+   "en": "In a higher-rate world, the sources of retirement-saving returns change. Year-end is a good time to check PRS contribution progress and read up on the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "利率预期反复时,单笔投资者可以了解分阶段投入的原理,并检查自己的组合是否与目标和风险承受度相符。",
+   "en": "When rate expectations keep shifting, lump-sum investors can learn how phasing in works and check that the portfolio matches their goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美国收益率上升可能拉高全球利率预期,对马来西亚债券基金的影响主要透过国家银行OPR的走向、令吉与外资流向体现。已持有的债券价格通常对利率上升较敏感,而新买入的债券票息可能较高。",
+   "en": "Higher US yields can lift global rate expectations. For Malaysian bond funds the effect mainly comes through Bank Negara's OPR path, the ringgit and foreign flows. Existing bond prices are generally sensitive to rising rates, while newly bought bonds may carry higher coupons."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+  }
+ },
+ {
+  "id": "2026-12-29-m3",
+  "time": "2026-12-29T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "港股科技指数急跌3.48%:中芯国际跌5.63%,小米跌5.3%,美国芯片管制压顶",
+   "en": "Hang Seng Tech index plunges 3.48%: SMIC -5.63%, Xiaomi -5.3% as US chip curbs bite"
+  },
+  "analysis": {
+   "zh": "圣诞假期后复市,恒生指数跌313点或1.38%至22,383点,成交额1,570亿港元;恒生科技指数跌3.48%至3,495点。华虹半导体跌6.42%,中芯国际跌5.63%,小米跌5.3%,阿里巴巴跌3%,腾讯跌2%。报道指出芯片股承受沽压、AI相关股大幅下挫。这像是长假回来的第一天,大家先把手上的“风险”整理一遍。",
+   "en": "On the first session after the Christmas break the Hang Seng fell 313 points, or 1.38%, to 22,383 on HK$157 billion of turnover, and the Hang Seng Tech index fell 3.48% to 3,495. Hua Hong Semiconductor fell 6.42%, SMIC 5.63%, Xiaomi 5.3%, Alibaba 3% and Tencent 2%. The report says chipmakers faced selling pressure and AI-related shares dropped sharply. It is like the first day back from a long holiday, when everyone re-sorts their risks."
+  },
+  "dda": {
+   "zh": "中港科技股波动较大,对长期投资者来说,通过多元化的基金分散单一板块风险,并保持DDA纪律,通常比追涨杀跌更适合长期目标。",
+   "en": "China and Hong Kong tech can swing sharply. For long-term investors, diversified funds that spread single-sector risk and a disciplined DDA habit are generally more suitable than chasing moves."
+  },
+  "prs": {
+   "zh": "退休资金的投资期很长,单日的科技股急跌通常不是重点;更值得关注的是长期组合是否分散、费用是否合理。",
+   "en": "Retirement money has a long horizon, so a one-day tech drop is generally not the main point; whether the long-term portfolio is diversified and fees are reasonable matters more."
+  },
+  "lump": {
+   "zh": "板块集中度是这类行情的提醒:单笔资金的朋友可以检查自己是否过度集中于中国或科技主题,并了解分阶段投入如何分散时机风险。",
+   "en": "Moves like this are a reminder about concentration: lump-sum investors can check whether they lean too heavily on China or tech themes and learn how phasing in may spread timing risk."
+  },
+  "bond": {
+   "zh": "港股科技股下跌对马来西亚债券基金的直接影响有限,但全球风险情绪转弱时,资金可能更偏向防御资产,令吉与外资流向也会受影响。",
+   "en": "The drop in Hong Kong tech has limited direct effect on Malaysian bond funds, but when global risk sentiment weakens, money may lean toward defensive assets and ringgit and foreign flows can be affected."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday"
+  }
+ },
+ {
+  "id": "2026-12-29-m4",
+  "time": "2026-12-29T09:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台湾景气信号连续12个月亮红灯创纪录,但外资卖股、芯片管制不确定性令M1B转弱",
+   "en": "Taiwan's economy flashes red for a record 12th month, but foreign selling and chip-curb uncertainty cool M1B"
+  },
+  "analysis": {
+   "zh": "台湾国发会周一公布,11月景气对策信号综合判断分数为39分,较10月减1分,仍在代表景气热络的红灯区,连续12个月亮红灯,创1977年以来最长纪录。M1B因外资在全球科技股承压及美国AI管制不确定下卖超台股而由绿灯转黄蓝灯。同日台股加权指数收37,870.34点,跌0.45%。国发会预期出口明年仍将有双位数增长,但金融指标自第二季起转弱。红灯太久,就像发动机长时间满载运转,需要留意是否过热。",
+   "en": "Taiwan's National Development Council said on Monday that the November business signal score was 39, down 1 from October but still in the red-light zone for a booming economy, the 12th straight red month, the longest since the system began in 1977. M1B moved from green to yellow-blue because foreign investors sold Taiwanese stocks amid pressure on global tech and uncertainty over US AI chip rules. The Taiex closed at 37,870.34, down 0.45%, the same day. The NDC expects exports to keep growing at a double-digit pace next year but financial indicators to weaken from the second quarter. A long red streak is like an engine running at full load for a long time: worth watching for overheating."
+  },
+  "dda": {
+   "zh": "亚洲科技出口强劲,但股市已反映不少乐观预期。DDA持续投入能让你在不同阶段平均成本,而不必押注某个时点。",
+   "en": "Asian tech exports are strong, but equity prices may already reflect plenty of optimism. DDA lets you average your cost across stages without betting on one moment."
+  },
+  "prs": {
+   "zh": "退休规划里,区域与板块多元化比单押热门主题更重要。年底前可检视PRS供款与基金组合是否仍符合退休目标。",
+   "en": "In retirement planning, regional and sector diversification generally matters more than backing one hot theme. Before year-end, review PRS contributions and whether your funds still fit your retirement goal."
+  },
+  "lump": {
+   "zh": "景气过热的信号提醒我们留意估值与集中度。单笔资金可以了解分阶段投入的做法,并检查组合与自己的风险承受度是否匹配。",
+   "en": "Signs of overheating are a reminder to watch valuations and concentration. For a lump sum, learn how phasing in works and check the portfolio against your risk tolerance."
+  },
+  "bond": {
+   "zh": "台湾经济数据对马来西亚债券基金的直接影响较小,但亚洲科技周期会影响区域资金流向与令吉情绪。债券一般在组合里扮演稳定器。",
+   "en": "Taiwan's data has little direct effect on Malaysian bond funds, but the Asian tech cycle can influence regional fund flows and ringgit sentiment. Bonds generally serve as a stabiliser in a portfolio."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612280018"
+  }
+ },
+ {
+  "id": "2026-12-29-m5",
+  "time": "2026-12-29T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "富时隆综指逆势升0.78%至1,559.61点,年底窗饰盘撑市,区域股市多数下跌",
+   "en": "FBM KLCI bucks the regional downtrend, up 0.78% to 1,559.61 on year-end window-dressing"
+  },
+  "analysis": {
+   "zh": "周一富时隆综指收报1,559.61点,升12.09点或0.78%,日内在1,542.07至1,560.16点之间波动。涨跌股为450对493,成交18.6亿股,值13.3亿令吉。报道称上升动能来自年底窗饰盘带动的权重股买盘,但美军打击古巴与美国芯片出口管制的担忧可能限制涨幅。同日MSCI亚太(日本除外)指数跌1.17%,韩国综指跌2.05%。窗饰盘就像年底前把橱窗布置漂亮,不一定代表全年的故事改变了。",
+   "en": "The FBM KLCI closed at 1,559.61 on Monday, up 12.09 points or 0.78%, within a range of 1,542.07 to 1,560.16. Losers outnumbered gainers 493 to 450, with 1.86 billion shares worth RM1.33 billion traded. The report credits buying in index heavyweights linked to year-end window-dressing, though the US strike on Cuba and worries over US chip curbs could cap gains. MSCI's Asia ex-Japan index fell 1.17% and Korea's Kospi 2.05% the same day. Window-dressing is like tidying the shop window before year-end; it does not necessarily change the full-year story."
+  },
+  "dda": {
+   "zh": "年底窗饰盘带来的短期涨幅不宜过度解读。DDA让你持续投入,不需要因为一两天的涨跌而改变计划。",
+   "en": "Short-term gains from year-end window-dressing should not be over-read. DDA lets you keep investing without changing plans for a day or two of moves."
+  },
+  "prs": {
+   "zh": "本地股市年底表现不错,也是回顾退休目标的好时机。可检查今年PRS供款,并了解每年最高RM3,000的税务减免。",
+   "en": "A decent year-end for local equities is a good moment to review retirement goals. Check this year's PRS contributions and read up on the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "指数上涨后,单笔资金的朋友可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在少数权重股或某一行业。",
+   "en": "After an index rise, lump-sum investors can learn how phasing in may spread timing risk and check whether the portfolio is too concentrated in a few heavyweights or one sector."
+  },
+  "bond": {
+   "zh": "本地股市的短期涨跌对马来西亚债券基金的直接影响有限,债券基金更看国家银行OPR、通胀与令吉。股市波动时,债券一般发挥平衡组合的作用。",
+   "en": "Short-term local equity moves have limited direct effect on Malaysian bond funds, which depend more on Bank Negara's OPR, inflation and the ringgit. When equities swing, bonds generally help balance a portfolio."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/28/fbm-klci-starts-final-trading-week-on-a-strong-note"
+  }
+ },
+ {
+  "id": "2026-12-29-m6",
+  "time": "2026-12-29T09:00:00+08:00",
+  "tags": [
+   "my",
+   "fed"
+  ],
+  "title": {
+   "zh": "令吉兑美元收4.1655,避险需求推升美元;分析师称年底令吉大涨不容易",
+   "en": "Ringgit ends at 4.1655 per US dollar as haven demand lifts the greenback; analyst says big year-end gains are unlikely"
+  },
+  "analysis": {
+   "zh": "周一下午6时,令吉兑美元报4.1655/1700,较上周四收盘的4.1570/1615走弱。美军打击古巴增加了对美元等避险资产的需求,而本地投资者也对美中贸易紧张与美国芯片出口管制保持谨慎。SPI Asset Management的Stephen Innes表示,在美联储偏鹰的路径下,令吉年底前大幅升值恐怕不容易,而芯片限制的影响可能已大部分被市场消化。汇率就像跷跷板,一边是避险需求,另一边是风险偏好。",
+   "en": "At 6 pm on Monday the ringgit was at 4.1655/1700 against the US dollar, weaker than 4.1570/1615 at last Thursday's close. The US strike on Cuba increased demand for havens such as the dollar, and local investors stayed cautious over US-China trade tensions and the US chip export curbs. Stephen Innes of SPI Asset Management said that with the Fed on a hawkish path, significant ringgit gains into year-end will likely prove difficult, and much of the chip-restriction impact may already be priced in. An exchange rate is like a seesaw, with haven demand on one side and risk appetite on the other."
+  },
+  "dda": {
+   "zh": "令吉短期波动对投资海外基金的朋友有影响,但DDA长期持续投入能让汇率的影响随时间平均。",
+   "en": "Short-term ringgit moves matter for those investing in overseas funds, but steady long-term DDA generally averages out the exchange-rate effect over time."
+  },
+  "prs": {
+   "zh": "退休目标以令吉计算,投资海外资产时汇率会影响最终价值。规划PRS与其他退休储蓄时,可以了解不同资产与币种的分散作用。",
+   "en": "Retirement goals are counted in ringgit, so currency affects the value of overseas assets. When planning PRS and other retirement savings, learn how different assets and currencies can diversify."
+  },
+  "lump": {
+   "zh": "汇率波动提醒单笔投资者留意币种风险。可以了解分阶段投入如何分散时机风险,并检查海外资产占比是否符合自己的目标与风险承受度。",
+   "en": "Currency swings remind lump-sum investors of currency risk. Learn how phasing in may spread timing risk and check whether overseas exposure fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "令吉走弱与美元走强可能影响外资对马来西亚债券(MGS与伊斯兰债券)的流向,而国家银行OPR走向与美国利率差距也是关键。债券基金通常对利率比对汇率更敏感。",
+   "en": "A weaker ringgit and stronger dollar can influence foreign flows into Malaysian bonds (MGS and sukuk), and the Bank Negara OPR path and US rate gap are key. Bond funds are generally more sensitive to rates than to the exchange rate."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/28/ringgit-ends-lower-vs-greenback-on-safe-haven-demand-after-us-military-strike-on-cuba"
+  }
+ },
+ {
+  "id": "2026-12-29-m7",
+  "time": "2026-12-29T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "金价周一跌0.85%至每盎司3,593美元,距52周低位仅约1.7%;油价约80美元",
+   "en": "Gold falls 0.85% to $3,593 an ounce, about 1.7% above its 52-week low; oil near $80"
+  },
+  "analysis": {
+   "zh": "Yahoo Finance报道,周一美东时间下午4时现货金价报每盎司3,593.00美元,较前一收盘的3,623.82美元下跌0.85%,比一年前低20.63%。52周区间为3,533.11至5,518.21美元,目前仅高于低位约1.70%。同日原油约每桶80美元。收益率走高、美元转强时,不生息的黄金通常更受压。黄金像一块不派息的“压舱石”,利率越高,持有它的机会成本就越明显。",
+   "en": "Yahoo Finance reports spot gold at $3,593.00 an ounce at 4 pm ET on Monday, down 0.85% from the prior close of $3,623.82 and 20.63% lower than a year ago. The 52-week range is $3,533.11 to $5,518.21, so gold sits about 1.70% above its low. Crude oil was around $80 a barrel the same day. When yields rise and the dollar firms, non-interest-bearing gold is generally under more pressure. Gold is like a ballast stone that pays no dividend: the higher the rates, the more visible the cost of holding it."
+  },
+  "dda": {
+   "zh": "商品价格波动较大,DDA配合多元化的基金,通常比单押黄金或原油更适合长期投资者。",
+   "en": "Commodity prices can be volatile; DDA into diversified funds is generally more suitable for long-term investors than betting on gold or oil alone."
+  },
+  "prs": {
+   "zh": "退休资产的长期核心通常是多元化的组合,黄金短期的涨跌不必改变退休规划。重点是检查整体组合与PRS供款。",
+   "en": "The long-term core of retirement assets is generally a diversified portfolio, so short-term gold moves need not change retirement plans. The focus is on the overall portfolio and PRS contributions."
+  },
+  "lump": {
+   "zh": "黄金近一年大幅回落是集中风险的提醒。单笔资金可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中于某一类资产。",
+   "en": "Gold's big fall over the past year is a reminder of concentration risk. For a lump sum, learn how phasing in may spread timing risk and check that the portfolio is not overly concentrated in one asset class."
+  },
+  "bond": {
+   "zh": "油价与通胀预期可能影响利率走向,进而影响马来西亚债券基金(MGS与企业债)。油价较高时通胀压力可能上升,而债券在组合里一般扮演平衡波动的角色。",
+   "en": "Oil prices and inflation expectations can influence the path of rates and so Malaysian bond funds (MGS and corporate bonds). Higher oil may raise inflation pressure, and bonds generally act as a balancer in a portfolio."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-28-110950626.html"
+  }
+ }
+]
