@@ -338,6 +338,221 @@ window.INSIGHTS = [].concat(
 ],
 [
  {
+  "id": "2026-12-29-a1",
+  "time": "2026-12-29T17:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "港股收市回升:恒指升0.5%至22,496,联想领涨升7.4%",
+   "en": "Hong Kong shares trim early gains but close higher: Hang Seng +0.5% to 22,496, Lenovo up 7.4%"
+  },
+  "analysis": {
+   "zh": "周二恒生指数收报22,496点,升112点或0.5%,恒生科技指数升0.48%至3,512点,全日成交约1,380亿港元。联想升7.4%领涨蓝筹,华虹半导体升4%、中芯国际升1.3%;腾讯跌1%、美团跌1.43%、阿里巴巴跌0.37%。内地方面,上证综指升0.25%至3,562点。经过周一的急跌,今天更像是喘一口气,而不是方向改变。",
+   "en": "The Hang Seng Index closed Tuesday at 22,496, up 112 points or 0.5%, and the Hang Seng Tech Index rose 0.48% to 3,512, on turnover of about HK$138 billion. Lenovo led the blue chips with a 7.4% gain, Hua Hong Semiconductor rose 4% and SMIC 1.3%, while Tencent fell 1%, Meituan 1.43% and Alibaba 0.37%. On the mainland the Shanghai Composite gained 0.25% to 3,562. After Monday's sharp drop, today looks more like catching one's breath than a change of direction."
+  },
+  "dda": {
+   "zh": "一天的反弹不代表趋势转向,同样,前一天的急跌也不必惊慌。DDA每月定额投入通常能让你不必判断进场日。",
+   "en": "One day's rebound does not signal a trend change, and the previous day's sharp drop is no reason to panic. Monthly DDA generally means you do not have to pick an entry day."
+  },
+  "prs": {
+   "zh": "退休规划着眼于几十年,港股科技股的日常起伏通常不会改变长期目标。年底可顺便了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning looks decades ahead, so everyday swings in Hong Kong tech generally do not change the long-term goal. Year-end is a good time to read up on the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "有单笔资金的朋友可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在科技或单一市场,是否符合自己的目标与风险承受度。",
+   "en": "If you hold a lump sum, you can learn how phasing in may spread timing risk, and check whether the portfolio is too concentrated in tech or one market and fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股的日常波动对马来西亚债券基金(MGS、企业债与伊斯兰债券)的直接影响通常有限,主要透过全球风险情绪间接体现。债券一般扮演平衡股市波动的角色。",
+   "en": "Day-to-day moves in Hong Kong shares generally have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk), reaching them mainly through global risk sentiment. Bonds generally act as a balancer against equity swings."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352589/Hong-Kong-shares-trim-early-gains-to-close-higher-led-by-Lenovo"
+  }
+ },
+ {
+  "id": "2026-12-29-a2",
+  "time": "2026-12-29T17:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台股收盘大涨2.39%至38,774点,成交额约5,272亿新台币",
+   "en": "Taiwan shares close up 2.39% at 38,774.44 on turnover of NT$527.17 billion"
+  },
+  "analysis": {
+   "zh": "台湾加权指数周二收盘上涨904.1点或2.39%,报38,774.44点,成交额为5,271.7亿新台币(约159.2亿美元)。这与周一港股科技股的大跌形成对比,显示亚洲芯片相关市场的情绪在年底前仍然摇摆。就像同一片海上不同的船,浪来时摇晃的幅度并不一样。",
+   "en": "The Taiwan Stock Exchange benchmark closed Tuesday up 904.1 points, or 2.39%, at 38,774.44, with turnover of NT$527.17 billion (US$15.92 billion). The strength contrasts with Monday's sharp drop in Hong Kong tech and shows Asian chip-related sentiment is still swinging into year-end. It is like boats on the same sea: when the waves come, each rocks differently."
+  },
+  "dda": {
+   "zh": "市场一天涨、一天跌是常态。DDA每月定额让你在不同价位都有投入,不需要押注哪一天最好。",
+   "en": "Markets rising one day and falling the next is normal. Monthly DDA means you invest across different price levels without betting on the best day."
+  },
+  "prs": {
+   "zh": "退休规划的时间很长,亚洲科技股的单日大涨通常不应改变你的长期安排。可顺便检视今年的PRS供款与最高RM3,000税务减免。",
+   "en": "Retirement planning has a long horizon, so a big one-day gain in Asian tech generally should not change your long-term plan. It is also a good time to review this year's PRS contributions and the tax relief of up to RM3,000."
+  },
+  "lump": {
+   "zh": "单日大涨时更要留意组合是否过度集中在芯片或科技主题。可以了解分阶段投入如何分散时机风险,并匹配自己的目标与风险承受度。",
+   "en": "After a big one-day rise it is worth checking whether the portfolio leans too heavily on chips or tech. You can learn how phasing in may spread timing risk and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台股的涨跌对马来西亚债券基金(MGS、企业债与伊斯兰债券)的直接影响通常有限,债券更受利率与令吉影响,一般在组合里起平衡作用。",
+   "en": "Moves in Taiwan stocks generally have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk), which respond more to rates and the ringgit. Bonds generally play a balancing role in a portfolio."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612290008"
+  }
+ },
+ {
+  "id": "2026-12-29-a3",
+  "time": "2026-12-29T17:00:00+08:00",
+  "tags": [
+   "tech"
+  ],
+  "title": {
+   "zh": "中研院上调台湾2026年GDP增长预测至13.62%,AI需求带动出口与投资",
+   "en": "Academia Sinica lifts Taiwan's 2026 GDP growth forecast to 13.62% on AI-driven exports and investment"
+  },
+  "analysis": {
+   "zh": "中央研究院经济所把台湾2026年经济增长预测从7月的10.16%上调至13.62%,高于央行的13.50%。前三季增长14.36%,第四季预估11.66%;2027年预测为7.16%。动力来自AI与高效能运算带动的出口和民间投资,云端业者明年资本支出预计增长逾40%。研究所也提醒:即使AI需求持续增长,硬件投资未必同步增加。",
+   "en": "Academia Sinica's Institute of Economics raised its 2026 growth forecast for Taiwan to 13.62% from 10.16% in July, above the central bank's 13.50%. Growth was 14.36% in the first three quarters and is estimated at 11.66% in the fourth; the 2027 forecast is 7.16%. AI and high-performance-computing demand is lifting exports and private investment, with cloud providers' capital spending expected to rise more than 40% next year. The institute also cautioned that even if AI demand keeps growing, hardware investment may not rise in tandem."
+  },
+  "dda": {
+   "zh": "强劲的预测不等于市场一路向上。DDA定期定额的好处是用纪律面对起伏,不必因为一则好消息而改变节奏。",
+   "en": "A strong forecast does not mean markets only go up. The benefit of DDA is facing swings with discipline, without changing your rhythm because of one piece of good news."
+  },
+  "prs": {
+   "zh": "退休规划通常需要分散在不同地区与主题,不宜押注单一热门行业。年底可了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning generally benefits from spreading across regions and themes rather than leaning on one hot sector. Year-end is also a good time to read up on the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "当某个主题表现亮眼时,更要检查组合的集中度。可以了解分阶段投入如何分散时机风险,并确认是否符合自己的目标与风险承受度。",
+   "en": "When one theme shines, it is more important to check portfolio concentration. You can learn how phasing in may spread timing risk and confirm it fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台湾的经济数据对马来西亚债券基金(MGS、企业债与伊斯兰债券)的直接影响通常有限,主要透过区域情绪与资金流间接体现。债券一般扮演平衡股市波动的角色。",
+   "en": "Taiwan's economic data generally has limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk), reaching them mainly through regional sentiment and fund flows. Bonds generally act as a balancer against equity swings."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612290010"
+  }
+ },
+ {
+  "id": "2026-12-29-a4",
+  "time": "2026-12-29T17:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "令吉前景受压:年底流动性薄、美元强势,分析师对2026年底的预测为4.10至4.15",
+   "en": "Ringgit's positive trajectory under pressure: thin year-end liquidity and a strong dollar; MBSB sees 4.10–4.15 by year-end"
+  },
+  "analysis": {
+   "zh": "The Star报道,令吉在截至12月24日的一周收于4.158兑1美元,为四周来最强,富时隆综指当周升2.51%至1,547.52点。不过年底流动性偏薄、美元强势及市场预期美联储进一步加息,可能限制涨幅。MBSB研究预计令吉在2026年底落在4.10至4.15之间;Kenanga预计2027年底为3.90,但指出美联储若在2027年上半年持续加息是主要风险。预测只是参考,未必会实现。",
+   "en": "The Star reports the ringgit closed at 4.158 per US dollar in the week ended Dec 24, its strongest close in four weeks, while the FBM KLCI gained 2.51% over the week to 1,547.52. Thin year-end liquidity, US dollar strength and expectations of further Fed rate hikes could limit gains. MBSB Research expects the ringgit to end 2026 between 4.10 and 4.15; Kenanga sees 3.90 by end-2027 but names continued Fed hikes through the first half of 2027 as the main risk. Forecasts are references, not certainties."
+  },
+  "dda": {
+   "zh": "令吉与美元的波动会影响海外资产的换算价值,但DDA每月定额投入通常能分散进场汇率与价格的时机风险。",
+   "en": "Ringgit-dollar swings affect the converted value of overseas assets, but monthly DDA generally spreads the timing risk of both entry price and exchange rate."
+  },
+  "prs": {
+   "zh": "退休资金通常需要长期规划,令吉强弱会影响海外资产的价值,汇率因素值得纳入长期考虑。年底可了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement savings are planned over the long term, and ringgit strength or weakness affects the value of overseas assets, so currency is worth factoring in. Year-end is also a good time to read up on the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "有单笔资金投资海外资产的朋友,可以了解分阶段投入如何分散汇率与价格的时机风险,并确认是否符合自己的目标与风险承受度。",
+   "en": "If you plan to put a lump sum into overseas assets, you can learn how phasing in may spread both currency and price timing risk, and confirm it fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美联储加息预期与利差通常会影响令吉与外资流向,进而影响马来西亚债券基金(MGS、企业债与伊斯兰债券)。债券一般扮演平衡股市波动的角色,但利率变化也会带来价格波动。",
+   "en": "Fed hike expectations and the rate gap generally influence the ringgit and foreign flows, which in turn can affect Malaysian bond funds (MGS, corporate bonds and sukuk). Bonds generally act as a balancer for equity swings, though rate changes also move bond prices."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/29/ringgits-positive-trajectory-under-pressure"
+  }
+ },
+ {
+  "id": "2026-12-29-a5",
+  "time": "2026-12-29T17:00:00+08:00",
+  "tags": [
+   "commodities",
+   "fed"
+  ],
+  "title": {
+   "zh": "金价小幅回升至3,602美元,但今年料跌逾16%;Fed 1月加息概率约83%",
+   "en": "Gold ticks up to $3,602 as the dollar rally pauses, but is down over 16% this year; about 83% odds of a January Fed hike"
+  },
+  "analysis": {
+   "zh": "现货黄金周二早段升0.3%至每盎司3,602.22美元,周一曾跌逾1%;美元涨势暂歇,但仍接近21个月高位。今年金价累计下跌逾16%,有望是2013年以来最大年度跌幅。CME FedWatch显示1月加息概率约83%,Fed本月已加息至4.00%-4.25%。投资者等待周三公布的Fed会议纪要。黄金不产生利息,利率越高,持有它的吸引力往往越低。",
+   "en": "Spot gold rose 0.3% to $3,602.22 an ounce in early Tuesday trade after falling more than 1% on Monday, as the dollar rally paused near a 21-month high. Gold is down more than 16% in 2026 and on track for its biggest annual decline since 2013. CME FedWatch shows about 83% odds of a January hike after the Fed raised rates this month to 4.00%-4.25%, and investors await Wednesday's Fed minutes. Gold pays no interest, so higher rates tend to make it less attractive to hold."
+  },
+  "dda": {
+   "zh": "黄金年度大跌提醒我们,即使是被视为避险的资产也会下跌。DDA配合分散配置,通常比押注单一资产更平稳。",
+   "en": "Gold's big annual drop is a reminder that even assets seen as havens can fall. DDA combined with diversification is generally steadier than betting on a single asset."
+  },
+  "prs": {
+   "zh": "退休规划通常需要多元配置,不依赖单一资产。年底可顺便了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning generally benefits from diversification rather than reliance on a single asset. Year-end is also a good time to read up on the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单笔资金可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中于某一类资产,是否符合自己的目标与风险承受度。",
+   "en": "For a lump sum, you can learn how phasing in may spread timing risk, and check whether the portfolio is too concentrated in one asset class and fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "Fed加息预期与美元强势通常会影响令吉与外资流向,间接影响马来西亚债券基金(MGS、企业债与伊斯兰债券)。债券一般扮演平衡股市波动的角色。",
+   "en": "Fed hike expectations and a strong dollar generally influence the ringgit and foreign flows, indirectly affecting Malaysian bond funds (MGS, corporate bonds and sukuk). Bonds generally act as a balancer against equity swings."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html"
+  }
+ },
+ {
+  "id": "2026-12-29-a6",
+  "time": "2026-12-29T17:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "荷莫兹海峡再传油轮遇袭,布伦特原油约91美元",
+   "en": "Fresh tanker attacks in the Strait of Hormuz keep Brent near $91"
+  },
+  "analysis": {
+   "zh": "Investing.com报道,周一阿曼外海再有两艘油轮遭袭,伊朗革命卫队称三艘船在荷莫兹海峡触雷起火;自12月24日以来至少有九艘船只在波斯湾、荷莫兹海峡及阿曼湾遇袭。布伦特原油一度报91.21美元,WTI报80.88美元,两者今年都有望录得两位数涨幅。分析师认为这些袭击让市场维持地缘风险溢价。油价就像水管的压力,海峡一旦受阻,价格就容易上升。",
+   "en": "Investing.com reports two more tankers were attacked off Oman on Monday, and Iran's Revolutionary Guard said three ships hit mines in the Strait of Hormuz and caught fire; at least nine vessels have been attacked in the Gulf area since December 24. Brent traded at $91.21 and WTI at $80.88, and both are set to end the year with double-digit gains. Analysts say the attacks keep a geopolitical risk premium in the market. Oil is like water pressure in a pipe: once the strait is constrained, prices tend to rise."
+  },
+  "dda": {
+   "zh": "油价与通胀、利率息息相关。DDA每月定额投入让你不必猜测地缘消息何时影响市场。",
+   "en": "Oil is closely tied to inflation and interest rates. Monthly DDA means you do not have to guess when geopolitical headlines will hit markets."
+  },
+  "prs": {
+   "zh": "高油价可能推高通胀,而通胀会侵蚀退休储蓄的购买力,这是长期规划需要考虑的一环。年底也可了解PRS每年最高RM3,000的税务减免。",
+   "en": "Higher oil may push up inflation, which erodes the purchasing power of retirement savings, so it is part of long-term planning. Year-end is also a good time to read up on the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "地缘消息容易带来短期波动。单笔资金可以了解分阶段投入如何分散时机风险,并确认符合自己的目标与风险承受度。",
+   "en": "Geopolitical news can bring short-term swings. For a lump sum, you can learn how phasing in may spread timing risk and confirm it fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "油价上升可能推高通胀预期,并影响利率走势与令吉,进而影响马来西亚债券基金(MGS、企业债与伊斯兰债券)。债券一般扮演平衡股市波动的角色,但利率上升时价格也可能波动。",
+   "en": "Higher oil may lift inflation expectations and influence rates and the ringgit, which can affect Malaysian bond funds (MGS, corporate bonds and sukuk). Bonds generally act as a balancer for equities, though prices can also move when rates rise."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/analysis/oil-prices-rise-as-fresh-tanker-attacks-rock-the-strait-of-hormuz-200694363"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-28-m0",
   "kind": "summary",
   "time": "2026-12-28T09:00:00+08:00",
