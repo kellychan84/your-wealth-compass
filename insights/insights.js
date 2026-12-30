@@ -339,6 +339,206 @@ window.INSIGHTS = [].concat(
 ],
 [
  {
+  "id": "2026-12-30-a1",
+  "time": "2026-12-30T17:00:00+08:00",
+  "tags": ["my"],
+  "title": {
+   "zh": "吉隆坡综指午间转升至1,579.14点,年底窗饰盘支撑,连升五日后一度回吐",
+   "en": "FBM KLCI turns positive at midday to 1,579.14 on window dressing after an early dip following five straight gains"
+  },
+  "analysis": {
+   "zh": "富时隆综指早盘一度下跌5.93点至1,570.56点,午间收报1,579.14点,较前一日升2.65点。The Star指年底的窗饰盘支撑了股价,但美国攻击古巴的地缘不确定性,以及对AI相关网络攻击的担忧,令亚洲股市承压。午间跌多于涨,407对354,本地科技股下跌0.5%,房地产投资信托与种植板块分别升0.82%和0.77%。就像年底的商场促销,热闹之余也要看清楚真实的买气。",
+   "en": "The FBM KLCI fell as much as 5.93 points to 1,570.56 early on, then stood at 1,579.14 at midday, up 2.65 points. The Star credited year-end window-dressing for the support, while geopolitical uncertainty after the US attack on Cuba and fears of AI-linked cyberattacks weighed on Asian markets. Decliners led advancers 407 to 354, domestic technology fell 0.5%, while REITs and plantations rose 0.82% and 0.77%. It is a bit like a year-end sale: lively, but worth checking how real the buying is."
+  },
+  "dda": {
+   "zh": "年底的买盘与回吐都是短期现象。定期定额(DDA)通常让你不必判断哪一天进场最好,长期持续投入一般比追逐年底行情更从容。",
+   "en": "Year-end buying and profit-taking are both short-term features. Regular DDA investing generally means you need not pick the best day to enter, and steady contributions are usually calmer than chasing year-end moves."
+  },
+  "prs": {
+   "zh": "本地股市的单日起伏不会改变几十年的退休目标。年底前也可以了解PRS每年最高RM3,000的税务减免。",
+   "en": "A single day's swing in the local market does not change a retirement goal that spans decades. Before year-end you can also read up on the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "窗饰盘带动的涨势未必延续。手上有单笔资金的朋友,可以了解分阶段投入如何分散时机风险,并检查自己是否过度集中在少数板块,是否符合目标与风险承受度。",
+   "en": "A window-dressing lift may not last. If you hold a lump sum, you can learn how phasing in may spread timing risk, check concentration in a few sectors, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "股市午间的小幅波动对马来西亚债券基金(MGS、企业债与伊斯兰债券)的直接影响通常有限,后者更受国家银行OPR、通胀与令吉走势影响。债券一般在组合中扮演平衡股市起伏的角色。",
+   "en": "Small midday equity moves usually have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk), which depend more on Bank Negara's OPR, inflation and the ringgit. Bonds generally act as a balancer when equities swing."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/30/fbm-klci-moves-into-positive-territory-at-midday"
+  }
+ },
+ {
+  "id": "2026-12-30-a2",
+  "time": "2026-12-30T17:00:00+08:00",
+  "tags": ["cn", "tech"],
+  "title": {
+   "zh": "港股收升227点至22,723点:电动车股领涨,AI股因禁售期届满大跌",
+   "en": "Hong Kong shares close up 227 points at 22,723: EV makers rally while AI stocks tumble on lock-up expiries"
+  },
+  "analysis": {
+   "zh": "恒生指数周三收升227点或1.01%至22,723点,全日成交HK$1,716.3亿;恒生科技指数升0.37%至3,525点。比亚迪升6.37%、理想汽车升4.38%,而智谱(Z.AI)和MiniMax分别下跌近12%和约16%,禁售期届满释放大量股票,拖累AI应用与大模型股。上证综指升0.59%至3,583点。同一个市场里,冷热分明,正好提醒我们主题行情来得快、去得也快。",
+   "en": "The Hang Seng Index closed up 227 points, or 1.01%, at 22,723 on turnover of HK$171.63 billion, and the Hang Seng Tech Index gained 0.37% to 3,525. BYD rose 6.37% and Li Auto 4.38%, while Z.AI fell almost 12% and MiniMax about 16% as share lock-up expiries released a wave of stock in AI application and large-model names. The Shanghai Composite rose 0.59% to 3,583. Hot and cold in one market is a reminder that themes can rise and fade quickly."
+  },
+  "dda": {
+   "zh": "同一天里有的板块大涨、有的大跌,说明很难预测哪个主题领先。定期定额投资多元化的中国或亚洲信托基金,通常有助于分散进场时间与主题风险。",
+   "en": "With some sectors surging and others sliding on the same day, it is hard to predict which theme leads. Regular investing into diversified China or Asia unit trust funds may help spread entry timing and theme risk."
+  },
+  "prs": {
+   "zh": "退休规划里的地区与主题配置宜看长期,不必跟着单日涨跌调整。PRS每年最高RM3,000的税务减免也值得顺便了解。",
+   "en": "Regional and thematic exposure in retirement planning is best judged over the long term, not adjusted to daily moves. The PRS tax relief of up to RM3,000 a year is also worth learning about."
+  },
+  "lump": {
+   "zh": "单笔资金若考虑中国或港股主题,可以先了解分阶段投入如何分散时机风险,并检查单一主题(如电动车或AI)的集中度,是否符合自己的目标与风险承受度。",
+   "en": "If a lump sum is eyeing a China or Hong Kong theme, first learn how phasing in may spread timing risk and check concentration in a single theme such as EVs or AI against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股的行业轮动对马来西亚债券基金(MGS、企业债与伊斯兰债券)的直接影响通常有限,后者主要看国家银行OPR、通胀与令吉。债券在组合里一般用来平衡股市的大幅起伏。",
+   "en": "Sector rotation in Hong Kong usually has limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk), which mainly follow Bank Negara's OPR, inflation and the ringgit. Bonds generally help balance big equity swings."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352684/Hong-Kong-shares-rise-227-points-at-market-close-as-EV-makers-rally-AI-stocks-tumble"
+  }
+ },
+ {
+  "id": "2026-12-30-a3",
+  "time": "2026-12-30T17:00:00+08:00",
+  "tags": ["cn"],
+  "title": {
+   "zh": "中国宣布2027年购买新能源车最高补贴13,000元人民币",
+   "en": "China to offer up to 13,000 yuan subsidy for new EV purchases in 2027"
+  },
+  "analysis": {
+   "zh": "国家发改委与财政部宣布,2027年购买新能源车与混合动力车可获最高13,000元人民币补贴,金额为车价的最高6%;以旧换新最高15,000元,报废旧车最高20,000元。2026年的以旧换新计划并未涵盖新购新能源车。中国乘用车协会秘书长崔东树表示补贴“超出预期”,预测明年国内零售销量增长3%、新能源渗透率达75%。这就像政府替汽车市场添了一把柴火,看看能烧多久。",
+   "en": "The National Development and Reform Commission and the Ministry of Finance said buyers of new energy and hybrid vehicles in 2027 can get up to 13,000 yuan, capped at 6% of the car's price; trading in an old car can earn up to 15,000 yuan and scrapping one up to 20,000 yuan. The 2026 trade-in programme did not cover newly bought NEVs. Cui Dongshu of the China Passenger Car Association said the subsidies \"exceeded expectations\" and forecast 3% growth in domestic retail sales and 75% NEV penetration next year. It is like adding fuel to a sluggish car market, and we will see how long it burns."
+  },
+  "dda": {
+   "zh": "政策消息可能带动个别行业短期波动,但长期投资者通常通过信托基金分散在许多行业与公司。定期定额让你不必为单一政策消息做决定。",
+   "en": "Policy headlines can move individual sectors in the short term, but long-term investors in unit trust funds are generally spread across many industries and companies. Regular DDA means you need not make a decision on any single policy headline."
+  },
+  "prs": {
+   "zh": "退休规划看重的是稳定与分散,不需要追逐政策热点。可以顺便了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning values stability and diversification rather than chasing policy hot spots. You can also learn about the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "政策利好之后,单笔资金可以先了解分阶段投入如何分散时机风险,并检查是否已过度集中在汽车或单一主题,是否符合自己的目标与风险承受度。",
+   "en": "After a policy-driven lift, a lump sum can first learn how phasing in may spread timing risk, and check whether it is already concentrated in autos or a single theme, against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "中国汽车补贴对马来西亚债券基金没有直接影响,但中国需求关系到亚洲贸易与令吉走势,可能间接牵动利率预期。债券一般在组合中扮演平衡角色。",
+   "en": "China's car subsidy has no direct effect on Malaysian bond funds, but Chinese demand touches Asian trade and the ringgit and may indirectly shape rate expectations. Bonds generally play a balancing role in a portfolio."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352685/China-to-offer-up-to-13000-yuan-subsidy-for-new-EV-purchase-in-2027"
+  }
+ },
+ {
+  "id": "2026-12-30-a4",
+  "time": "2026-12-30T17:00:00+08:00",
+  "tags": ["cn", "tech"],
+  "title": {
+   "zh": "两家中国芯片设计公司港股首日大涨逾一倍:CVA创新升110%,XTX科技升115%",
+   "en": "Two Chinese chip designers more than double on Hong Kong debut: CVA Innovation +110%, XTX Technology +115%"
+  },
+  "analysis": {
+   "zh": "CVA创新(6155)以HK$38.88发售价上市,首日收HK$81.6,升110.13%;XTX科技(6678)发售价HK$37.88,收HK$81.15,升114.63%。两者合共集资约HK$9.73亿,CVA的散户部分获超额认购6,378.59倍,XTX为403.3倍,国际配售则分别约1.76倍和1.38倍。同日,PRM科技与合肥优必选机器人因市况而推迟上市。首日暴涨像开业当天的排队热潮,热闹不代表长期表现。",
+   "en": "CVA Innovation (6155) priced at HK$38.88 and closed its first day at HK$81.6, up 110.13%; XTX Technology (6678) priced at HK$37.88 and closed at HK$81.15, up 114.63%. Together they raised about HK$973.1 million; CVA's retail tranche was 6,378.59 times covered and XTX's 403.3 times, against about 1.76 and 1.38 times for the international offerings. PRM Technology and Hefei Youibot Robotics postponed their listings citing market conditions. A debut-day surge is like the queue on a shop's opening day: exciting, but not a sign of long-term performance."
+  },
+  "dda": {
+   "zh": "新股首日的暴涨暴跌很难预测。长期投资者通常透过信托基金分散投资,定期定额让你不必参与抢购热潮。",
+   "en": "First-day IPO swings are hard to predict. Long-term investors generally spread risk through unit trust funds, and regular DDA means you need not join a subscription frenzy."
+  },
+  "prs": {
+   "zh": "退休规划看的是几十年的稳健累积,新股热潮通常不是重点。可以顺便了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement planning is about steady accumulation over decades, and IPO excitement is generally not the point. You can also learn about the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "热门新股动辄数百倍超额认购,说明情绪高涨。单笔资金可以了解分阶段投入如何分散时机风险,检查科技主题的集中度,并符合自己的目标与风险承受度。",
+   "en": "Hundreds-of-times oversubscription signals high enthusiasm. A lump sum can learn how phasing in may spread timing risk, check concentration in tech themes, and fit your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股新股对马来西亚债券基金(MGS、企业债与伊斯兰债券)的直接影响通常有限。债券基金主要看OPR、通胀与令吉,在组合里一般用来平衡股市情绪的起落。",
+   "en": "Hong Kong IPOs usually have limited direct effect on Malaysian bond funds (MGS, corporate bonds and sukuk), which mainly follow the OPR, inflation and the ringgit. Bonds generally help balance swings in equity sentiment."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352682/Chinese-chip-designers-CVA-Innovation-and-XTX-Technology-surge-on-Hong-Kong-debuts"
+  }
+ },
+ {
+  "id": "2026-12-30-a5",
+  "time": "2026-12-30T17:00:00+08:00",
+  "tags": ["commodities"],
+  "title": {
+   "zh": "油价小幅回落:美国原油库存增加,抵消胡塞袭击沙特能源设施的影响",
+   "en": "Oil dips as a US crude stock build outweighs Houthi strikes on Saudi energy sites"
+  },
+  "analysis": {
+   "zh": "亚洲早盘布伦特原油下跌75美分或0.84%至88.62美元,WTI跌47美分至78.46美元。美国石油协会称美国原油库存上周增加850万桶,市场等待美国能源信息署周三的报告。也门胡塞武装称袭击了沙特南部的能源设施和延布附近的阿美泵站,但油价仅短暂受到支撑。相比早上的约91美元,油价已有回落,可见消息面推动的涨幅来去都快。",
+   "en": "Brent fell 75 cents, or 0.84%, to $88.62 and WTI 47 cents to $78.46 in early Asian trade. The American Petroleum Institute said US crude inventories rose by 8.5 million barrels last week, with the EIA's weekly report due Wednesday. Yemen's Houthis said they attacked energy facilities in southern Saudi Arabia and an Aramco pumping station near Yanbu, but the price lift was brief. Compared with the roughly $91 Brent in this morning's report, prices have eased, showing how headline-driven spikes can fade as fast as they arrive."
+  },
+  "dda": {
+   "zh": "油价的短线起落很难预测。长期投资者通常更看重多元分散,定期定额有助于平均进场成本,不必押注单一商品。",
+   "en": "Short-term oil swings are hard to predict. Long-term investors generally value diversification, and regular DDA may help average entry costs without betting on a single commodity."
+  },
+  "prs": {
+   "zh": "能源价格会影响长期通胀,而通胀是退休规划的重要变量。可以把通胀纳入目标估算,并了解PRS每年最高RM3,000的税务减免。",
+   "en": "Energy prices influence long-run inflation, a key variable in retirement planning. Build inflation into your target estimates and learn about the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "油价大幅波动时,单笔资金可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在能源或单一主题,是否符合自己的目标与风险承受度。",
+   "en": "When oil swings sharply, a lump sum can learn how phasing in may spread timing risk, and check for over-concentration in energy or one theme against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "油价回落可能略为缓和通胀预期,但地缘风险仍在。通胀预期会影响国家银行的利率判断,进而影响马来西亚债券基金(MGS、企业债与伊斯兰债券)的收益率走势。",
+   "en": "Easing oil may slightly soften inflation expectations, though geopolitical risk remains. Inflation expectations can shape Bank Negara's rate thinking and the yield path of Malaysian bond funds (MGS, corporate bonds and sukuk)."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html"
+  }
+ },
+ {
+  "id": "2026-12-30-a6",
+  "time": "2026-12-30T17:00:00+08:00",
+  "tags": ["us", "fed"],
+  "title": {
+   "zh": "美股期货小幅回升,市场等待美联储12月会议纪要;10年期美债收益率约5.07%",
+   "en": "US futures edge up as traders await the Fed's December minutes; 10-year Treasury yield about 5.07%"
+  },
+  "analysis": {
+   "zh": "美股周二收低,标普500跌0.34%至7,393.40点,纳指跌0.61%至24,936.33点,终结了圣诞行情的期待,但三大指数仍有望连续第四年全年上涨。隔夜期货小幅回升,10年期美债收益率约5.07%、30年期约5.466%。美联储今年累计加息50个基点,市场普遍预期1月再加息25个基点,联储局12月会议纪要将于周三公布。就像等待老师公布考试评语,市场的情绪会随字里行间的措辞而变。",
+   "en": "US stocks closed lower Tuesday, with the S&P 500 down 0.34% at 7,393.40 and the Nasdaq down 0.61% at 24,936.33, ending hopes of a Santa rally, though all three indexes are still on track for a fourth straight annual gain. Overnight futures edged up, the 10-year Treasury yield was about 5.07% and the 30-year about 5.466%. The Fed has raised rates by a cumulative 50 basis points this year, markets widely expect a 25-basis-point hike in January, and the December minutes are due Wednesday. It is like waiting for a teacher's comments on an exam: sentiment can turn on the wording."
+  },
+  "dda": {
+   "zh": "利率与会议纪要带来的短期波动,是长期投资的常态。定期定额(DDA)通常让你在不同价位持续投入,不必猜测消息发布后的市场反应。",
+   "en": "Short-term swings around rates and minutes are normal for long-term investors. Regular DDA investing generally means you keep contributing at different price levels without guessing how markets will react to a release."
+  },
+  "prs": {
+   "zh": "退休规划跨越几十年,会经历多个加息与降息周期。单次会议纪要通常不会改变长期目标,PRS每年最高RM3,000的税务减免也可以顺便了解。",
+   "en": "Retirement plans span decades and several rate cycles, so one set of minutes generally does not change the long-term goal. The PRS tax relief of up to RM3,000 a year is also worth learning about."
+  },
+  "lump": {
+   "zh": "利率偏高的环境下,单笔资金可以了解分阶段投入如何分散时机风险,检查组合对科技股与利率敏感资产的集中度,并符合自己的目标与风险承受度。",
+   "en": "In a higher-rate environment, a lump sum can learn how phasing in may spread timing risk, check concentration in tech and rate-sensitive assets, and fit your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美债收益率偏高、美联储可能继续加息,会影响全球利率预期,可能间接牵动马来西亚债券基金(MGS、企业债与伊斯兰债券)的短期估值,影响程度还看国家银行OPR与令吉走势。",
+   "en": "High US yields and possible further Fed hikes can shift global rate expectations and may indirectly affect the short-term valuations of Malaysian bond funds (MGS, corporate bonds and sukuk), depending also on Bank Negara's OPR and the ringgit."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-034723195.html"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-29-m0",
   "kind": "summary",
   "time": "2026-12-29T09:00:00+08:00",
