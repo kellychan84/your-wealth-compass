@@ -2,6 +2,343 @@
 window.INSIGHTS = [].concat(
 [
  {
+  "id": "2026-12-30-m0",
+  "kind": "summary",
+  "time": "2026-12-30T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "美股周二收低,美光领跌芯片股、10年期收益率升至约5.06%;吉隆坡综指连升五日至1,576.49点,台股大涨2.39%",
+   "en": "Wall Street ends lower as Micron leads chips down and the 10-year yield rises to about 5.06%; the FBM KLCI gains for a fifth day to 1,576.49 and Taiwan shares jump 2.39%"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,393.40",
+    "change": "-0.34%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "纳斯达克",
+     "en": "Nasdaq Composite"
+    },
+    "value": "24,936.33",
+    "change": "-0.61%",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,576.49",
+    "change": "+1.08%",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "恒生指数",
+     "en": "Hang Seng"
+    },
+    "value": "22,496",
+    "change": "+0.5%",
+    "dir": "up"
+   }
+  ],
+  "points": [
+   {
+    "zh": "标普500跌0.34%、纳指跌0.61%,美光因存储芯片价格增速放缓忧虑下跌4.54%;10年期美债收益率升至约5.06%。",
+    "en": "The S&P 500 fell 0.34% and the Nasdaq 0.61%; Micron dropped 4.54% on worries about slowing memory price growth, while the 10-year Treasury yield rose to about 5.06%."
+   },
+   {
+    "zh": "CME FedWatch显示,市场预期下月加息25个基点的概率约85%;现货黄金一度跌1.2%至3,551美元,美联储会议纪要周三公布。",
+    "en": "CME FedWatch shows about an 85% chance of a 25-basis-point hike next month; spot gold fell as much as 1.2% to $3,551 ahead of the Fed minutes on Wednesday."
+   },
+   {
+    "zh": "霍尔木兹海峡油轮遇袭,布伦特原油升至约91美元;吉隆坡综指在年底买盘带动下收1,576.49点。",
+    "en": "Tanker attacks in the Strait of Hormuz lifted Brent to about $91, while the FBM KLCI closed at 1,576.49 on year-end buying."
+   }
+  ],
+  "takeaway": {
+   "zh": "加息预期、油价和科技股波动同时出现,难免让人心里不踏实。作为信托基金顾问,我想提醒大家:年底的热闹与恐慌都是短期情绪,把重点放回自己的目标、期限和风险承受度,持续的定期定额比猜测单日涨跌更重要。",
+   "en": "Rate-hike bets, higher oil and wobbly tech stocks can make anyone uneasy. As a unit trust consultant, my reminder is that year-end excitement and worry are both short-term moods; keep your eyes on your goals, time horizon and risk tolerance, because steady regular investing matters more than guessing one day's move."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/29/bursa-malaysia-ends-higher-for-fifth-consecutive-session"
+   },
+   {
+    "name": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/352589/Hong-Kong-shares-trim-early-gains-to-close-higher-led-by-Lenovo"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-m1",
+  "time": "2026-12-30T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "美股周二收低:美光领跌芯片股,纳指跌0.61%,10年期收益率升至约5.06%",
+   "en": "Wall Street ends lower Tuesday: Micron leads chips down, Nasdaq -0.61%, 10-year yield rises to about 5.06%"
+  },
+  "analysis": {
+   "zh": "周二道指跌0.05%至50,455.94点,标普500跌0.34%至7,393.40点,纳指跌0.61%至24,936.33点。美光下跌4.54%,原因是市场担心存储芯片价格增速放缓;10年期美债收益率升至约5.06%,让估值偏高的科技股面对更大压力。这就像房贷利率上调,同样的房子在买家眼里就没那么划算了。",
+   "en": "The Dow fell 0.05% to 50,455.94, the S&P 500 0.34% to 7,393.40 and the Nasdaq 0.61% to 24,936.33. Micron dropped 4.54% on concerns about slowing memory price growth, and the 10-year Treasury yield rose to about 5.06%, adding pressure on richly valued tech stocks. It is a bit like a mortgage rate rising: the same house looks less attractive to buyers."
+  },
+  "dda": {
+   "zh": "科技股一天内的回落,对定期定额(DDA)的长期投资者来说并不罕见。DDA通常让你在不同价位持续投入,不必猜测哪一天最合适。",
+   "en": "A one-day pullback in tech is not unusual for long-term investors. Regular DDA investing generally means you keep contributing at different price levels without guessing the best day."
+  },
+  "prs": {
+   "zh": "退休规划往往跨越二三十年,短期的芯片股波动通常不会改变长期目标。年底前也可以了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement plans often span two or three decades, so a short chip-stock wobble generally does not change the long-term goal. Before year-end it may also be a good time to read up on the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "手上有单笔资金的朋友,可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在少数科技股,是否符合自己的目标与风险承受度。",
+   "en": "If you hold a lump sum, you can learn how phasing in may spread timing risk, check whether the portfolio leans too heavily on a few tech names, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "美债收益率走高通常会牵动全球利率预期,可能影响马来西亚债券基金(MGS、企业债与伊斯兰债券)的短期估值,但影响程度还要看国家银行的OPR与令吉走势。",
+   "en": "Higher US yields can influence global rate expectations and may affect the short-term valuations of Malaysian bond funds (MGS, corporate bonds and sukuk), though the effect also depends on Bank Negara's OPR and the ringgit."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
+  }
+ },
+ {
+  "id": "2026-12-30-m2",
+  "time": "2026-12-30T09:00:00+08:00",
+  "tags": [
+   "fed",
+   "commodities"
+  ],
+  "title": {
+   "zh": "黄金一度跌1.2%至3,551美元:美元走强、收益率上升,市场等待美联储会议纪要",
+   "en": "Gold slips as much as 1.2% to $3,551 as the dollar firms, yields rise and traders await Fed minutes"
+  },
+  "analysis": {
+   "zh": "现货黄金下午盘一度跌1.2%至每盎司3,551.15美元,今年迄今下跌逾17%,较1月的纪录高位5,594.82美元回落逾36%。美元接近两周高位,10年期收益率上升,而黄金不付利息,利率越高吸引力越低。CME FedWatch显示,下月加息25个基点的概率约85%,3月再加息的概率约62%。",
+   "en": "Spot gold fell as much as 1.2% to $3,551.15 an ounce, down more than 17% this year and over 36% below its January record of $5,594.82. The dollar hovered near a two-week high and Treasury yields rose; gold pays no interest, so higher rates make it less attractive. CME FedWatch shows about an 85% chance of a 25-basis-point hike next month and about 62% for another in March."
+  },
+  "dda": {
+   "zh": "黄金价格大起大落,提醒我们单一资产很难预测。定期定额投资于不同类型的信托基金,通常有助于让波动分散一些。",
+   "en": "Sharp swings in gold remind us that a single asset is hard to predict. Regular investing across different types of unit trust funds may help spread out the ups and downs."
+  },
+  "prs": {
+   "zh": "利率预期上升会影响各类资产,退休规划更适合看十年以上的长期趋势,而不是被一周的消息牵着走。PRS每年最高RM3,000的税务减免可以顺便了解。",
+   "en": "Rising rate expectations touch every asset class; retirement planning is better judged over ten-plus years than by one week of headlines. The PRS tax relief of up to RM3,000 a year is also worth knowing about."
+  },
+  "lump": {
+   "zh": "如果考虑把单笔资金投入黄金相关产品,可以先了解集中度风险,以及分阶段投入如何分散时机风险,并确认符合自己的目标和风险承受度。",
+   "en": "If you are considering putting a lump sum into gold-related products, first understand concentration risk and how phasing in may spread timing risk, and check it fits your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "若美联储真的加息,全球债券收益率可能偏高,马来西亚债券基金的短期价格可能受压,但较高的票息水平也是长期持有的参考因素。",
+   "en": "If the Fed does hike, global bond yields may stay elevated and the short-term prices of Malaysian bond funds may come under pressure, although higher coupon levels are also a factor for long-term holders."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/gold-price-today-metals-federal-reserve.html"
+  }
+ },
+ {
+  "id": "2026-12-30-m3",
+  "time": "2026-12-30T09:00:00+08:00",
+  "tags": [
+   "commodities",
+   "my"
+  ],
+  "title": {
+   "zh": "霍尔木兹海峡油轮遇袭,布伦特原油升至约91美元",
+   "en": "Hormuz tanker attacks lift Brent to about $91 a barrel"
+  },
+  "analysis": {
+   "zh": "周二早盘布伦特原油升1.2%至91.21美元,WTI升1.25%至80.90美元。两艘油轮在阿曼附近的霍尔木兹海峡被袭击,伊朗也表示在制裁与海上封锁未解除前不会谈判。今年以来布伦特已上涨近50%,美国战略石油储备降至255.7百万桶,为1982年有纪录以来最低。油价就像生活成本的源头,上涨往往会慢慢传到物价。",
+   "en": "Brent rose 1.2% to $91.21 and WTI 1.25% to $80.90 in early trading after two tankers were struck near Oman in the Strait of Hormuz, and Iran said it will not negotiate until sanctions and the US naval blockade end. Brent is up nearly 50% this year, and US Strategic Petroleum Reserve stocks fell to 255.7 million barrels, the lowest since records began in 1982. Oil sits upstream of daily living costs, so higher prices can gradually feed into inflation."
+  },
+  "dda": {
+   "zh": "油价与通胀会影响各行各业的盈利预期。长期投资者通常更看重多元分散,而不是押注单一商品,定期定额有助于平均进场成本。",
+   "en": "Oil prices and inflation shape earnings expectations across sectors. Long-term investors generally value diversification over betting on one commodity, and regular DDA investing may help average entry costs."
+  },
+  "prs": {
+   "zh": "通胀是退休规划里很重要的变量,长期物价上涨会让将来的生活费更高。可以把通胀纳入退休目标的估算,并了解PRS每年最高RM3,000的税务减免。",
+   "en": "Inflation is a key variable in retirement planning because rising prices raise future living costs. Build it into your retirement target estimates, and learn about the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "油价波动大的时候,单笔资金可以了解分阶段投入如何分散时机风险,同时检查是否过度集中在能源或单一主题。",
+   "en": "When oil is volatile, a lump sum can be phased in to spread timing risk, while you check that the portfolio is not overly concentrated in energy or one theme."
+  },
+  "bond": {
+   "zh": "油价上升可能推高通胀预期,影响国家银行的利率判断与马来西亚债券基金(MGS、企业债与伊斯兰债券)的收益率走势;令吉与外资流向也值得留意。",
+   "en": "Higher oil may lift inflation expectations and influence Bank Negara's rate thinking and the yield path of Malaysian bond funds (MGS, corporate bonds and sukuk); the ringgit and foreign flows are also worth watching."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/29/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern"
+  }
+ },
+ {
+  "id": "2026-12-30-m4",
+  "time": "2026-12-30T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "吉隆坡综指连升五日,收1,576.49点,分析师看向1,600点",
+   "en": "FBM KLCI gains for a fifth straight session to 1,576.49; analyst eyes 1,600"
+  },
+  "analysis": {
+   "zh": "富时隆综指周二升16.88点或1.08%至1,576.49点,五个交易日合共上涨66.82点。涨跌比为602比317,科技、建筑和公用事业领涨,成交额RM18.2亿。Rakuten Trade分析师Thong Pak Leng表示“投资者信心正逐步回升”,并将本周目标区间上调至1,570至1,600点。年底的上涨有一部分来自窗饰盘,成交量仍低于平均水平。",
+   "en": "The FBM KLCI rose 16.88 points, or 1.08%, to 1,576.49, gaining 66.82 points over five sessions. Gainers beat decliners 602 to 317, led by technology, construction and utilities, on turnover of RM1.82 billion. Rakuten Trade's Thong Pak Leng said \"investor confidence is gradually returning\" and lifted his weekly target range to 1,570-1,600. Part of the rise reflects year-end window dressing, and volume remained below average."
+  },
+  "dda": {
+   "zh": "连续上涨让人开心,但长期投资者不必因此改变节奏。持续的DDA让你在涨跌之间都有参与,通常比追逐短期行情更适合上班族。",
+   "en": "A winning streak feels good, but long-term investors need not change their rhythm. Steady DDA lets you take part through ups and downs, which generally suits working people better than chasing short-term runs."
+  },
+  "prs": {
+   "zh": "本地股市走强,对长期累积退休金是好消息,但退休规划应看长期目标而非单周表现。可以顺便了解PRS每年最高RM3,000的税务减免。",
+   "en": "A firmer local market is good news for building retirement savings, but plans should rest on long-term goals rather than one week's performance. You can also learn about the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "市场连升之后,若考虑投入单笔资金,可以先了解分阶段投入如何分散时机风险,并检查是否过度集中在少数板块,是否符合自己的目标与风险承受度。",
+   "en": "After a run of gains, if you are considering a lump sum, you can learn how phasing in may spread timing risk, check concentration in a few sectors, and match it to your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "股市走强不一定直接影响马来西亚债券基金,后者更看国家银行的OPR、通胀与外资流向。债券在组合里一般扮演平衡股市波动的角色。",
+   "en": "A stronger equity market does not necessarily affect Malaysian bond funds directly; they depend more on Bank Negara's OPR, inflation and foreign flows. Bonds generally act as a balancer when equities swing."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/29/bursa-malaysia-ends-higher-for-fifth-consecutive-session"
+  }
+ },
+ {
+  "id": "2026-12-30-m5",
+  "time": "2026-12-30T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "港股收涨:恒指升0.5%至22,496点,联想领涨,半导体股走强",
+   "en": "Hong Kong shares close higher: Hang Seng +0.5% to 22,496, Lenovo leads, chip names firm"
+  },
+  "analysis": {
+   "zh": "恒生指数周二收升112点或0.5%至22,496点,全日成交HK$1,380亿;恒生科技指数升0.48%至3,512点。联想升7.4%,为表现最佳的蓝筹股,华虹半导体升4%,中芯国际升1.3%,腾讯与美团则分别跌1%和1.43%。上证综指升0.25%至3,562点。港铁宣布计划发行首笔熊猫债,约150亿元人民币。",
+   "en": "The Hang Seng Index closed up 112 points, or 0.5%, at 22,496 on turnover of HK$138 billion, and the Hang Seng Tech Index gained 0.48% to 3,512. Lenovo rose 7.4%, the best blue chip, Hua Hong Semiconductor gained 4% and SMIC 1.3%, while Tencent and Meituan fell 1% and 1.43%. The Shanghai Composite rose 0.25% to 3,562. MTR also announced plans for its first panda bond of about 15 billion yuan."
+  },
+  "dda": {
+   "zh": "港股科技股前一日大跌、今天反弹,正好说明短期波动难以预测。定期定额投资中国或亚洲基金,通常有助于分散进场时间。",
+   "en": "Hong Kong tech fell sharply the day before and rebounded today, showing how hard short-term swings are to predict. Regular investing into China or Asia funds may help spread entry timing."
+  },
+  "prs": {
+   "zh": "退休规划里的地区配置宜看长期,而不是跟着单日涨跌调整。PRS每年最高RM3,000的税务减免可以一并了解。",
+   "en": "Regional exposure in retirement planning is best judged over the long term rather than adjusted to daily moves. The PRS tax relief of up to RM3,000 a year is worth learning about too."
+  },
+  "lump": {
+   "zh": "单笔资金若考虑中国或港股主题,可以先了解分阶段投入如何分散时机风险,并检查地区和科技股的集中度,是否符合自己的目标与风险承受度。",
+   "en": "For a lump sum with a China or Hong Kong theme in mind, learn how phasing in may spread timing risk and check regional and tech concentration against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "港股走势对马来西亚债券基金的直接影响通常有限。港铁发行熊猫债反映亚洲企业债融资的活跃度,但马币债券仍主要受OPR、通胀与令吉影响。",
+   "en": "Hong Kong equity moves usually have limited direct effect on Malaysian bond funds. MTR's panda bond shows Asian corporate bond financing is active, but ringgit bonds still depend mainly on the OPR, inflation and the ringgit."
+  },
+  "source": {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/finance/article/352589/Hong-Kong-shares-trim-early-gains-to-close-higher-led-by-Lenovo"
+  }
+ },
+ {
+  "id": "2026-12-30-m6",
+  "time": "2026-12-30T09:00:00+08:00",
+  "tags": [
+   "cn",
+   "tech"
+  ],
+  "title": {
+   "zh": "台湾中研院上调2026年GDP增长预测至13.62%,AI需求是主要动力",
+   "en": "Academia Sinica lifts Taiwan's 2026 GDP growth forecast to 13.62% on AI demand"
+  },
+  "analysis": {
+   "zh": "台湾中研院经济所把2026年经济增长预测从7月的10.16%上调至13.62%,高于央行的13.50%;前三季度已增长14.36%,预计2027年增长7.16%。主要动力是AI与高效能运算带动出口和投资,预计2027年五大云端业者资本支出增幅逾40%。研究员林昌庆也提醒,即使AI需求持续成长,硬件投资未必同步增加。",
+   "en": "Academia Sinica's economics institute raised its 2026 growth forecast to 13.62% from 10.16% in July, above the central bank's 13.50%; growth was 14.36% in the first three quarters and 2027 is forecast at 7.16%. The drivers are AI and high-performance computing demand lifting exports and investment, with the five largest cloud providers' capex expected to rise more than 40% in 2027. Researcher Lin Chang-ching cautioned that even if AI demand keeps growing, hardware investment may not rise in tandem."
+  },
+  "dda": {
+   "zh": "AI热潮带来机会,也带来估值波动。定期定额投资多元化的科技或全球基金,通常比集中押注单一主题更能分散风险。",
+   "en": "The AI boom brings opportunity and valuation swings. Regular investing in diversified tech or global funds generally spreads risk better than concentrating on one theme."
+  },
+  "prs": {
+   "zh": "退休规划不需要追逐热门主题,稳定、分散、长期坚持更重要。PRS每年最高RM3,000的税务减免也是规划时可以了解的一环。",
+   "en": "Retirement planning does not need hot themes; stability, diversification and long-term discipline matter more. The PRS tax relief of up to RM3,000 a year is also part of what you can learn about."
+  },
+  "lump": {
+   "zh": "热门主题上涨之后,单笔资金可以了解分阶段投入如何分散时机风险,并检查组合是否已经偏重科技,是否符合自己的目标与风险承受度。",
+   "en": "After a hot theme has run, a lump sum can learn about phasing in to spread timing risk, and check whether the portfolio already leans heavily on tech, against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "台湾经济强劲对马来西亚债券基金没有直接影响,但亚洲半导体需求也关系到马来西亚的出口与令吉。债券在组合中一般扮演平衡股市波动的角色。",
+   "en": "Taiwan's strength has no direct effect on Malaysian bond funds, but Asian chip demand also touches Malaysia's exports and the ringgit. Bonds generally act as a balancer for equity swings."
+  },
+  "source": {
+   "name": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612290010"
+  }
+ },
+ {
+  "id": "2026-12-30-m7",
+  "time": "2026-12-30T09:00:00+08:00",
+  "tags": [
+   "us",
+   "tech"
+  ],
+  "title": {
+   "zh": "Alphabet因AI模型代码被盗下跌近1.6%,美国打击古巴与芯片出口限制法案增添不确定性",
+   "en": "Alphabet falls almost 1.6% on stolen AI model code as the Cuba strikes and chip-export bill add uncertainty"
+  },
+  "analysis": {
+   "zh": "华尔街周二收低,Alphabet收跌近1.6%,因报道称黑客在圣诞假期期间窃取了谷歌两个AI模型的代码副本。总统表示将让限制中国取得先进AI芯片的法案不经签署成为法律,北京则承诺采取“坚决反制措施”,英伟达跌1.2%。美联储12月会议纪要将于周三公布,核心PCE通胀在11月升至3.4%。",
+   "en": "Wall Street closed lower Tuesday and Alphabet ended down almost 1.6% after reports that hackers stole copies of code for two of Google's AI models over the Christmas holiday. The president said he would let legislation restricting China's access to advanced AI chips become law without his signature, Beijing promised \"resolute countermeasures\", and Nvidia fell 1.2%. The Fed's December minutes are due Wednesday, and core PCE inflation rose to 3.4% in November."
+  },
+  "dda": {
+   "zh": "单一公司的新闻可能让股价短期波动,但长期投资者通常通过信托基金分散在许多公司之中。定期定额让你不必为单一消息做决定。",
+   "en": "One company's news can move its share price in the short term, but long-term investors in unit trust funds are generally spread across many companies. Regular DDA means you need not make a decision on any single headline."
+  },
+  "prs": {
+   "zh": "退休规划看的是几十年的累积,单一科技公司的事件通常不会改变整体方向。可以顺便了解PRS每年最高RM3,000的税务减免。",
+   "en": "Retirement saving builds over decades, so one tech company's event generally does not change the overall direction. You can also learn about the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "面对贸易与地缘消息,单笔资金可以了解分阶段投入如何分散时机风险,检查是否过度集中在少数大型科技股,并符合自己的目标与风险承受度。",
+   "en": "Amid trade and geopolitical headlines, a lump sum can learn about phasing in to spread timing risk, check overweight positions in a few large tech names, and fit your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "通胀数据偏高、地缘紧张可能推高避险需求,影响全球利率预期,进而间接牵动马来西亚债券基金(MGS、企业债与伊斯兰债券);直接影响通常有限。",
+   "en": "Sticky inflation and geopolitical tension can lift haven demand and shift global rate expectations, which may indirectly touch Malaysian bond funds (MGS, corporate bonds and sukuk); the direct effect is usually limited."
+  },
+  "source": {
+   "name": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580"
+  }
+ }
+],
+[
+ {
   "id": "2026-12-29-m0",
   "kind": "summary",
   "time": "2026-12-29T09:00:00+08:00",
