@@ -1,0 +1,179 @@
+[
+  {
+    "id": "2026-12-31-a1",
+    "time": "2026-12-31T17:00:00+08:00",
+    "tags": [
+      "us",
+      "commodities"
+    ],
+    "title": {
+      "zh": "美国对精炼铜征收15%关税:铜价飙升,中国铜业股大涨",
+      "en": "US to tariff refined copper at 15%: copper prices spike and Chinese copper miners surge"
+    },
+    "analysis": {
+      "zh": "白宫公布公告,自2027年1月1日起对精炼铜进口征收15%关税,2028年升至30%。伦敦金属交易所铜期货一度涨8%至每吨12,930美元,美国铜期货涨14.2%至每磅6.30美元。中国铜业股随之大涨:紫金矿业在香港涨6.9%、江西铜业在上海涨9.5%、洛阳钼业(CMOC)涨10%。这就像大家都抢在涨价前囤货,价格自然先被推高。",
+      "en": "A White House proclamation sets a 15% tariff on refined copper imports from Jan 1, 2027, rising to 30% in 2028. LME copper futures jumped as much as 8% to $12,930 a ton and US copper futures surged 14.2% to $6.30 a pound. Chinese copper stocks followed: Zijin Mining rose 6.9% in Hong Kong, Jiangxi Copper 9.5% in Shanghai and CMOC 10%. It is like shoppers stocking up before a price rise: prices tend to move first."
+    },
+    "dda": {
+      "zh": "原材料价格波动会影响企业成本和通胀预期。定期定额(DDA)投入分散的信托基金,通常不必因为单一商品的暴涨而调整节奏。",
+      "en": "Raw-material swings can affect company costs and inflation expectations. Regular DDA investing into diversified unit trusts generally means you need not change your pace because of one commodity's jump."
+    },
+    "prs": {
+      "zh": "退休规划着眼长期,关税与商品价格的短期波动通常只是背景噪音。新年前可以顺便了解PRS每年最高RM3,000的税务减免。",
+      "en": "Retirement planning looks far ahead, and short-term tariff and commodity swings are generally background noise. Before the new year, it may be worth reading up on the PRS tax relief of up to RM3,000 a year."
+    },
+    "lump": {
+      "zh": "矿业与商品主题涨幅大时容易让人追高。手上有单笔资金的朋友可以了解分阶段投入如何分散时机风险,并检查是否过度集中于单一主题。",
+      "en": "Big gains in mining and commodity themes can tempt people to chase. If you have a lump sum, learn how phasing in may spread timing risk and check you are not over-concentrated in one theme."
+    },
+    "bond": {
+      "zh": "铜价上涨可能推高全球通胀预期,进而影响利率走向;马来西亚债券基金(MGS、企业债与伊斯兰债券)可能间接受到影响,但仍要看国家银行OPR与令吉。",
+      "en": "Higher copper prices may lift global inflation expectations and thus rate paths; Malaysian bond funds (MGS, corporate bonds and sukuk) may be indirectly affected, but Bank Negara's OPR and the ringgit still matter."
+    },
+    "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/chinese-copper-stocks-surge-u-060250308.html"
+    }
+  },
+  {
+    "id": "2026-12-31-a2",
+    "time": "2026-12-31T17:00:00+08:00",
+    "tags": [
+      "cn"
+    ],
+    "title": {
+      "zh": "恒指年内最后一个半日市微跌至22,713点:矿业股飙升、地产股遭抛售",
+      "en": "Hang Seng ends its final half-day of 2026 slightly lower at 22,713 as miners surge and property stocks are sold"
+    },
+    "analysis": {
+      "zh": "恒生指数在2026年最后一个交易日(半日市)下跌0.04%至22,713点,半日成交额960亿港元;恒生科技指数跌0.21%至3,518点。洛阳钼业(CMOC)涨13.35%、紫金矿业涨6.87%,受美国精炼铜关税消息带动;地产股普遍下跌,百度跌2.4%。上证综指涨0.15%至3,589点,深证综指涨0.96%。",
+      "en": "The Hang Seng Index slipped 0.04% to 22,713 in the year's final half-day session on turnover of HK$96 billion, and the tech index fell 0.21% to 3,518. CMOC rose 13.35% and Zijin Mining 6.87% on the US refined copper tariff news, while property stocks sold off broadly and Baidu fell 2.4%. The Shanghai Composite gained 0.15% to 3,589 and the Shenzhen Composite 0.96%."
+    },
+    "dda": {
+      "zh": "同一天里矿业上涨、地产下跌,正是分散投资的意义。定期定额投入中国或亚洲信托基金,通常能平滑单一板块的起伏。",
+      "en": "Miners rose while property fell on the same day, which is the point of diversification. Regular investing into China or Asia unit trusts may help smooth single-sector swings."
+    },
+    "prs": {
+      "zh": "海外市场通常只是退休组合的一部分。了解各市场的波动特点,有助于配合自己的风险承受度,并留意PRS每年最高RM3,000的税务减免。",
+      "en": "Overseas markets are usually one part of a retirement portfolio. Understanding each market's volatility may help match your risk tolerance; do note the PRS tax relief of up to RM3,000 a year."
+    },
+    "lump": {
+      "zh": "单笔资金若考虑港股主题,可以了解分阶段投入的原则,并检查是否已过度集中在单一市场或热门板块。",
+      "en": "If a lump sum is considered for Hong Kong themes, learn the principle of phasing in and check you are not over-concentrated in one market or popular sector."
+    },
+    "bond": {
+      "zh": "港股半日市的波动对马来西亚债券基金影响有限,主要通过全球风险情绪间接传导;债券仍可作为组合的平衡角色。",
+      "en": "A half-day move in Hong Kong shares has limited effect on Malaysian bond funds, passing through global risk sentiment only indirectly; bonds can still serve as a portfolio balancer."
+    },
+    "source": {
+      "name": "The Standard",
+      "url": "https://www.thestandard.com.hk/finance/article/352763/Hang-Seng-ends-final-2026-session-down-10-points-mining-stocks-surge"
+    }
+  },
+  {
+    "id": "2026-12-31-a3",
+    "time": "2026-12-31T17:00:00+08:00",
+    "tags": [
+      "tech",
+      "cn"
+    ],
+    "title": {
+      "zh": "台股2026年最后交易日跌0.62%至38,835点,成交额5,357亿新台币",
+      "en": "Taiwan shares end the final trading day of 2026 down 0.62% at 38,835 on NT$535.66 billion turnover"
+    },
+    "analysis": {
+      "zh": "台股加权指数周四收跌240.64点或0.62%至38,835.27点,成交额5,356.6亿新台币(约161.8亿美元)。早盘开盘下跌171.97点至38,903.94点。新台币兑美元收在33.088,较前一日贬值3.8分。昨日台股曾因台积电反弹而收涨,今天则回吐部分涨幅。",
+      "en": "The Taiex closed down 240.64 points, or 0.62%, at 38,835.27 on turnover of NT$535.66 billion (about US$16.18 billion). It opened 171.97 points lower at 38,903.94. The US dollar closed at NT$33.088 in Taipei, up NT$0.038. The index thus gave back part of Wednesday's TSMC-led gain."
+    },
+    "dda": {
+      "zh": "台股与芯片类股近期起伏明显,更显出分散的重要性。定期定额投入亚洲或科技相关信托基金时,单日涨跌通常影响有限。",
+      "en": "Taiwan and chip shares have swung noticeably, which underlines diversification. When investing regularly into Asia or tech-related unit trusts, one day's move generally matters little."
+    },
+    "prs": {
+      "zh": "退休储蓄的期限很长,年度结束只是一个检视点。可以回顾组合是否仍与退休年龄和风险承受度相符。",
+      "en": "Retirement savings have a long horizon, and year-end is just a checkpoint. It may be a good time to see whether the portfolio still fits your retirement age and risk tolerance."
+    },
+    "lump": {
+      "zh": "对科技主题有兴趣的单笔资金,可以了解分阶段投入如何分散时机风险,并留意主题基金是否让组合过度集中于单一行业。",
+      "en": "For a lump sum interested in tech themes, learn how phasing in may spread timing risk and watch whether a thematic fund makes the portfolio too concentrated in one industry."
+    },
+    "bond": {
+      "zh": "台股单日下跌对马来西亚债券基金的直接影响有限;新台币与令吉等亚洲货币的走势可能反映区域资金流向,债券仍扮演平衡股市波动的角色。",
+      "en": "A one-day fall in Taiwan shares has limited direct effect on Malaysian bond funds; Asian currency moves may reflect regional flows, and bonds still serve to balance equity swings."
+    },
+    "source": {
+      "name": "Focus Taiwan",
+      "url": "https://focustaiwan.tw/business/202612310010"
+    }
+  },
+  {
+    "id": "2026-12-31-a4",
+    "time": "2026-12-31T17:00:00+08:00",
+    "tags": [
+      "my"
+    ],
+    "title": {
+      "zh": "年底最后交易日吉隆坡综指午盘涨0.26%至1,587.20点,分析师看窗饰行情",
+      "en": "FBM KLCI is up 0.26% at 1,587.20 by the 12:30pm break on the last trading day of 2026, with window dressing in view"
+    },
+    "analysis": {
+      "zh": "富时隆综指在12时30分报1,587.20点,较周三收盘1,582.98点升4.22点或0.26%,开盘时低3.16点。涨跌股为321比353,成交额约5.53亿令吉。Malacca Securities认为年底窗饰和大银行(如马银行、联昌)的买盘可能推高指数,阻力在1,597至1,602点,支撑在1,562至1,567点。(此为午间报道,非全日收盘。)",
+      "en": "The FBM KLCI stood at 1,587.20 at 12:30pm, up 4.22 points, or 0.26%, from Wednesday's close of 1,582.98, after opening 3.16 points lower. Decliners beat gainers 353 to 321 on turnover of RM552.59 million. Malacca Securities said year-end window dressing and likely gains in Maybank and CIMB may lift the index, with resistance at 1,597–1,602 and support at 1,562–1,567. (This is the midday report, not the full-day close.)"
+    },
+    "dda": {
+      "zh": "年底行情容易让人追高或观望。定期定额的做法是按计划持续投入,不因连涨或回调改变节奏。",
+      "en": "Year-end moves can tempt people to chase or to wait. Regular DDA investing means sticking to the plan without changing pace for a rally or a dip."
+    },
+    "prs": {
+      "zh": "新的一年是检视退休计划的好时机:确认每月储蓄是否足够,并了解PRS每年最高RM3,000的税务减免。",
+      "en": "The new year is a good time to review a retirement plan: check whether monthly savings are enough, and read up on the PRS tax relief of up to RM3,000 a year."
+    },
+    "lump": {
+      "zh": "本地股市年底的窗饰行情通常短暂。手上有单笔资金的朋友可以了解分阶段投入的原则,并检查组合是否过度集中于本地蓝筹。",
+      "en": "Year-end window dressing is generally short-lived. If you have a lump sum, learn the principle of phasing in and check the portfolio is not over-concentrated in local blue chips."
+    },
+    "bond": {
+      "zh": "股市情绪偏暖时,马来西亚债券基金(MGS、企业债与伊斯兰债券)仍以票息收入为主;表现更取决于国家银行OPR走向、通胀与外资流向。",
+      "en": "When equity sentiment is warm, Malaysian bond funds (MGS, corporate bonds and sukuk) still rely mainly on coupon income; performance depends more on Bank Negara's OPR path, inflation and foreign flows."
+    },
+    "source": {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/31/bursa-malaysia-in-positive-territory-at-midday"
+    }
+  },
+  {
+    "id": "2026-12-31-a5",
+    "time": "2026-12-31T17:00:00+08:00",
+    "tags": [
+      "commodities"
+    ],
+    "title": {
+      "zh": "油价反弹:报道称特朗普考虑对伊朗发动新打击,布伦特全年料涨44%",
+      "en": "Oil jumps on report Trump is weighing new strikes on Iran; Brent heads for a 44% annual gain"
+    },
+    "analysis": {
+      "zh": "《纽约时报》报道特朗普正考虑对伊朗发动大规模新打击后,布伦特原油在美东时间凌晨2时30分涨4.3%至每桶87.88美元,WTI涨4.4%至79.75美元。报道称特朗普尚未作最终决定,结束这场已持续10个月的战争的努力陷入停滞,霍尔木兹海峡的船只遭袭与封锁也限制了供应。布伦特今年料涨44%,为2021年以来最大年度涨幅。",
+      "en": "After The New York Times reported that President Trump was weighing major new strikes on Iran, Brent rose 4.3% to $87.88 a barrel and WTI 4.4% to $79.75 as of 2:30 a.m. ET. The report said Trump had not made a final decision; efforts to end the 10-month war have stalled, and attacks on ships and blockades in the Strait of Hormuz have constrained supply. Brent is on track for a 44% gain in 2026, its biggest annual rise since 2021."
+    },
+    "dda": {
+      "zh": "油价大起大落会影响通胀预期和市场情绪。定期定额(DDA)的好处是不必猜测短期方向,持续投入即可。",
+      "en": "Big oil swings affect inflation expectations and sentiment. The benefit of regular DDA investing is not needing to guess the short-term direction; you simply keep contributing."
+    },
+    "prs": {
+      "zh": "长期通胀会侵蚀退休金的购买力,这是退休规划要考虑通胀的原因之一。也可留意PRS每年最高RM3,000的税务减免。",
+      "en": "Persistent inflation can erode the purchasing power of retirement savings, one reason retirement plans consider inflation. Do also note the PRS tax relief of up to RM3,000 a year."
+    },
+    "lump": {
+      "zh": "地缘消息引起的价格波动往往来得快去得也快。单笔资金可以了解分阶段投入的原则,并检查是否过度集中于能源等单一板块。",
+      "en": "Price swings driven by geopolitical headlines can come and go quickly. For a lump sum, learn the principle of phasing in and check you are not over-concentrated in one sector such as energy."
+    },
+    "bond": {
+      "zh": "油价上升可能推高通胀预期与债券收益率,令债券价格短期承压;马来西亚是石油出口国,令吉与国家银行OPR的走向也值得留意。债券基金通常仍扮演组合的平衡角色。",
+      "en": "Higher oil may lift inflation expectations and bond yields, which can pressure bond prices in the short term; Malaysia is an oil exporter, so the ringgit and Bank Negara's OPR are also worth watching. Bond funds generally still act as a portfolio balancer."
+    },
+    "source": {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    }
+  }
+]
