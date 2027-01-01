@@ -298,6 +298,151 @@ window.INSIGHTS = [].concat(
  }
 ],
 [
+ {
+  "id": "2027-01-01-a1",
+  "time": "2027-01-01T17:00:00+08:00",
+  "tags": [
+   "fed",
+   "us"
+  ],
+  "title": {
+   "zh": "美国10年期国债收益率收在5.20%,是自2001年以来首个高于5%的年终水平",
+   "en": "The US 10-year Treasury yield closes 2026 at 5.20%, the first year-end above 5% since 2001"
+  },
+  "analysis": {
+   "zh": "CNBC报道,12月31日美国10年期国债收益率上升逾14个基点至5.20%,30年期升约11个基点至5.581%。推动因素是有报道称美国政府正认真考虑再度对伊朗动武,油价随之上涨(WTI涨5.9%至80.87美元);此前联储会议纪要也确认2027年可能继续加息。收益率像贷款的“价格”,价格越高,借钱的人压力越大,股市和债市都要重新估值。",
+   "en": "CNBC reports the US 10-year yield rose more than 14 basis points to 5.20% on Dec 31, with the 30-year up about 11 basis points to 5.581%. The move followed a report that the administration is weighing new strikes on Iran, which lifted oil (WTI up 5.9% to $80.87), on top of Fed minutes that pointed to more rate hikes in 2027. Think of a yield as the price of borrowing: the higher it is, the heavier the load for borrowers, and both stocks and bonds have to be re-priced."
+  },
+  "dda": {
+   "zh": "利率偏高、市场波动时,定期定额(DDA)不需要猜哪一天是低点,按固定节奏投入,成本可能随时间被摊平。新的一年不妨先确认每月投入的金额是否仍符合预算与目标。",
+   "en": "When rates are high and markets choppy, regular DDA investing does not rely on guessing the low point. Contributing at a steady rhythm may spread your cost over time. The new year is a good moment to check that your monthly amount still fits your budget and goals."
+  },
+  "prs": {
+   "zh": "收益率走高时,债券和股票价格都可能波动,但退休规划看的是十几二十年的长度。可以顺便了解PRS每年最高RM3,000的税务减免,并回顾自己的退休目标和风险承受度。",
+   "en": "When yields climb, both bond and equity prices can swing, but retirement planning runs over many years. It may be a good time to learn about the PRS tax relief of up to RM3,000 a year and revisit your retirement goal and risk tolerance."
+  },
+  "lump": {
+   "zh": "手上有单笔资金时,可以了解分阶段投入如何分散时机风险,并检查组合是否过度集中在对利率敏感的板块。投资目标、期限与风险承受度才是出发点。",
+   "en": "With a lump sum, it helps to understand how phasing in may spread timing risk, and to check whether the portfolio is overly concentrated in rate-sensitive sectors. Goals, time horizon and risk tolerance remain the starting point."
+  },
+  "bond": {
+   "zh": "美国收益率上升可能影响全球资金流向,对令吉和大马政府债券(MGS)的外资情绪也可能有影响。大马债券基金还要看国家银行OPR、通胀与信用状况。债券价格与收益率通常反向变动,但较高的起始收益率也意味着未来票息收入较高。",
+   "en": "Higher US yields may affect global fund flows and foreign sentiment toward the ringgit and Malaysian government securities (MGS). Malaysian bond funds also depend on Bank Negara's OPR, inflation and credit quality. Bond prices generally move opposite to yields, although a higher starting yield also means higher coupon income going forward."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  }
+ },
+ {
+  "id": "2027-01-01-a2",
+  "time": "2027-01-01T17:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "中国12月官方制造业PMI为49.5,连续第三个月处于收缩区间",
+   "en": "China's official December manufacturing PMI is 49.5, a third straight month of contraction"
+  },
+  "analysis": {
+   "zh": "中国国家统计局数据显示,12月制造业PMI为49.5,高于11月的49.4,与路透调查预估一致,但仍低于50的荣枯线。大型企业为50.8(扩张),中型和小型企业分别为48.1和47.0,仍在收缩;新订单下降,投入价格指数降至47.1。非制造业PMI升至50.0,结束了两个月的收缩。这好比一辆车大引擎还在转,但小零件厂的动力不足。",
+   "en": "China's National Bureau of Statistics reported a December manufacturing PMI of 49.5, up from 49.4 in November and in line with a Reuters poll, but still below the 50 line. Large manufacturers were at 50.8 (expansion) while medium and small firms, at 48.1 and 47.0, kept contracting; new orders fell and the input price index dropped to 47.1. The non-manufacturing PMI rose to 50.0, ending two months of contraction. It is like a car whose big engine is still running while the small parts makers lack power."
+  },
+  "dda": {
+   "zh": "中国经济数据好坏参半时,单一国家的消息容易带来情绪波动。通过DDA持续投入分散在不同地区的信托基金,有助于降低押注单一市场的风险。",
+   "en": "When China's data is mixed, single-country headlines can swing sentiment. Investing regularly through DDA in unit trusts spread across regions may help reduce reliance on any single market."
+  },
+  "prs": {
+   "zh": "退休规划需要长期视角,中国需求的变化会通过贸易和大宗商品影响亚洲经济,但不必因一个月的数据改变计划。可以趁年初检视PRS账户的配置,并了解每年最高RM3,000的税务减免。",
+   "en": "Retirement planning needs a long view. China's demand can influence Asian economies through trade and commodities, but one month's reading is no reason to overhaul a plan. The new year is a good time to review your PRS holdings and learn about the tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "如果考虑把单笔资金投向中国或亚洲市场,可以先了解分阶段投入如何分散时机风险,同时检查自己在单一地区的集中程度是否符合风险承受度。",
+   "en": "If you are thinking of placing a lump sum in China or Asian markets, it helps to understand how phasing in may spread timing risk, and to check whether your exposure to a single region matches your risk tolerance."
+  },
+  "bond": {
+   "zh": "中国需求放缓、价格指数下滑,可能让全球通胀压力稍缓,但对大马债券基金的直接影响有限,主要仍取决于国家银行OPR、国内通胀与令吉走势。债券在组合中的角色通常是平衡股票波动。",
+   "en": "Softer Chinese demand and falling price indexes may ease global inflation pressure a little, but the direct effect on Malaysian bond funds is limited; OPR, domestic inflation and the ringgit matter more. Bonds generally play the role of balancing equity volatility in a portfolio."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+  }
+ },
+ {
+  "id": "2027-01-01-a3",
+  "time": "2027-01-01T17:00:00+08:00",
+  "tags": [
+   "my",
+   "fed"
+  ],
+  "title": {
+   "zh": "2027年国家银行该不该加息?AmBank首席经济师:加息的证据仍然不足",
+   "en": "Should Bank Negara raise the OPR in 2027? AmBank's chief economist says the evidence is still thin"
+  },
+  "analysis": {
+   "zh": "《星报》元旦刊登AmBank集团首席经济师Firdaos Rosli的评论:多数经济师预期OPR将由2.75%调高至3%,但他认为证据不足。他指出,大马11月生产者物价指数(PPI)上涨13.4%,消费者物价指数(CPI)仅1.9%、核心通胀1.6%;失业率10月为3%。AmBank预测2027年GDP增长4.8%、通胀2.3%。这是一篇评论文章,反映作者的看法,不是国家银行的决定。",
+   "en": "The Star ran an opinion piece on Jan 1 by AmBank Group chief economist Firdaos Rosli: most economists expect the OPR to rise from 2.75% to 3% in 2027, but he argues the evidence does not yet justify it. He notes November producer prices rose 13.4% while consumer inflation was 1.9% and core 1.6%, and unemployment was 3% in October. AmBank forecasts 2027 GDP growth of 4.8% and inflation of 2.3%. This is an opinion column reflecting the author's view, not a Bank Negara decision."
+  },
+  "dda": {
+   "zh": "利率走向不明时,DDA让你不必预测政策,按计划持续投入即可。利率变化可能影响股市估值和债市价格,长期来看分批投入有助于平滑波动。",
+   "en": "When the rate path is unclear, DDA means you do not have to predict policy; you keep investing on schedule. Rate changes may affect equity valuations and bond prices, and regular contributions may help smooth volatility over the long run."
+  },
+  "prs": {
+   "zh": "OPR变化会影响存款、贷款和债券收益,长期退休储蓄也会受到通胀影响。可以了解PRS每年最高RM3,000的税务减免,并检视退休目标是否已考虑通胀。",
+   "en": "OPR changes can affect deposit, loan and bond returns, and inflation affects long-term retirement savings. It may help to learn about the PRS tax relief of up to RM3,000 a year and check that your retirement goal allows for inflation."
+  },
+  "lump": {
+   "zh": "利率预期不明朗时,单笔资金可以先了解分阶段投入的原则,并根据自己的目标与风险承受度,检查是否对利率敏感资产过度集中。",
+   "en": "When rate expectations are uncertain, a lump sum can be approached with the principle of phasing in, while checking concentration in rate-sensitive assets against your goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "OPR若上调,已发行债券价格通常承压,但新投资的收益率也会提高;若维持不变,则债券收益较为稳定。大马债券基金(MGS、企业债与伊斯兰债券)要同时看通胀、令吉与信用风险。",
+   "en": "If the OPR is raised, existing bond prices may come under pressure while newly invested yields rise; if it stays put, bond income is usually steadier. Malaysian bond funds (MGS, corporate bonds and sukuk) should be judged alongside inflation, the ringgit and credit risk."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2027/01/01/whither-the-opr-in-2027"
+  }
+ },
+ {
+  "id": "2027-01-01-a4",
+  "time": "2027-01-01T17:00:00+08:00",
+  "tags": [
+   "us",
+   "commodities"
+  ],
+  "title": {
+   "zh": "美国对精炼铜进口征收15%关税于元旦生效,2028年将升至30%",
+   "en": "The US 15% tariff on refined copper imports takes effect Jan 1, rising to 30% in 2028"
+  },
+  "analysis": {
+   "zh": "雅虎财经报道,这项15%关税自1月1日起生效,2028年1月1日将升至30%,目的是降低对海外供应的依赖、扩大美国本土精炼能力,但分析师认为需要数年。消息公布后美国铜期货一度涨19%,收盘约涨10%,伦敦和上海铜价一度涨约9%。美国约一半的铜需求靠进口,智利占46%,预计会争取豁免。电气设备和汽车等下游制造商成本可能上升,也有分析师担心通胀影响。",
+   "en": "Yahoo Finance reports the 15% tariff took effect on Jan 1 and rises to 30% on Jan 1, 2028, aiming to cut reliance on overseas supply and expand US refining, which analysts say would take years. US copper futures rose as much as 19% and settled about 10% higher, while London and Shanghai copper rose as much as 9%. The US imports about half its copper, with Chile supplying 46%, and Chile is expected to seek exemptions. Makers of electrical equipment and cars may face higher costs, and analysts flag possible inflation effects."
+  },
+  "dda": {
+   "zh": "关税消息容易带来单日大幅波动,但长期投资者更看重企业的盈利能力。定期定额(DDA)让你不必因为一则新闻就改变节奏。",
+   "en": "Tariff headlines can cause big one-day swings, but long-term investors focus more on company earnings. Regular DDA investing means a single headline does not have to change your rhythm."
+  },
+  "prs": {
+   "zh": "关税若推高成本,长期通胀可能侵蚀退休储蓄的购买力。规划退休时可以把通胀考虑进去,并了解PRS每年最高RM3,000的税务减免。",
+   "en": "If tariffs push up costs, long-run inflation may erode the purchasing power of retirement savings. It helps to allow for inflation in your plan and to learn about the PRS tax relief of up to RM3,000 a year."
+  },
+  "lump": {
+   "zh": "单日涨幅很大的板块(如铜和矿业股)容易让人冲动追入。单笔资金可以先了解分阶段投入的原则,并检查是否集中在某一主题上,投资目标和风险承受度才是依据。",
+   "en": "Sectors with large one-day jumps, such as copper and miners, can tempt people to chase. With a lump sum, it helps to understand phasing in and to check concentration in one theme; goals and risk tolerance are the guide."
+  },
+  "bond": {
+   "zh": "如果关税推高通胀,全球利率可能维持高位,间接影响大马债券基金所面对的资金流向和令吉。大马债券基金仍主要取决于OPR、国内通胀和信用状况,直接影响有限。",
+   "en": "If tariffs lift inflation, global rates may stay elevated, which may indirectly affect fund flows and the ringgit that Malaysian bond funds face. They still depend mainly on the OPR, domestic inflation and credit quality, so the direct effect is limited."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+  }
+ }
+],
+[
   {
     "id": "2026-12-31-m0",
     "kind": "summary",
