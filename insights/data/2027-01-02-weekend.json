@@ -1,0 +1,370 @@
+[
+ {
+  "id": "2027-01-02-w0",
+  "kind": "summary",
+  "time": "2027-01-02T09:00:00+08:00",
+  "tags": [],
+  "title": {
+   "zh": "周末回顾与下周前瞻:美股以四连跌收官2026,标普500全年仍涨6.1%;油价年末飙升,马来西亚综指逆势收在1,601点;下周五公布12月非农就业",
+   "en": "Weekend wrap and week ahead: Wall Street ended 2026 on a four-day slide yet the S&P 500 still gained 6.1% for the year; oil jumped at year-end and the FBM KLCI closed at 1,601; December payrolls are due next Friday"
+  },
+  "figures": [
+   {
+    "label": {
+     "zh": "标普500",
+     "en": "S&P 500"
+    },
+    "value": "7,265.61",
+    "change": "-0.90% 周四",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "道琼斯",
+     "en": "Dow Jones"
+    },
+    "value": "49,520.78",
+    "change": "-0.88% 周四",
+    "dir": "dn"
+   },
+   {
+    "label": {
+     "zh": "富时隆综指",
+     "en": "FBM KLCI"
+    },
+    "value": "1,601.16",
+    "change": "+1.15% 周四",
+    "dir": "up"
+   },
+   {
+    "label": {
+     "zh": "布伦特原油",
+     "en": "Brent crude"
+    },
+    "value": "$90.09",
+    "change": "+48.3% 2026全年",
+    "dir": "up"
+   }
+  ],
+  "points": [
+   {
+    "zh": "美股2026年最后一个交易日收跌,连续第四个交易日下滑;标普500全年涨6.1%、道指涨3%、纳指涨5.3%,为2022年以来最弱的一年。",
+    "en": "US stocks fell on the last trading day of 2026, a fourth straight losing session; the S&P 500 gained 6.1% for the year, the Dow 3% and the Nasdaq 5.3%, the weakest year since 2022."
+   },
+   {
+    "zh": "联储12月会议纪要显示几乎所有官员预期还需加息;市场预计1月26–27日会议加息一码(四分之一个百分点)的概率约87%。",
+    "en": "Fed minutes showed almost all officials expect further hikes; markets price about an 87% chance of a quarter-point hike at the Jan. 26–27 meeting."
+   },
+   {
+    "zh": "下周重点:周二ISM制造业与JOLTS,周五12月非农就业(市场预期增加8万个职位)。",
+    "en": "Next week: ISM manufacturing and JOLTS on Tuesday, and December payrolls on Friday (consensus +80,000 jobs)."
+   }
+  ],
+  "takeaway": {
+   "zh": "一年的尾声总是让人想总结输赢。这一年提醒我们:指数涨了6%,但途中有过接近12%的回撤、金价与加密货币大跌、能源却大涨——没有哪一类资产永远领先。与客户聊年度检视时,可以谈谈分散配置与定期定额的意义,而不是追逐去年的赢家。",
+   "en": "Year-end makes us want to tally winners and losers. This year showed that an index can finish up 6% while passing through a deep drawdown, gold and crypto fell sharply and energy surged; no asset leads forever. In annual reviews with clients, it may help to talk about diversification and regular investing rather than chasing last year's winners."
+  },
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
+   },
+   {
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/31/bursa-malaysia-surges-115-to-reclaim-1600-level-end-2026-on-strong-note"
+   },
+   {
+    "name": "The Standard",
+    "url": "https://www.thestandard.com.hk/finance/article/352795/Oil-prices-up-over-5-after-report-that-US-is-weighing-new-Iran-strikes"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-w1",
+  "time": "2027-01-02T09:00:00+08:00",
+  "tags": [
+   "us"
+  ],
+  "title": {
+   "zh": "年度回顾:美股2026年是2022年以来最弱的一年,标普500涨6.1%,但途中经历了AI忧虑、加息与油价冲击",
+   "en": "Year in review: 2026 was Wall Street's weakest year since 2022, with the S&P 500 up 6.1% amid AI worries, rate hikes and an oil shock"
+  },
+  "analysis": {
+   "zh": "CNN在1月1日的年度总结指出,标普500全年涨6.14%、道指涨3.03%、纳指涨5.38%,是连续三年两位数涨幅之后最弱的一年。推动与拖累因素包括美国对伊朗战争引发的能源危机、新任联储主席、两次加息、全球债市抛售和AI忧虑。赢家包括能源股(布伦特原油涨约48%)、网络安全股和不含英伟达的芯片股;输家包括政府债券、加密货币、黄金(约跌17%)和软件股。就像一场马拉松,终点的成绩看似不错,途中却跌跌撞撞。",
+   "en": "CNN's Jan. 1 wrap says the S&P 500 gained 6.14%, the Dow 3.03% and the Nasdaq 5.38%, the weakest year since 2022 after three double-digit years. Pressures included an energy crisis tied to the US war with Iran, a new Fed chair, two rate hikes, a global bond sell-off and AI worries. Winners included energy (Brent up about 48%), cybersecurity and chip stocks outside Nvidia; losers included government bonds, crypto, gold (down about 17%) and software. Like a marathon that finishes with a respectable time after a stumbling middle stretch."
+  },
+  "dda": {
+   "zh": "领涨与领跌的板块每年都在换,去年的冠军今年可能垫底。定期定额(DDA)按月投入,不需要押注哪个板块,适合把年度成绩单当作检视计划的起点而不是调整的理由。",
+   "en": "Leaders and laggards rotate every year, and last year's champion can finish at the bottom. Regular (DDA) investing does not depend on picking a sector, so the annual scorecard may serve as a prompt to review the plan rather than a reason to change it."
+  },
+  "prs": {
+   "zh": "2026年股债黄金都有大幅波动,提醒我们退休资金的配置要看长期目标。年初也是检视PRS缴款的好时机;每年最高RM3,000的税务减免可作为一个考虑因素,但退休目标应放在前面。",
+   "en": "Stocks, bonds and gold all swung sharply in 2026, a reminder that retirement money should be matched to long-term goals. The start of the year is a good time to review PRS contributions; the tax relief of up to RM3,000 a year is one consideration, but the retirement goal comes first."
+  },
+  "lump": {
+   "zh": "一年里有人大赚有人大亏,说明集中在少数板块或股票的风险不小。有单笔资金的人通常可考虑分批进场以分散时点风险,并检查自己是否过度集中在某个主题,确保符合目标与风险承受度。",
+   "en": "Some holdings soared and others collapsed, which shows the risk of concentration in a few sectors or stocks. Those with a lump sum may consider phasing in to spread timing risk, check for over-concentration in one theme, and confirm the mix suits their goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "全球债券在2026年遭遇抛售,美国10年期国债收益率年末站上5%以上。这类全球利率压力可能影响大马债券基金的外资流向与令吉走势,但大马政府债券(MGS)与企业债/伊斯兰债券(sukuk)还会受国家银行OPR和本地通胀影响。债券基金在组合中一般起平衡波动的作用。",
+   "en": "Global bonds sold off in 2026 and the US 10-year yield ended the year above 5%. Such global rate pressure may affect foreign flows and the ringgit for Malaysian bond funds, though MGS and corporate bonds/sukuk also respond to Bank Negara's OPR and local inflation. Bond funds generally play a balancing role in a portfolio."
+  },
+  "source": {
+   "name": "Yahoo Finance (CNN)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-just-had-worst-223150198.html"
+  }
+ },
+ {
+  "id": "2027-01-02-w2",
+  "time": "2027-01-02T09:00:00+08:00",
+  "tags": [
+   "us",
+   "fed"
+  ],
+  "title": {
+   "zh": "本周回顾:美股收官周下滑,标普500收7,265.61点;联储纪要显示几乎所有官员预期还需加息",
+   "en": "Week in review: Wall Street slid into year-end, the S&P 500 closing at 7,265.61, as Fed minutes showed almost all officials expect more hikes"
+  },
+  "analysis": {
+   "zh": "雅虎财经的收盘报道显示,12月31日标普500收7,265.61点(-0.90%)、道指收49,520.78点(-0.88%)、纳指收24,493.17点(-0.96%),标普500连续第四个交易日下跌,12月也是连续第四个月下跌。与圣诞前夕(12月24日)的7,430.93点相比,大约低2.2%(此为按两个收盘价自行计算)。CNBC报道,联储12月纪要显示几乎所有官员认为还需要进一步加息,几位官员的预期中性利率上调。就像冬天里天气预报反复,让人拿不准要不要加件外套。",
+   "en": "Yahoo Finance's close report shows the S&P 500 at 7,265.61 (-0.90%), the Dow at 49,520.78 (-0.88%) and the Nasdaq at 24,493.17 (-0.96%) on Dec. 31, a fourth straight losing session and the fourth straight losing month. That is about 2.2% below the Christmas Eve close of 7,430.93 (my own calculation from the two closes). CNBC reports the Fed's December minutes showed almost all participants expect further hikes, with several raising their estimates of the neutral rate. It is like a shifting winter forecast that leaves you unsure whether to add a coat."
+  },
+  "dda": {
+   "zh": "短期连跌很容易让人想暂停投入。定期定额(DDA)的做法是按计划持续,价格低时买到较多单位,价格高时较少,长期平均成本可能更平稳;关键是预算与目标,而不是单周涨跌。",
+   "en": "A short losing streak can tempt people to pause contributions. Regular (DDA) investing keeps to the plan: more units are bought when prices are lower and fewer when higher, which may smooth the average cost over time. What matters is the budget and the goal, not one week's move."
+  },
+  "prs": {
+   "zh": "联储可能继续加息的信号,意味着利率环境在较长时间内可能偏高,对退休储蓄的影响是复利成长与风险并存。PRS的长期投资属性不变,每年最高RM3,000的税务减免可以顺道了解,但不宜因短期波动改变退休目标。",
+   "en": "Signals that the Fed may keep hiking suggest rates could stay elevated for a while, which affects retirement savings through both compounding and risk. PRS remains a long-term vehicle; the tax relief of up to RM3,000 a year is worth knowing about, but short-term swings generally should not change the retirement goal."
+  },
+  "lump": {
+   "zh": "市场在加息预期与AI忧虑之间来回,短期波动可能继续。有单笔资金的人通常可考虑分批进场以分散时点风险,并检查科技股占比是否过高,确保符合目标与风险承受度。",
+   "en": "Markets are caught between rate-hike expectations and AI worries, so short-term swings may continue. Those with a lump sum may consider phasing in to spread timing risk, check whether tech exposure is too high, and match the mix to goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "联储偏鹰通常推高美国国债收益率,并可能让美元偏强、资金流向发生变化,对大马政府债券(MGS)和令吉可能带来压力;企业债与伊斯兰债券(sukuk)还要看信用质量。国家银行的立场仍是关键,债券基金在组合中一般起平衡波动的作用。",
+   "en": "A hawkish Fed usually lifts US Treasury yields and may firm the dollar and shift capital flows, which can put some pressure on MGS and the ringgit; corporate bonds and sukuk also depend on credit quality. Bank Negara's stance remains key, and bond funds generally balance portfolio swings."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+  }
+ },
+ {
+  "id": "2027-01-02-w3",
+  "time": "2027-01-02T09:00:00+08:00",
+  "tags": [
+   "commodities",
+   "fed"
+  ],
+  "title": {
+   "zh": "油价年末飙升:布伦特涨约6%,报道称美国正考虑对伊朗新一轮打击,全年涨幅为2021年以来最大",
+   "en": "Oil jumped at year-end on reports the US is weighing new Iran strikes, with Brent up about 6% and on track for its biggest annual gain since 2021"
+  },
+  "analysis": {
+   "zh": "路透社经英文虎报报道,12月31日布伦特原油一度涨5.83%至每桶89.24美元,WTI涨5.57%至80.61美元;全年布伦特约涨46%、WTI约涨40%。推动因素是《纽约时报》称特朗普正考虑对伊朗新一轮攻击(尚未最终决定),以及胡塞武装袭击沙特;霍尔木兹海峡的航运中断仍未解决,假期交投清淡也放大了涨幅。这就像在人少的菜市场里,一点消息就能让价格大幅跳动。",
+   "en": "Reuters, via The Standard, reported that on Dec. 31 Brent rose as much as 5.83% to $89.24 a barrel and WTI 5.57% to $80.61; for the year Brent was up about 46% and WTI about 40%. The drivers were a New York Times report that President Trump was weighing a fresh round of attacks on Iran (no final decision), Houthi strikes on Saudi Arabia, unresolved disruption to shipping through the Strait of Hormuz, and thin holiday liquidity that amplified the move. Like a quiet market where one rumor can swing prices sharply."
+  },
+  "dda": {
+   "zh": "油价上涨会推高运输和生产成本,可能影响通胀与企业利润。对长期投资者而言,能源价格冲击往往是短期波动来源之一,定期定额(DDA)可以帮助避免在消息冲击时做情绪化的决定。",
+   "en": "Higher oil prices lift transport and production costs and may feed into inflation and corporate profits. For long-term investors, energy shocks are one source of short-term volatility, and regular (DDA) investing can help avoid emotional decisions when headlines hit."
+  },
+  "prs": {
+   "zh": "能源价格推高通胀,会侵蚀退休储蓄的购买力,这是规划退休金时要把通胀算进去的原因。PRS属于长期投资,每年最高RM3,000的税务减免可作为考虑因素之一。",
+   "en": "Energy-driven inflation can erode the purchasing power of retirement savings, which is why inflation belongs in retirement planning. PRS is a long-term investment, and the tax relief of up to RM3,000 a year is one consideration."
+  },
+  "lump": {
+   "zh": "油价波动剧烈时,市场往往在消息与传闻之间来回。有单笔资金的人通常可考虑分批进场以分散时点风险,并留意能源相关主题的集中度,确保符合目标与风险承受度。",
+   "en": "When oil swings on rumors, markets can whipsaw. Those with a lump sum may consider phasing in to spread timing risk, watch concentration in energy-related themes, and match the mix to goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "油价走高可能推升通胀与利率预期,对债券价格不利;大马作为产油国,对令吉与国家银行OPR的影响较为间接,但通胀走势仍值得关注。大马政府债券(MGS)与企业债/伊斯兰债券(sukuk)的表现与利率预期相关,债券基金在组合中一般起平衡波动的作用。",
+   "en": "Higher oil can lift inflation and rate expectations, which is generally negative for bond prices. Malaysia is an oil producer so the effect on the ringgit and Bank Negara's OPR is more indirect, but inflation remains worth watching. MGS and corporate bonds/sukuk track rate expectations, and bond funds generally balance portfolio swings."
+  },
+  "source": {
+   "name": "The Standard (Reuters)",
+   "url": "https://www.thestandard.com.hk/finance/article/352795/Oil-prices-up-over-5-after-report-that-US-is-weighing-new-Iran-strikes"
+  }
+ },
+ {
+  "id": "2027-01-02-w4",
+  "time": "2027-01-02T09:00:00+08:00",
+  "tags": [
+   "commodities"
+  ],
+  "title": {
+   "zh": "黄金2026年下跌约15%、白银约跌40%,为2013年以来最差的一年;调查显示投资者对2027年仍抱乐观",
+   "en": "Gold fell about 15% and silver about 40% in 2026, the worst year for the sector since 2013, while an investor survey stays upbeat on 2027"
+  },
+  "analysis": {
+   "zh": "雅虎财经12月22日报道,黄金2026年下跌15%(按美元计15.5%),白银约跌40%,铂金约跌35%、钯金约跌45%,是2013年以来最差的一年;而黄金在2025年曾上涨65%。BullionVault对逾1,500名投资者的调查显示,受访者平均预期黄金到2027年底涨约20.3%至每盎司4,413美元,但这只是投资者的预期,不是预测。去年的大赢家变成今年的输家,正好说明单押一种资产的风险。",
+   "en": "Yahoo Finance reported on Dec. 22 that gold fell 15% in 2026 (15.5% in US dollar terms), silver about 40%, platinum about 35% and palladium about 45%, the worst year for the sector since 2013, after gold rose 65% in 2025. A BullionVault survey of more than 1,500 investors found respondents expect gold to rise an average of 20.3% to $4,413 an ounce by end-2027, but that is investor sentiment, not a forecast. Last year's big winner becoming this year's loser shows the risk of betting on a single asset."
+  },
+  "dda": {
+   "zh": "追逐去年表现最好的资产,常常买在高位。定期定额(DDA)把投入分散在不同时间,也可搭配不同类型的信托基金,降低对单一资产的依赖。",
+   "en": "Chasing last year's best performer often means buying near a peak. Regular (DDA) investing spreads purchases across time and can be combined with different fund types to reduce reliance on a single asset."
+  },
+  "prs": {
+   "zh": "退休规划着眼数十年,单一资产一年的涨跌不应主导决策。PRS通常提供多元化的选择,每年最高RM3,000的税务减免也可顺道了解,但应以退休目标和风险承受度为先。",
+   "en": "Retirement planning spans decades, so one asset's annual move should not drive decisions. PRS generally offers diversified choices, and the tax relief of up to RM3,000 a year is worth knowing about, but goals and risk tolerance come first."
+  },
+  "lump": {
+   "zh": "黄金在2025年大涨后于2026年大幅回落,体现了集中投资的风险。有单笔资金的人通常可考虑分批进场以分散时点风险,检查是否过度集中在单一资产,并确保符合目标与风险承受度。",
+   "en": "Gold's sharp drop after its 2025 surge illustrates concentration risk. Those with a lump sum may consider phasing in to spread timing risk, check for over-concentration in a single asset, and match the mix to goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "黄金常被视为避险资产,但2026年在利率上升与美元走强的环境下并未发挥这个作用。对大马债券基金而言,更直接的影响因素仍是国家银行OPR、通胀与令吉;债券基金在组合中一般起平衡波动的作用,但并非没有价格波动。",
+   "en": "Gold is often seen as a haven, yet in 2026 it did not play that role amid rising rates and a stronger dollar. For Malaysian bond funds the more direct drivers remain Bank Negara's OPR, inflation and the ringgit; bond funds generally balance portfolio swings, though their prices still fluctuate."
+  },
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://ca.finance.yahoo.com/news/precious-metals-market-looks-2027-112123191.html"
+  }
+ },
+ {
+  "id": "2027-01-02-w5",
+  "time": "2027-01-02T09:00:00+08:00",
+  "tags": [
+   "tech",
+   "cn"
+  ],
+  "title": {
+   "zh": "台湾股市2026年涨34.1%创纪录,台积电涨约38.7%,贡献大盘全年涨幅的约48%",
+   "en": "Taiwan stocks rose 34.1% in 2026 on record gains, with TSMC up about 38.7% and supplying roughly 48% of the Taiex's annual gain"
+  },
+  "analysis": {
+   "zh": "台湾中央社1月1日报道,加权指数2026年上涨34.10%,收在38,835.27点;台积电全年涨约38.71%,收2,150新台币,占大盘全年涨幅约48%。这说明台股的成绩高度依赖一家公司,AI芯片需求是主要推手。就像一支球队的得分大半来自一位球员,表现亮眼,但也意味着集中度高。",
+   "en": "Focus Taiwan reported on Jan. 1 that the Taiex rose 34.10% in 2026 to close at 38,835.27, while TSMC rose about 38.71% to NT$2,150 and accounted for roughly 48% of the index's annual gain. That shows how dependent Taiwan's market is on one company, with AI chip demand the main driver. Like a team whose scoring comes mostly from one player: impressive, but concentrated."
+  },
+  "dda": {
+   "zh": "大涨的市场往往集中在少数龙头。定期定额(DDA)投资区域或全球基金时,可留意基金前十大持仓的集中度,并按计划持续,而不是在大涨后加码。",
+   "en": "Strong markets are often led by a few giants. When investing regularly (DDA) in regional or global funds, it may help to check how concentrated the top holdings are and stick to the plan rather than adding after a big run."
+  },
+  "prs": {
+   "zh": "台股的亮眼表现来自AI芯片周期,但周期股波动可能很大。退休规划宜把科技主题当作整体配置的一部分,PRS的多元化选择与每年最高RM3,000的税务减免可一并了解。",
+   "en": "Taiwan's strong year came from the AI chip cycle, which can be volatile. In retirement planning, a tech theme is generally one part of the overall mix; PRS's diversified options and the tax relief of up to RM3,000 a year are worth looking at together."
+  },
+  "lump": {
+   "zh": "一个市场近四成涨幅、近半数贡献来自单一公司,说明集中风险的存在。有单笔资金的人通常可考虑分批进场以分散时点风险,并检查自己是否已通过多只基金重复持有同一批芯片龙头。",
+   "en": "When nearly half of a market's gain comes from one company, concentration risk is real. Those with a lump sum may consider phasing in to spread timing risk and check whether several funds overlap on the same chip leaders."
+  },
+  "bond": {
+   "zh": "台股大涨与大马债券基金的直接关联有限,但全球科技热潮与利率走向会影响资金流向。大马政府债券(MGS)与企业债/伊斯兰债券(sukuk)更看国家银行OPR、通胀与令吉;债券基金在组合中一般起平衡股市波动的作用。",
+   "en": "Taiwan's rally has limited direct impact on Malaysian bond funds, though the global tech boom and the rate path influence capital flows. MGS and corporate bonds/sukuk depend more on Bank Negara's OPR, inflation and the ringgit; bond funds generally balance equity swings."
+  },
+  "source": {
+   "name": "Focus Taiwan (CNA)",
+   "url": "https://focustaiwan.tw/business/202701010012"
+  }
+ },
+ {
+  "id": "2027-01-02-w6",
+  "time": "2027-01-02T09:00:00+08:00",
+  "tags": [
+   "my"
+  ],
+  "title": {
+   "zh": "马来西亚综指年末拉升1.15%收在1,601.16点,但2026全年仍下跌4.11%",
+   "en": "The FBM KLCI jumped 1.15% on the last day to close at 1,601.16, yet ended 2026 down 4.11%"
+  },
+  "analysis": {
+   "zh": "星报报道,12月31日富时隆综指上涨18.18点(1.15%)收在1,601.16点,收盘即全日最高;全年下跌68.60点(4.11%),相较年初的1,669.76点。分析师指出,国能(Tenaga)、马来亚银行(Maybank)、IHH医疗和电信(TM)等权重股的买盘推动了年末上涨,同时联储偏鹰的纪要强化了2027年再加息的预期。报道也提到,外资持续流出让2026年成为艰难的一年。这好比考试最后几分钟的冲刺,成绩单仍需看全年。",
+   "en": "The Star reports the FBM KLCI rose 18.18 points (1.15%) to 1,601.16 on Dec. 31, closing at its intraday high, and ended the year down 68.60 points (4.11%) from 1,669.76. Analyst Thong Pak Leng of Rakuten Trade cited buying of heavyweights such as Tenaga, Maybank, IHH Healthcare and Telekom Malaysia, while hawkish Fed minutes reinforced expectations of another US hike in 2027. The report also notes that persistent foreign fund outflows made 2026 a challenging year. Like a last-minute sprint in an exam, the final grade still depends on the full year."
+  },
+  "dda": {
+   "zh": "本地市场全年下跌并不代表长期没有机会。定期定额(DDA)在市场低迷时仍持续投入,可能在复苏时受益,前提是基金符合您的目标和风险承受度。",
+   "en": "A down year for the local market does not mean opportunities are absent over the long run. Continuing regular (DDA) contributions during weak markets may benefit when conditions recover, provided the fund suits your goals and risk tolerance."
+  },
+  "prs": {
+   "zh": "年初是检视退休目标的好时机。PRS适合长期积累,每年最高RM3,000的税务减免可以了解,但应以退休需求为主,并定期检视所选基金是否仍符合目标。",
+   "en": "The new year is a good time to review retirement goals. PRS suits long-term accumulation, and the tax relief of up to RM3,000 a year is worth knowing about, but retirement needs come first and the chosen funds should be reviewed regularly."
+  },
+  "lump": {
+   "zh": "本地股市年末集中在权重股拉升,说明市场宽度有限。有单笔资金的人通常可考虑分批进场以分散时点风险,同时检查本地与海外的比重是否符合目标与风险承受度。",
+   "en": "The year-end lift came mostly from heavyweights, so breadth was limited. Those with a lump sum may consider phasing in to spread timing risk and check whether the local/overseas mix suits their goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "外资流出与美国加息预期可能让令吉与大马政府债券(MGS)承受压力;国家银行的OPR立场与本地通胀是更直接的因素。企业债与伊斯兰债券(sukuk)还要看信用质量;债券基金在组合中一般起平衡股市波动的作用。",
+   "en": "Foreign outflows and US rate-hike expectations may pressure the ringgit and MGS; Bank Negara's OPR stance and local inflation are more direct factors. Corporate bonds and sukuk also depend on credit quality, and bond funds generally balance equity swings."
+  },
+  "source": {
+   "name": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/31/bursa-malaysia-surges-115-to-reclaim-1600-level-end-2026-on-strong-note"
+  }
+ },
+ {
+  "id": "2027-01-02-w7",
+  "time": "2027-01-02T09:00:00+08:00",
+  "tags": [
+   "cn"
+  ],
+  "title": {
+   "zh": "中国内地与香港股市2026年成为全球表现最差的市场之一:恒生指数约跌11%、沪深300跌约14%",
+   "en": "Mainland China and Hong Kong stocks were among the world's worst performers in 2026: the Hang Seng fell about 11% and the CSI 300 about 14%"
+  },
+  "analysis": {
+   "zh": "南华早报12月31日的年终报道标题指出,内地与香港股市在刺激预期落空后结束了艰难的一年;恒生指数全年约跌11%、沪深300约跌14%,原因包括刺激政策预期减弱、美国AI板块抛售拖累中国科技股,以及联储加息对香港的影响。相比之下,恒指在2025年曾上涨28%。这就像一年前的高速攀升后,今年路面突然变得崎岖。",
+   "en": "SCMP's Dec. 31 year-end report says mainland China and Hong Kong stocks ended a bruising year after stimulus hopes faded; the Hang Seng fell about 11% and the CSI 300 about 14% for 2026, citing fading stimulus expectations, a US AI-sector sell-off that hit Chinese tech, and Fed hikes weighing on Hong Kong. By contrast the index gained 28% in 2025. Like a fast climb the year before followed by a suddenly rough road."
+  },
+  "dda": {
+   "zh": "一年大涨后一年大跌,正是单一市场波动的写照。定期定额(DDA)把投入分散在不同时点,并可考虑把区域基金作为整体配置的一部分,而不是单一押注。",
+   "en": "A big gain followed by a big fall is typical of single-market volatility. Regular (DDA) investing spreads purchases over time, and regional funds may be treated as one part of the overall mix rather than a single bet."
+  },
+  "prs": {
+   "zh": "大中华市场的波动提醒我们,退休资金的配置应着眼长期并保持分散。PRS中的多元化选择与每年最高RM3,000的税务减免可一并了解,但应以退休目标与风险承受度为先。",
+   "en": "Greater China's swings are a reminder to keep retirement money long-term and diversified. PRS's diversified choices and the tax relief of up to RM3,000 a year are worth looking at together, with goals and risk tolerance first."
+  },
+  "lump": {
+   "zh": "市场低迷后可能出现反弹,但政策走向仍有不确定性。有单笔资金的人通常可考虑分批进场以分散时点风险,并检查对中国与香港的集中度,确保符合目标与风险承受度。",
+   "en": "Weak markets may rebound, but policy direction remains uncertain. Those with a lump sum may consider phasing in to spread timing risk, check concentration in China and Hong Kong, and match the mix to goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "中国股市的表现对大马债券基金影响较间接,主要通过区域风险情绪与资金流向传导。大马政府债券(MGS)与企业债/伊斯兰债券(sukuk)更看国家银行OPR、通胀与令吉;债券基金在组合中一般起平衡股市波动的作用。",
+   "en": "China's equity performance affects Malaysian bond funds only indirectly, mainly through regional risk sentiment and capital flows. MGS and corporate bonds/sukuk depend more on Bank Negara's OPR, inflation and the ringgit; bond funds generally balance equity swings."
+  },
+  "source": {
+   "name": "SCMP",
+   "url": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next"
+  }
+ },
+ {
+  "id": "2027-01-02-w8",
+  "time": "2027-01-02T09:00:00+08:00",
+  "tags": [
+   "us",
+   "fed"
+  ],
+  "title": {
+   "zh": "下周前瞻:周二ISM制造业与JOLTS,周五12月非农就业(预期+8万);1月26–27日联储会议加息概率约87%",
+   "en": "Week ahead: ISM manufacturing and JOLTS on Tuesday, December payrolls on Friday (+80,000 expected), and about 87% odds of a hike at the Jan. 26–27 Fed meeting"
+  },
+  "analysis": {
+   "zh": "CNBC的下周前瞻显示:周一公布标普全球制造业PMI终值,周二公布ISM制造业与JOLTS职位空缺,周三标普全球服务业PMI终值,周四公布初请失业金与ISM服务业,周五公布12月非农就业。FactSet共识预期12月新增8万个职位(11月为减少6,000个),失业率料升至4.1%。CME FedWatch显示1月26–27日会议加息一码的概率约87%,市场预计到11月前共加息三次。CNBC也提到标普500出现“死亡交叉”技术形态,但这只是技术信号,并非预测。好比新年第一周的体检报告,几项数据会决定利率的走向。",
+   "en": "CNBC's week-ahead calendar: final S&P Global manufacturing PMI on Monday, ISM manufacturing and JOLTS job openings on Tuesday, final services PMI on Wednesday, jobless claims and ISM services on Thursday, and December payrolls on Friday. The FactSet consensus expects +80,000 jobs (after a 6,000 loss in November) and unemployment rising to 4.1%. CME FedWatch implies about 87% odds of a quarter-point hike at the Jan. 26–27 meeting, with three hikes priced by November. CNBC also notes the S&P 500 formed a 'death cross', a technical signal rather than a forecast. Like the first health check of the year, a few numbers will shape the rate path."
+  },
+  "dda": {
+   "zh": "新年第一周的数据可能带来波动,但长期投资者不必为单周数据调整计划。定期定额(DDA)按计划进行,可以把注意力放在长期目标上。",
+   "en": "Data in the first week of the year may bring volatility, but long-term investors generally need not change plans over one week's numbers. Regular (DDA) investing runs on schedule and keeps attention on long-term goals."
+  },
+  "prs": {
+   "zh": "利率可能继续上调意味着退休储蓄的环境不确定,但长期规划的核心仍是目标与纪律。可趁年初检视PRS缴款计划,每年最高RM3,000的税务减免可作为考虑因素之一。",
+   "en": "Possible further rate hikes mean an uncertain backdrop, but the core of retirement planning remains goals and discipline. The new year is a good moment to review PRS contributions; the tax relief of up to RM3,000 a year is one consideration."
+  },
+  "lump": {
+   "zh": "就业数据与联储决议可能带来市场波动。有单笔资金的人通常可考虑分批进场以分散时点风险,避免把时点押在一个数据公布日上,并确保符合目标与风险承受度。",
+   "en": "Jobs data and the Fed decision may move markets. Those with a lump sum may consider phasing in to spread timing risk rather than betting on one data release, and match the mix to goals and risk tolerance."
+  },
+  "bond": {
+   "zh": "若就业强劲、联储继续加息,美国国债收益率可能维持高位,对大马政府债券(MGS)和令吉形成外部压力;国家银行的OPR立场仍是关键。企业债与伊斯兰债券(sukuk)还要看信用质量,债券基金在组合中一般起平衡波动的作用。",
+   "en": "If jobs data are strong and the Fed keeps hiking, US yields may stay high, adding external pressure on MGS and the ringgit; Bank Negara's OPR stance remains key. Corporate bonds and sukuk also depend on credit quality, and bond funds generally balance portfolio swings."
+  },
+  "source": {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
+  }
+ }
+]
